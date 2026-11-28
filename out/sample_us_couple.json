@@ -1,0 +1,87 @@
+[
+ {
+  "date": "2026-12-09",
+  "meals": [
+   {
+    "kind": "LUNCH",
+    "shop": "Innsyoutei",
+    "arrive": "12:30",
+    "backup": "Yokohama Ramen Asagaya Ueno"
+   },
+   {
+    "kind": "DINNER",
+    "shop": "Ponta Honke",
+    "arrive": "18:30",
+    "backup": "Izuei Honten"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "meals": [
+   {
+    "kind": "LUNCH",
+    "shop": "Hatsuogawa",
+    "arrive": "12:30",
+    "backup": "Asakusa Tempura Aoi Marushin"
+   },
+   {
+    "kind": "DINNER",
+    "shop": "grill GRAND",
+    "arrive": "18:30",
+    "backup": "Asakusa Imahan Kokusai-dori Honten"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "meals": [
+   {
+    "kind": "LUNCH",
+    "shop": "Kanda Matsuya",
+    "arrive": "12:30",
+    "backup": "Tonkatsu Aoki's Curry Shop Ippekoppe Akihabara"
+   },
+   {
+    "kind": "DINNER",
+    "shop": "Myojinshita Kandagawa Honten",
+    "arrive": "19:00",
+    "backup": "Tonkatsu Aoki's Curry Shop Ippekoppe Akihabara"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "meals": [
+   {
+    "kind": "LUNCH",
+    "shop": "Panch Mahal",
+    "arrive": "12:30",
+    "backup": "Soup Curry Ohdory Kanda Surugadai"
+   },
+   {
+    "kind": "DINNER",
+    "shop": "Kanda Yunrin",
+    "arrive": "19:00",
+    "backup": "Soup Curry Ohdory Kanda Surugadai"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "meals": [
+   {
+    "kind": "LUNCH",
+    "shop": "Kurofunetei",
+    "arrive": "12:30",
+    "backup": "Yokohama Ramen Asagaya Ueno"
+   },
+   {
+    "kind": "DINNER",
+    "shop": "Tempura Tensho Yushima (main building)",
+    "arrive": "19:00",
+    "backup": "Motsuyaki Daitoryo"
+   }
+  ]
+ }
+]
