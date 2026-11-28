@@ -245,3 +245,11 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
   List-type openers: r_h4_03 9. Photo + voice 0/3. Followers 23 (+8 since 11/20).
 - Made 12/3: r_v_10 "out of cash? 3 places that take cards" (H5), r_h4_09 "open until 11, last order 10" (v1, rule: 91 of 106 shops stop orders 30+ min early).
 - Watch today: r_v_05 Asakusa sweets is a list opener in the H5 format — if it stays under 80, the opener matters more than the format.
+
+## 2026-11-29 08:00 production run
+- r_v_05 Asakusa sweets (H5 format, but a "here are shops" opener): 34 at 16 h. r_h4_04 Kamiya Bar (v1, "a bar since 1880"): 85 at 11 h. r_h4_02 Monday 123.
+  Same format, weak opener, low reach: the opener (problem / rule) matters more than the format. H5 4 reels: 3 of 4 past the batch, median 110. Followers 25.
+- 11/29 with Yu: buyer = adults dining at ¥4,000+ places (docs/sales/plan.md, by simulation on our shop data). Reels now also serve that reader.
+- Made 12/4 (both H5, problem opener, upper-band rules checked on Tabelog 11/29): r_v_11 "read the small print before you book" (solo = phone only, counter 13+, courses only),
+  r_v_12 "10% service charge?" (Isegen after 4pm, Kameya otoshi only with alcohol, Kurofunetei none).
+- Watch: do upper-band rule reels reach as far as cheap-eats ones (late night 138, cash only 115)? If not, reach reels stay broad and the upper-band content lives on the sales page.

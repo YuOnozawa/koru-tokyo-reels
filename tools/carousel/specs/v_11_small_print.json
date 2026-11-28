@@ -1,0 +1,44 @@
+{
+ "id": "v_11_small_print",
+ "note": "reel only (H5 stock video + AI voice, problem framing; first reel aimed at the 11/29 segment: adults dining at 4,000+ yen places). Facts: data/shops.json rules checked on Tabelog 2026-11-29: Namaiki, Sumibi Yakitori Torie Ueno-Hirokoji, HOMMAGE. Footage: Mixkit, similar scenes, not these shops.",
+ "hook": {
+  "q_jp": "いい店を予約する前に、\n小さな決まりを読む",
+  "sub_en": "Booking a nice dinner in Tokyo? Read the small print",
+  "video": "4109",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Booking a nice dinner in Tokyo? Read the small print first.",
+  "beats": [
+   {
+    "video": "51238",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "生粋：一人客は電話予約のみ",
+    "sub_en": "Namaiki · solo diners book by phone · 2-hour tables · 10% service",
+    "say": "Namaiki, near Suehirocho. Solo diners can only book by phone. Tables are two hours, and there's a ten percent service charge."
+   },
+   {
+    "video": "51241",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "鳥恵：カウンターは中学生以上",
+    "sub_en": "Torie, Ueno · counter seats age 13+ · a course is required",
+    "say": "Torie, the yakitori counter in Ueno. Counter seats are for ages thirteen and up, and you must order a course."
+   },
+   {
+    "video": "46017",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "オマージュ：予約時にコースを決める",
+    "sub_en": "HOMMAGE, Asakusa · courses only, chosen when you book · dinner from ¥28,000",
+    "say": "Hommage, the French restaurant in Asakusa. Courses only, and you choose yours when you book. Dinner starts at twenty-eight thousand yen."
+   }
+  ],
+  "end_video": "4451",
+  "end_vstart": 1,
+  "end_jp": "保存して、予約の前に。",
+  "end_en": "Save it before you book",
+  "end_say": "Save this before you book.",
+  "sub_jp": "予約の前に読む、店の決まり"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "v_12_service_charge",
+ "note": "reel only (H5 stock video + AI voice, problem framing; charges topic family: r_h4_01 113, r_h4_05). Facts: data/shops.json rules checked 2026-11-29 / 11-14: Isegen, Namaiki, Kameya Issuitei, Kurofunetei. Footage: Mixkit, similar scenes, not these shops.",
+ "hook": {
+  "q_jp": "東京でサービス料10%？\nある店もある",
+  "sub_en": "A 10% service charge in Tokyo? At some places, yes",
+  "video": "4451", "vstart": 3, "vpos": 0.5,
+  "say": "No tipping in Japan. But a ten percent service charge? At some places, yes.",
+  "beats": [
+   {"video": "51239", "vstart": 1, "vpos": 0.5, "jp": "いせ源：16時以降は奉仕料10%", "sub_en": "Isegen, Kanda · monkfish hot pot · 10% service after 4pm",
+    "say": "Isegen in Kanda, the monkfish hot pot house. Ten percent service charge, but only after four p.m."},
+   {"video": "46015", "vstart": 1, "vpos": 0.5, "jp": "龜屋一睡亭：酒を頼むとお通し440円", "sub_en": "Kameya Issuitei, Ueno · eel · ¥440 starter only if you order alcohol",
+    "say": "Kameya Issuitei in Ueno, for eel. A four hundred forty yen starter, only if you order alcohol."},
+   {"video": "51258", "vstart": 1, "vpos": 0.5, "jp": "黒船亭：サービス料なし", "sub_en": "Kurofunetei, Ueno · no service or table charge",
+    "say": "And Kurofunetei in Ueno: no service or table charge at all."}
+  ],
+  "end_video": "4447", "end_vstart": 4,
+  "end_jp": "保存して、会計の前に。", "end_en": "Save it for the bill",
+  "end_say": "Save this for the bill."
+ }
+}
