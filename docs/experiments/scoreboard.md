@@ -49,7 +49,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 21 | 1.9 | – | 0.0 | 0.0 | 0.1 |
+| carousel | 20 | 1.9 | – | 0.0 | 0.0 | 0.1 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,10 +58,10 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 18 | 24.1 | 21% | 0.1 | 0.0 | 0.2 |
+| A | 17 | 25.4 | 21% | 0.1 | 0.0 | 0.2 |
 | B | 21 | 13.4 | 20% | 0.6 | 0.0 | 0.2 |
 
-**Suggested verdict:** B wins (+332%)
+**Suggested verdict:** B wins (+308%)
 
 ## H16 — The slow magazine-flip reel (design D, ~25 s, no AI voice, real photos) beats the old AI-voice + stock-footage reel on reach and average watch time
 Metric: **reach** · A = magazine reel · B = old reel template · status: running
@@ -73,8 +73,9 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | hook reel | 14 | 24.4 | 20% | 0.9 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 96.2 | 20% | 0.5 | 0.0 | 0.6 |
 | v1 replica (H4) | 1 | 101.0 | 27% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 54.0 | 55% | 0.0 | 0.0 | 0.0 |
-| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 87.5 | 43% | 3.5 | 0.0 | 0.2 |
+| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 151.0 | 50% | 0.0 | 0.0 | 0.0 |
+| v1 replica (H4); topic = surprising rule | 1 | 1.0 | 0% | 200.0 | 0.0 | 1.0 |
+| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 87.8 | 43% | 3.5 | 0.0 | 0.2 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -83,7 +84,7 @@ Metric: **ss** · A = travel · B = tokyo · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| travel | 3 | 5.3 | 21% | 0.0 | 0.0 | 0.0 |
+| travel | 2 | 7.0 | 21% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
