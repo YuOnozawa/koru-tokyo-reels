@@ -1,6 +1,6 @@
 {
  "id": "v_12_service_charge",
- "note": "reel only (H5 stock video + AI voice, problem framing; charges topic family: r_h4_01 113, r_h4_05). Facts: data/shops.json rules checked 2026-11-29 / 11-14: Isegen, Namaiki, Kameya Issuitei, Kurofunetei. Footage: Mixkit, similar scenes, not these shops.",
+ "note": "reel only (H5 stock video + AI voice, problem framing; charges topic family: r_h4_01 113, r_h4_05). Facts: data/shops.json rules checked 2026-11-29 / 11-14: Isegen, Namaiki, Kameya Issuitei, Kurofunetei. 2026-11-29: HOMMAGE removed from the caption (its service charge is 15%, not 10%; official site via Yu). Footage: Mixkit, similar scenes, not these shops.",
  "hook": {
   "q_jp": "東京でサービス料10%？\nある店もある",
   "sub_en": "A 10% service charge in Tokyo? At some places, yes",

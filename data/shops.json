@@ -1608,7 +1608,7 @@
   "genre": "Japanese sweets (anmitsu)",
   "station": "JR Ueno",
   "walk_min": 3,
-  "hours": "Mon-Fri 10:30-21:00; Sat-Sun 10:30-19:30 (Tabelog, Nov 2026)",
+  "hours": "10:30-21:00 (LO 20:30)",
   "closed_days": "Irregular",
   "lunch_price_yen": "620-980",
   "dinner_price_yen": "620-980",
@@ -1616,14 +1616,16 @@
   "awards": [],
   "english_menu": "unknown",
   "reservation": "No bookings",
-  "what_to_order": "Cream anmitsu, ¥760",
-  "tourist_tip": "70 table seats.",
+  "what_to_order": "Cream anmitsu, ¥840",
+  "tourist_tip": "70 table seats. Card use at the shop is not confirmed (Nov 2026).",
   "yu_pick": false,
   "sources": [
    "https://www.mapple.net/article/67683/",
-   "https://www.hotpepper.jp/strJ000103547/"
+   "https://www.hotpepper.jp/strJ000103547/",
+   "https://www.mihashi.co.jp/shop/",
+   "https://www.mihashi.co.jp/menu/cream-anmitsu.html"
   ],
-  "checked": "2026-10-31",
+  "checked": "2026-11-29",
   "kind": "snack",
   "lunch_ok": true,
   "dinner_ok": true,
@@ -1631,8 +1633,7 @@
   "tabelog_reviews": 2233,
   "review_summary": "20 latest Tabelog reviews (Nov 14, 2026): anmitsu 14/20, cream anmitsu 7/20, a wait 6/20.",
   "house_rules": [
-   "No bookings",
-   "JCB and AMEX cards and e-money OK"
+   "No bookings"
   ],
   "rules_checked": "2026-11-14"
  },
@@ -4177,21 +4178,22 @@
   "genre": "Sukiyaki and hot pot",
   "station": "Akihabara (JR)",
   "walk_min": 1,
-  "hours": "11:00-23:00 (LO 22:00)",
+  "hours": "11:00-23:00 (LO 22:30)",
   "closed_days": "None (open daily)",
-  "lunch_price_yen": "about 1100",
+  "lunch_price_yen": "1628",
   "dinner_price_yen": "about 4000",
   "budget_band": "1500-4000",
   "awards": [],
   "english_menu": "unknown",
   "reservation": "unknown",
-  "what_to_order": "Sukiyaki set meal (beef-belly sukiyaki teishoku reported at 1100 yen)",
+  "what_to_order": "Beef belly sukiyaki set meal (gyu-bara sukiyaki teishoku), ¥1,628 tax included",
   "tourist_tip": "On the 8th-floor restaurant floor of Yodobashi Akiba. Credit cards accepted.",
   "yu_pick": false,
   "sources": [
-   "https://retty.me/area/PRE13/ARE11/SUB1102/100001243708/"
+   "https://retty.me/area/PRE13/ARE11/SUB1102/100001243708/",
+   "https://www.yodobashi-akiba.com/restaurant/yy_tatu.html"
   ],
-  "checked": "2026-10-31",
+  "checked": "2026-11-29",
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true
@@ -4212,10 +4214,11 @@
   "english_menu": "unknown",
   "reservation": "unknown",
   "what_to_order": "The shop's top pick: kurobuta (black pork) skewers; also simmered pork belly and nikomi stew",
-  "tourist_tip": "No credit cards; PayPay accepted. Online and phone reservations accepted.",
+  "tourist_tip": "No credit cards; PayPay accepted. Online and phone reservations accepted. Closing time differs between listings; Mon-Sat last order is 23:00.",
   "yu_pick": false,
   "sources": [
-   "https://retty.me/area/PRE13/ARE11/SUB1102/100000081139/"
+   "https://retty.me/area/PRE13/ARE11/SUB1102/100000081139/",
+   "https://yakitongenki.foodre.jp/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
@@ -6506,8 +6509,8 @@
   "walk_min": "unknown",
   "hours": "Wed-Sun 11:30-15:00 (LO 12:30), 18:00-22:30 (LO 19:30) (Tabelog, Nov 2026)",
   "closed_days": "Monday and Tuesday",
-  "lunch_price_yen": "unknown",
-  "dinner_price_yen": "unknown",
+  "lunch_price_yen": "from 18000",
+  "dinner_price_yen": "from 38500",
   "budget_band": "10000plus",
   "awards": [
    "Michelin Two Stars 2026"
@@ -6518,21 +6521,32 @@
   "tourist_tip": "Credit cards accepted. Fixed seating windows, so arrive on time. In the Kannon-ura area, 4-10-5 Asakusa.",
   "yu_pick": false,
   "sources": [
-   "https://guide.michelin.com/no/en/tokyo-region/tokyo/restaurant/hommage"
+   "https://guide.michelin.com/no/en/tokyo-region/tokyo/restaurant/hommage",
+   "https://www.hommage-arai.com/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true,
   "house_rules": [
-   "Booking required: set courses only, chosen when you book (lunch from ¥14,000, dinner from ¥28,000)",
-   "10% service charge",
+   "Booking required: set courses only, chosen when you book",
+   "Regular menu (December 2026): lunch from ¥18,000, dinner from ¥38,500, tax included",
+   "15% service charge added to menu prices",
+   "Dec 16 to Jan 6: special courses and irregular opening days; the regular prices and hours do not apply",
    "Children: elementary school age and up, eating the adult course",
    "Cards and PayPay OK",
    "Non-smoking"
   ],
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13008700/",
-  "rules_checked": "2026-11-29"
+  "rules_checked": "2026-11-29",
+  "special_periods": [
+   {
+    "from": "2026-12-16",
+    "to": "2027-01-06",
+    "note": "Special courses and irregular opening days; regular prices and hours do not apply. Check the official site before booking."
+   }
+  ],
+  "price_note": "Regular menu prices from the official site (reported by Yu, 2026-11-29): tax included, 15% service charge extra. Not valid Dec 16 to Jan 6."
  },
  {
   "name_en": "Asadori",
@@ -6671,7 +6685,7 @@
   "genre": "Tempura (also takeout)",
   "station": "Asakusa (Tsukuba Express)",
   "walk_min": 2,
-  "hours": "10:30-22:00",
+  "hours": "10:30-21:00 (LO 20:00)",
   "closed_days": "None (open daily)",
   "lunch_price_yen": "1000-2000",
   "dinner_price_yen": "2000-3000",
@@ -6680,12 +6694,13 @@
   "english_menu": "unknown",
   "reservation": "unknown",
   "what_to_order": "Tempura and tendon",
-  "tourist_tip": "Cards (Visa, Mastercard, Amex, Diners, JCB) and PayPay accepted. Long opening hours, every day.",
+  "tourist_tip": "Asakusa main shop. Major credit cards accepted.",
   "yu_pick": false,
   "sources": [
-   "https://retty.me/area/PRE13/ARE9/SUB902/100001538037/"
+   "https://retty.me/area/PRE13/ARE9/SUB902/100001538037/",
+   "https://akimitsu.tokyo/asakusa/shopinfo-asakusa/"
   ],
-  "checked": "2026-10-31",
+  "checked": "2026-11-29",
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true

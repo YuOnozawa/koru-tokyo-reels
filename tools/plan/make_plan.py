@@ -27,6 +27,7 @@ def booking(s):
 def slot(s, date, want, margin):
     """-> (arrive, open, close, last_order) if the shop works that day, else None."""
     if date.isoformat() in HOLIDAYS and re.search(r'holiday', s.get('closed_days') or '', re.I): return None
+    if any(sp['from'] <= date.isoformat() <= sp['to'] for sp in s.get('special_periods') or []): return None   # special courses / irregular days: regular hours and prices do not apply
     cd = (s.get('closed_days') or '').lower()
     if re.search(r'\d(st|nd|rd|th)|irregular|mainly|occasional', cd) and DAYS[date.weekday()] in cd: return None   # can't be sure
     sc = parse(s)
@@ -76,6 +77,8 @@ def card(m, date):
     if not s: return f'<section class="meal"><div class="k">{m["kind"]}</div><p>No checked shop fits this slot. Free choice.</p></section>'
     arrive, o, c, lo = m['slot']; bk, bktxt = booking(s); e = html.escape
     price = re.sub(r'^about\s*', '', str(s.get('lunch_price_yen') if m['kind'] == 'LUNCH' else s.get('dinner_price_yen')))
+    pm = re.fullmatch(r'from (\d{4,6})', price)
+    price_txt = f'from ¥{int(pm.group(1)):,} a person' if pm else f'about ¥{price} a person'
     pay = find(s, r'card|cash|paypay') or 'Payment not listed: bring cash'
     extra = [x for x in (find(s, r'service charge|otoshi|cover charge|table charge|appetizer'), find(s, r'child|kids|stroller|age \d'), find(s, r'smok'), find(s, r'hour|minutes|drink per')) if x]
     extra = [x for i, x in enumerate(extra) if x not in extra[:i] and x != pay and x != bktxt]
@@ -88,7 +91,7 @@ def card(m, date):
     return f'''<section class="meal">
 <div class="row1"><div class="k">{m["kind"]}</div><div class="arr">Arrive <b>{F(arrive)}</b></div><div class="tag {cls}">{bk}</div></div>
 <h3>{e(s["name_en"])} <span class="ja">{e(s.get("name_ja") or "")}</span></h3>
-<div class="meta">{e((s.get("genre") or "").strip())} · {e(str(s.get("area")))} · {e(str(s.get("walk_min")))} min from {e(re.split(r"[;(,]", str(s.get("station")))[0].strip())} · about ¥{e(str(price))} a person</div>
+<div class="meta">{e((s.get("genre") or "").strip())} · {e(str(s.get("area")))} · {e(str(s.get("walk_min")))} min from {e(re.split(r"[;(,]", str(s.get("station")))[0].strip())} · {e(price_txt)}</div>
 <p class="order"><b>Order</b> {e(s.get("what_to_order") or "")}</p>
 <table class="chk">
 <tr><th>Open {date.strftime("%a")}</th><td>{F(o)}–{F(c % 1440)}{" · last order " + F(lo % 1440) if lo else " · no last order listed, so be seated 45 min before closing"}</td></tr>

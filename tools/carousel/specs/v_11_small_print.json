@@ -1,6 +1,6 @@
 {
  "id": "v_11_small_print",
- "note": "reel only (H5 stock video + AI voice, problem framing; first reel aimed at the 11/29 segment: adults dining at 4,000+ yen places). Facts: data/shops.json rules checked on Tabelog 2026-11-29: Namaiki, Sumibi Yakitori Torie Ueno-Hirokoji, HOMMAGE. Footage: Mixkit, similar scenes, not these shops.",
+ "note": "reel only (H5 stock video + AI voice, problem framing; first reel aimed at the 11/29 segment: adults dining at 4,000+ yen places). Facts: data/shops.json rules checked on Tabelog 2026-11-29: Namaiki, Sumibi Yakitori Torie Ueno-Hirokoji. HOMMAGE fixed 2026-11-29 per Yu's brief (official site): regular December menu lunch from 18,000 yen, dinner from 38,500 yen, tax incl., 15% service extra; Dec 16-Jan 6 is special courses and irregular opening, regular prices do not apply. Footage: Mixkit, similar scenes, not these shops.",
  "hook": {
   "q_jp": "いい店を予約する前に、\n小さな決まりを読む",
   "sub_en": "Booking a nice dinner in Tokyo? Read the small print",
@@ -30,8 +30,8 @@
     "vstart": 1,
     "vpos": 0.5,
     "jp": "オマージュ：予約時にコースを決める",
-    "sub_en": "HOMMAGE, Asakusa · courses only, chosen when you book · dinner from ¥28,000",
-    "say": "Hommage, the French restaurant in Asakusa. Courses only, and you choose yours when you book. Dinner starts at twenty-eight thousand yen."
+    "sub_en": "HOMMAGE, Asakusa · courses only, chosen when you book · regular dinner from ¥38,500 + 15% service",
+    "say": "Hommage, the French restaurant in Asakusa. Courses only, and you choose yours when you book. The regular dinner starts at thirty-eight thousand five hundred yen, plus fifteen percent service."
    }
   ],
   "end_video": "4451",
