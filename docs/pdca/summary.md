@@ -1,6 +1,6 @@
 # PDCA summary (auto)
 
-Updated 2026-11-29 15:04 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
+Updated 2026-11-29 20:41 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
 
 | style | n | median reach 24h | batch ≥80 | hit ≥1,000 | best reach | median watch (s) |
 |---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ Updated 2026-11-29 15:04 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = re
 | v3 hook + music, Yu photo | 6 | 32 | 2/6 | 0/6 | 115 | 3.0 |
 | v3 hook + music, type only | 10 | 12 | 0/10 | 0/10 | 70 | 2.3 |
 | v3 hook ? | 1 | 99 | 1/1 | 0/1 | 101 | 3.0 |
-| v4 clean photo + AI voice | 3 | 17 | 0/3 | 0/3 | 59 | 3.7 |
+| v4 clean photo + AI voice | 3 | 17 | 0/3 | 0/3 | 61 | 3.7 |
 | v4 clean photo + music | 1 | 3 | 0/1 | 0/1 | 4 | 4.5 |
-| v5 stock video + AI voice | 5 | 106 | 3/5 | 0/5 | 138 | 5.1 |
+| v5 stock video + AI voice | 5 | 106 | 3/5 | 0/5 | 139 | 5.1 |
 
-Pending (<20 h old): ? None@972h, r_h4_05_cover 151@6h, r_h4_06_smoking 1@1h
+Pending (<20 h old): ? None@972h, r_h4_05_cover 157@11h, r_h4_06_smoking 121@6h

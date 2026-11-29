@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T15:04:39.707207+00:00",
+ "fetched_at": "2026-11-29T20:41:17.256293+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Yes, some Tokyo cafés still let you smoke inside ☕ Save this",
-   "reach": 121,
-   "views": 135,
+   "reach": 131,
+   "views": 148,
    "likes": 2,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 4030,
-   "ig_reels_video_view_total_time": 483601
+   "ig_reels_avg_watch_time": 4161,
+   "ig_reels_video_view_total_time": 540952
   },
   {
    "id": "18129184843900894",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Paying before you order anything? Some Tokyo bars add a cove",
-   "reach": 157,
-   "views": 198,
+   "reach": 161,
+   "views": 204,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6412,
-   "ig_reels_video_view_total_time": 993998
+   "ig_reels_avg_watch_time": 6535,
+   "ig_reels_video_view_total_time": 1045638
   },
   {
    "id": "18108038957197086",
@@ -822,9 +822,9 @@
   }
  ],
  "account_daily": {
-  "reach": 391,
-  "views": 484,
-  "profile_views": 10,
+  "reach": 406,
+  "views": 505,
+  "profile_views": 11,
   "profile_links_taps": 0,
   "accounts_engaged": 6
  }

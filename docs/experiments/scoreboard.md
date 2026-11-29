@@ -73,8 +73,8 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | hook reel | 14 | 24.6 | 20% | 0.9 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 96.6 | 20% | 0.5 | 0.0 | 0.6 |
 | v1 replica (H4) | 1 | 101.0 | 27% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 157.0 | 50% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); topic = surprising rule | 1 | 121.0 | 38% | 1.7 | 0.0 | 2.0 |
+| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 161.0 | 51% | 0.0 | 0.0 | 0.0 |
+| v1 replica (H4); topic = surprising rule | 1 | 131.0 | 39% | 1.5 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 88.2 | 42% | 3.2 | 0.0 | 0.2 |
 
 _Not enough reels yet (need n≥3 per arm)._
