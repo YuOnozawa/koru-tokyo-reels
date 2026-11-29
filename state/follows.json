@@ -1763,6 +1763,27 @@
    "liked": true,
    "at": "2026-11-29T21:25:47+09:00",
    "source": "location recent: Shibuya"
+  },
+  {
+   "user": "isit_liaaa",
+   "state": "following",
+   "liked": true,
+   "at": "2026-11-30T06:24:41+09:00",
+   "source": "location recent: Ueno Park / Ameyoko (Day 2 Japan trip)"
+  },
+  {
+   "user": "nok_travel55",
+   "state": "following",
+   "liked": true,
+   "at": "2026-11-30T06:24:41+09:00",
+   "source": "location recent: Ueno Park"
+  },
+  {
+   "user": "tagabyssaipan",
+   "state": "following",
+   "liked": true,
+   "at": "2026-11-30T06:24:41+09:00",
+   "source": "location recent: Ueno Park (visitor)"
   }
  ],
  "candidates": [],
@@ -1953,7 +1974,8 @@
   "2026-11-28 06:20 JST run (Mac): 4 follows+likes, 1 comment. Follow-backs from jhun_1161 (also replied thanks) and anma_b_ (already followed). 0 DM requests.",
   "2026-11-28 21:20 JST run (Mac): 4 follows+likes, 1 comment. insanelyabroad followed back. 0 DM requests.",
   "2026-11-29 06:20 JST run (Mac): 2 follows+likes, 2 comments (from now 2-3 comments per run, travelers only; no research questions to customers, Yu 11/29). ptown357 followed back after the izakaya comment. 0 DM requests.",
-  "2026-11-29 21:20 JST run (Mac): 4 follows+likes, 2 comments (4 today). No new followers to follow back, no keyword comments, 0 DM requests. Skipped clintron1000 (looks resident)."
+  "2026-11-29 21:20 JST run (Mac): 4 follows+likes, 2 comments (4 today). No new followers to follow back, no keyword comments, 0 DM requests. Skipped clintron1000 (looks resident).",
+  "2026-11-30 06:20 JST run (Mac): 3 follows+likes, 2 comments. drodriguezpb_ followed back after the comment; madzia.dziedzic liked the comment. No keyword comments, 0 DM requests. Skipped marisa.smokeblue (resident)."
  ],
  "dm_log": [
   {
@@ -2367,6 +2389,20 @@
    "text": "Akihabara is so much fun! If you get hungry there, Tatsumiya on the 8th floor of Yodobashi Akiba serves a beef sukiyaki set for ¥1,628. Open daily 11:00–23:00, last order 22:30, and cards are fine.",
    "at": "2026-11-29T21:25:47+09:00",
    "basis": "shops.json Tatsumiya Yodobashi Akiba (corrected 2026-11-29): 11:00-23:00 (LO 22:30), beef belly sukiyaki set 1,628 yen, credit cards accepted, 8F"
+  },
+  {
+   "user": "isit_liaaa",
+   "post": "DgVOGOTk20Q",
+   "text": "Day 2 looks fun! If you pass Ameyoko again, Minatoya Shokuhin does a seafood rice bowl (tuna, salmon, squid, salmon roe) for ¥750 and takoyaki, 6 for ¥300. Open 11:00–19:00.",
+   "at": "2026-11-30T06:24:41+09:00",
+   "basis": "shops.json Minatoya Shokuhin Honten: 11:00-19:00, no regular closing days, tokumori-don 750 yen, takoyaki 6 for 300 yen"
+  },
+  {
+   "user": "tagabyssaipan",
+   "post": "DgUA2d_Rcy_",
+   "text": "Looks like a great day! If you're back in Ueno Park, Innsyoutei inside the park serves a lunch set in a flower basket (hanakago-zen), bookable from ¥2,950 on weekdays. Lunch 11:00–16:00, last order 15:00.",
+   "at": "2026-11-30T06:24:41+09:00",
+   "basis": "shops.json Innsyoutei: lunch 11:00-16:00 (LO 15:00); hanakago sets bookable, weekdays from 2,950 yen; inside Ueno Park"
   }
  ]
 }
