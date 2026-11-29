@@ -1,6 +1,6 @@
 # PDCA summary (auto)
 
-Updated 2026-11-29 09:42 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
+Updated 2026-11-29 15:04 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
 
 | style | n | median reach 24h | batch ≥80 | hit ≥1,000 | best reach | median watch (s) |
 |---|---|---|---|---|---|---|
@@ -15,4 +15,4 @@ Updated 2026-11-29 09:42 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = re
 | v4 clean photo + music | 1 | 3 | 0/1 | 0/1 | 4 | 4.5 |
 | v5 stock video + AI voice | 5 | 106 | 3/5 | 0/5 | 138 | 5.1 |
 
-Pending (<20 h old): ? None@972h, r_h4_05_cover 54@4h
+Pending (<20 h old): ? None@972h, r_h4_05_cover 151@6h, r_h4_06_smoking 1@1h
