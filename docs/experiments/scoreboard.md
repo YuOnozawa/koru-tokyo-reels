@@ -59,9 +59,9 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 18 | 24.1 | 21% | 0.1 | 0.0 | 0.2 |
-| B | 22 | 18.0 | 20% | 0.5 | 0.0 | 0.2 |
+| B | 21 | 13.4 | 20% | 0.6 | 0.0 | 0.2 |
 
-**Suggested verdict:** B wins (+312%)
+**Suggested verdict:** B wins (+332%)
 
 ## H16 — The slow magazine-flip reel (design D, ~25 s, no AI voice, real photos) beats the old AI-voice + stock-footage reel on reach and average watch time
 Metric: **reach** · A = magazine reel · B = old reel template · status: running
@@ -70,10 +70,11 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 3 | 29.7 | 17% | 0.0 | 0.0 | 0.7 |
 | clean reel (text <10%) | 1 | 4.0 | 36% | 0.0 | 0.0 | 1.0 |
-| hook reel | 15 | 30.4 | 20% | 0.8 | 0.0 | 0.0 |
-| stock video + AI voice (H5) | 5 | 94.6 | 20% | 0.5 | 0.0 | 0.6 |
+| hook reel | 14 | 24.4 | 20% | 0.9 | 0.0 | 0.0 |
+| stock video + AI voice (H5) | 5 | 96.2 | 20% | 0.5 | 0.0 | 0.6 |
 | v1 replica (H4) | 1 | 101.0 | 27% | 0.0 | 0.0 | 0.0 |
-| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 84.8 | 42% | 3.3 | 0.0 | 0.0 |
+| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 54.0 | 55% | 0.0 | 0.0 | 0.0 |
+| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 87.5 | 43% | 3.5 | 0.0 | 0.2 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -82,7 +83,7 @@ Metric: **ss** · A = travel · B = tokyo · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| travel | 4 | 32.8 | 22% | 0.0 | 0.0 | 0.0 |
+| travel | 3 | 5.3 | 21% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -99,7 +100,7 @@ Metric: **comp** · A = <=12 s · B = 20 s+ · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| concrete dish + price | 1 | 37.0 | 16% | 0.0 | 0.0 | 0.0 |
+| concrete dish + price | 1 | 45.0 | 18% | 0.0 | 0.0 | 0.0 |
 | hack/data | 2 | 111.5 | 23% | 0.5 | 0.0 | 1.0 |
 | late-night | 1 | 138.0 | 24% | 1.4 | 0.0 | 1.0 |
 | same topic as r_c_14 (format only) | 1 | 75.0 | 13% | 0.0 | 0.0 | 0.0 |
