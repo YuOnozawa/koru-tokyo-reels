@@ -5948,9 +5948,9 @@
   "budget_band": "1500-4000",
   "awards": [],
   "english_menu": "unknown",
-  "reservation": "unknown",
-  "what_to_order": "Dozeu nabe (small loach simmered in a shallow iron pot, topped with chopped green onion)",
-  "tourist_tip": "Credit cards accepted. Private rooms need a phone booking. Closed days change month to month; the official site lists them.",
+  "reservation": "online booking available (official site)",
+  "what_to_order": "Dozeu nabe ¥3,480; dozeu nabe set (nabe, dengaku, loach soup, pickles, rice) ¥4,980 (official site)",
+  "tourist_tip": "Credit cards accepted. Private rooms need a phone booking. Closed days change month to month; the official site lists them. Edo merchant-house building with no street-side second-floor windows; one big shared seating room (official site).",
   "yu_pick": false,
   "sources": [
    "https://retty.me/restaurant/100000009912/",
@@ -9361,5 +9361,30 @@
    "menu board photographed by Yu, 2026-11-28 (prices only)"
   ],
   "note": "Outside our Tokyo areas (Saitama shopping mall food court). Not for a recommendation issue; usable as Yu's own photo for a how-to (e.g., how to eat kombu-sui tsukemen)."
+ },
+ {
+  "name_en": "Ueno Seiyoken Grill",
+  "name_ja": "上野精養軒 本店グリル",
+  "area": "Ueno",
+  "kind": "meal",
+  "budget_band": "upper",
+  "station": "JR Ueno (Park Exit)",
+  "what_to_order": "French courses; Christmas menu Dec 18-25, 2026 (not Dec 21): lunch ¥12,000, dinner ¥25,000, tax included, service charge extra",
+  "house_rules": [
+   "Service charge added to menu prices (official site)",
+   "Private rooms available (official site)"
+  ],
+  "special_periods": [
+   {
+    "from": "2026-12-18",
+    "to": "2026-12-25",
+    "note": "Christmas menu only (not Dec 21): lunch ¥12,000, dinner ¥25,000, tax incl., service extra"
+   }
+  ],
+  "sources": [
+   "https://www.seiyoken.co.jp/c/archives/news/5433"
+  ],
+  "rules_checked": "2026-12-01 (official site)",
+  "tourist_tip": "French cooking since 1872, inside Ueno Park."
  }
 ]

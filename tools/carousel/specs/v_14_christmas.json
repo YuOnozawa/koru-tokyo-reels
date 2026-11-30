@@ -1,0 +1,20 @@
+{
+ "id": "v_14_christmas",
+ "note": "reel only (H5 stock video + AI voice, problem opener). T3 = H6 timely topic (Christmas week). Facts from Ueno Seiyoken official site, 'Honten Grill Christmas menu' page, opened in Chrome 2026-12-01: GRILL Christmas Menu Dec 18 (Fri) to Dec 25 (Fri), not Dec 21 (Mon); lunch 12,000 yen / dinner 25,000 yen, tax included, service charge extra; founded Meiji 5 (1872). Footage: Mixkit, similar scenes, not this restaurant.",
+ "hook": {
+  "q_jp": "クリスマスの東京、\n特別メニューの週",
+  "sub_jp": "12月18日から25日は、コースが変わる",
+  "sub_en": "Christmas dinner in Tokyo? Some menus change for the week",
+  "video": "46122", "vstart": 1, "vpos": 0.5,
+  "say": "Christmas dinner in Tokyo? Some restaurants switch to a special menu for the whole week.",
+  "beats": [
+   {"video": "33237", "vstart": 1, "vpos": 0.5, "jp": "上野精養軒グリル：12/18〜25", "sub_en": "Ueno Seiyoken Grill · Christmas menu Dec 18–25, not Dec 21",
+    "say": "Ueno Seiyoken Grill, French cooking in Ueno Park since 1872, serves a Christmas menu from December eighteenth to the twenty-fifth, except the twenty-first."},
+   {"video": "4448", "vstart": 1, "vpos": 0.5, "jp": "昼12,000円・夜25,000円", "sub_en": "Lunch ¥12,000 · dinner ¥25,000 · tax included, service charge extra",
+    "say": "Lunch is twelve thousand yen and dinner twenty-five thousand, tax included. A service charge is added."}
+  ],
+  "end_video": "4401", "end_vstart": 1,
+  "end_jp": "クリスマスの週は、日付を見て予約。", "end_en": "Check the dates before you book Christmas week",
+  "end_say": "Check the dates before you book Christmas week."
+ }
+}

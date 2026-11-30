@@ -265,3 +265,11 @@ V3['h4_10_phone_booking'] = {'speed': 1.25, 'beats': [
   {'say': "{Izuei|izuei}, the eel house in {Ueno|ueno}: bookings by phone only.", 'video': SV + '4437.mp4', 'vstart': 2, 'tag': '1 · IZUEI HONTEN', 'big': 'CALL TO\nBOOK', 'hl': 1, 'size': 160, 'chips': ['eel', 'Ueno'], 'note': 'Footage: Mixkit, similar scenes, not these shops'},
   {'say': "Weekdays, three to four-thirty: eel only.", 'video': SV + '4451.mp4', 'vstart': 2, 'tag': '2 · WEEKDAYS', 'big': '15:00–16:30\nEEL ONLY', 'hl': 1, 'size': 130, 'chips': ['unaju', 'kabayaki'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not these shops'},
 ]}
+# ---- 12/1 run: H4a arm (v1 format), 12/6 17:00. Rule topic (Edo rule). Facts: Komagata Dozeu official site (dozeu.com top, /food/), opened in Chrome 2026-12-01:
+# founded 1801; Edo merchant-house build, no second-floor windows on the street so no one looked down on a daimyo procession; shared 'irekomi' seating;
+# dozeu nabe 3,480 yen; dozeu nabe set (nabe, dengaku, dozeu soup, pickles, rice) 4,980 yen; web booking available.
+V3['h4_11_no_windows'] = {'speed': 1.25, 'beats': [
+  {'say': "In old Edo, you could not look down on a lord's procession.", 'video': SV + '4452.mp4', 'vstart': 2, 'tag': 'EDO RULE', 'big': 'NO\nWINDOWS', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not this shop'},
+  {'say': "So {Komagata Dozeu|komɑgɑtɑ doʊzeʊ} in {Asakusa|ɑsɑkusɑ}, open since eighteen oh one, still has no upstairs windows on the street.", 'video': SV + '4403.mp4', 'vstart': 2, 'tag': '1 · KOMAGATA DOZEU', 'big': 'SINCE\n1801', 'hl': 1, 'size': 170, 'chips': ['Asakusa', 'loach hot pot'], 'note': 'Footage: Mixkit, similar scenes, not this shop'},
+  {'say': "The loach hot pot set is four thousand nine hundred eighty yen.", 'video': SV + '4405.mp4', 'vstart': 2, 'tag': '2 · THE SET', 'big': '¥4,980\nSET', 'hl': 0, 'size': 170, 'chips': ['hot pot', 'rice', 'soup'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not this shop'},
+]}

@@ -259,3 +259,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Yu 11/30: check shop facts on the shop's official site (open it in Chrome) — did so for the 12/2–12/4 fixes (all confirmed; Akimitsu caption fixed to 1 min from TX exit A1).
 - Made 12/5: r_v_13 "New Year: check the dates" (H5, T3 timely; Komagata Dozeu closed Dec 31 + 5 December days, HOMMAGE closed Dec 29–Jan 1, special menu Dec 16–Jan 6), r_h4_10 "phone-only bookings" (v1, Izuei: phone only, weekdays 15:00–16:30 eel only).
 - Note: most shops' 2026–27 year-end notices are not up yet (Izuei and Kurofunetei pages still show last year). A second year-end reel waits until mid-December.
+
+## 2026-12-01 08:00 production run
+- summary.md (11/30 15:04 UTC): v1 replica (H4) 5/6 past the batch, median 118, best 167; H5 3/5, median 106; carousels 0/28. Pending r_v_06 solo ramen 111 at 5 h. No ≥1,000 yet.
+- Made 12/6 (facts from official sites in Chrome): r_v_14 Christmas week menu (H5, T3 timely; Ueno Seiyoken Grill Dec 18–25 except 21, lunch ¥12,000 / dinner ¥25,000 + service) and r_h4_11 Edo no-windows rule (v1; Komagata Dozeu since 1801, set ¥4,980).
+- Both aim at the buyer (adults dining at ¥4,000+). Footage swaps: removed a clip with Kobe street signs.
