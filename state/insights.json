@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-11-29T20:41:17.256293+00:00",
+ "fetched_at": "2026-11-30T08:41:00.132168+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 165,
+  "media_count": 166,
   "id": "28241506535529259",
   "followers_count": 26,
-  "follows_count": 224
+  "follows_count": 227
  },
  "media": [
+  {
+   "id": "18047045588833361",
+   "permalink": "https://www.instagram.com/reel/DgWgSB2uKR5/",
+   "timestamp": "2026-11-30T04:05:03+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eating alone in Akihabara? Sit at the counter 🍜 Save this.\n\n",
+   "reach": 111,
+   "views": 116,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5223,
+   "ig_reels_video_view_total_time": 564148
+  },
   {
    "id": "18110029958564635",
    "permalink": "https://www.instagram.com/reel/DgUd0mJssdC/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Yes, some Tokyo cafés still let you smoke inside ☕ Save this",
-   "reach": 131,
-   "views": 148,
+   "reach": 141,
+   "views": 165,
    "likes": 2,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 4161,
-   "ig_reels_video_view_total_time": 540952
+   "ig_reels_avg_watch_time": 4353,
+   "ig_reels_video_view_total_time": 613825
   },
   {
    "id": "18129184843900894",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Paying before you order anything? Some Tokyo bars add a cove",
-   "reach": 161,
-   "views": 204,
+   "reach": 167,
+   "views": 213,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6535,
-   "ig_reels_video_view_total_time": 1045638
+   "ig_reels_avg_watch_time": 6634,
+   "ig_reels_video_view_total_time": 1101374
   },
   {
    "id": "18108038957197086",
@@ -52,14 +69,14 @@
    "media_type": "VIDEO",
    "caption_head": "A bar by Asakusa Station, open since 1880 🥃 Save this.\n\nKami",
    "reach": 104,
-   "views": 120,
+   "views": 121,
    "likes": 1,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 3596,
-   "ig_reels_video_view_total_time": 377603
+   "ig_reels_avg_watch_time": 3578,
+   "ig_reels_video_view_total_time": 379347
   },
   {
    "id": "17980119663170330",
@@ -85,15 +102,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Closed on Monday? 📅\n\n50 of the 310 East Tokyo places I track",
-   "reach": 124,
-   "views": 158,
+   "reach": 125,
+   "views": 159,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4393,
-   "ig_reels_video_view_total_time": 535965
+   "ig_reels_avg_watch_time": 4381,
+   "ig_reels_video_view_total_time": 538880
   },
   {
    "id": "17944423269391665",
@@ -119,7 +136,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Up early with jet lag? Breakfast before 8am near Akihabara ☕",
-   "reach": 75,
+   "reach": 76,
    "views": 79,
    "likes": 0,
    "comments": 0,
@@ -749,7 +766,7 @@
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "A Saturday eating in Kita-Senju 🍡 Four stops, about 10 minut",
    "reach": 7,
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -804,28 +821,13 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2120,
    "ig_reels_video_view_total_time": 12722
-  },
-  {
-   "id": "18387419977232091",
-   "permalink": "https://www.instagram.com/p/Dfvjz1tET1p/",
-   "timestamp": "2026-11-15T01:05:11+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Extra: what to eat after a Japanese sauna 🧖 Yu's rest day at",
-   "reach": 2,
-   "views": 7,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 406,
-  "views": 505,
-  "profile_views": 11,
+  "reach": 296,
+  "views": 365,
+  "profile_views": 7,
   "profile_links_taps": 0,
-  "accounts_engaged": 6
+  "accounts_engaged": 4
  }
 }
