@@ -70,12 +70,13 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 3 | 30.7 | 17% | 0.0 | 0.0 | 0.7 |
 | clean reel (text <10%) | 1 | 4.0 | 36% | 0.0 | 0.0 | 1.0 |
-| hook reel | 14 | 24.6 | 20% | 0.9 | 0.0 | 0.0 |
+| hook reel | 13 | 26.2 | 20% | 0.9 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 96.8 | 20% | 0.5 | 0.0 | 0.6 |
-| stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 111.0 | 23% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 113.0 | 24% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 101.0 | 27% | 0.0 | 0.0 | 0.0 |
+| v1 replica (H4); rule topic | 1 | 108.0 | 56% | 0.9 | 0.0 | 0.0 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 167.0 | 52% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); topic = surprising rule | 1 | 141.0 | 41% | 1.4 | 0.0 | 2.0 |
+| v1 replica (H4); topic = surprising rule | 1 | 142.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 88.5 | 42% | 3.2 | 0.0 | 0.2 |
 
 _Not enough reels yet (need n≥3 per arm)._

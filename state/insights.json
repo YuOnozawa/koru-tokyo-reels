@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-11-30T08:41:00.132168+00:00",
+ "fetched_at": "2026-11-30T15:04:37.747105+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 166,
+  "media_count": 167,
   "id": "28241506535529259",
   "followers_count": 26,
-  "follows_count": 227
+  "follows_count": 228
  },
  "media": [
+  {
+   "id": "18005678802001506",
+   "permalink": "https://www.instagram.com/reel/DgXCmkzgAa_/",
+   "timestamp": "2026-11-30T09:05:04+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Travelling with kids? Some Tokyo restaurants say no 👶 Save t",
+   "reach": 108,
+   "views": 145,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6773,
+   "ig_reels_video_view_total_time": 745125
+  },
   {
    "id": "18047045588833361",
    "permalink": "https://www.instagram.com/reel/DgWgSB2uKR5/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating alone in Akihabara? Sit at the counter 🍜 Save this.\n\n",
-   "reach": 111,
-   "views": 116,
+   "reach": 113,
+   "views": 118,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5223,
-   "ig_reels_video_view_total_time": 564148
+   "ig_reels_avg_watch_time": 5299,
+   "ig_reels_video_view_total_time": 582897
   },
   {
    "id": "18110029958564635",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Yes, some Tokyo cafés still let you smoke inside ☕ Save this",
-   "reach": 141,
-   "views": 165,
+   "reach": 142,
+   "views": 166,
    "likes": 2,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 4353,
-   "ig_reels_video_view_total_time": 613825
+   "ig_reels_avg_watch_time": 4373,
+   "ig_reels_video_view_total_time": 620978
   },
   {
    "id": "18129184843900894",
@@ -804,30 +821,13 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3048,
    "ig_reels_video_view_total_time": 39629
-  },
-  {
-   "id": "18117184961325010",
-   "permalink": "https://www.instagram.com/reel/Dfv4Xh0BZUL/",
-   "timestamp": "2026-11-15T04:05:33+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "What do you say at a restaurant in Japan? 10 lines 👇\n\nTen li",
-   "reach": 4,
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2120,
-   "ig_reels_video_view_total_time": 12722
   }
  ],
  "account_daily": {
-  "reach": 296,
-  "views": 365,
+  "reach": 407,
+  "views": 507,
   "profile_views": 7,
   "profile_links_taps": 0,
-  "accounts_engaged": 4
+  "accounts_engaged": 5
  }
 }
