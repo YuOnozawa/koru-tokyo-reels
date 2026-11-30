@@ -1609,7 +1609,7 @@
   "station": "JR Ueno",
   "walk_min": 3,
   "hours": "10:30-21:00 (LO 20:30)",
-  "closed_days": "Irregular",
+  "closed_days": "Irregular (official site)",
   "lunch_price_yen": "620-980",
   "dinner_price_yen": "620-980",
   "budget_band": "under1500",
@@ -1635,7 +1635,7 @@
   "house_rules": [
    "No bookings"
   ],
-  "rules_checked": "2026-11-14"
+  "rules_checked": "2026-11-30 (official site: hours, LO, ¥840; payment methods not listed)"
  },
  {
   "name_en": "Ponta Honke",
@@ -4196,7 +4196,11 @@
   "checked": "2026-11-29",
   "kind": "meal",
   "lunch_ok": true,
-  "dinner_ok": true
+  "dinner_ok": true,
+  "house_rules": [
+   "Cards: Visa, JCB, Mastercard, Amex, Diners, UnionPay, iD, Rakuten Edy (official page)"
+  ],
+  "rules_checked": "2026-11-30 (official page)"
  },
  {
   "name_en": "Yakiton Genki",
@@ -4206,7 +4210,7 @@
   "station": "Akihabara (JR)",
   "walk_min": 3,
   "hours": "Mon-Sat 17:00-24:00 (LO 23:00); Sun & holidays 15:00-22:00 (LO 21:00)",
-  "closed_days": "None (open daily; check New Year)",
+  "closed_days": "None; year-end and New Year: check (official site)",
   "lunch_price_yen": "n/a",
   "dinner_price_yen": "about 3000",
   "budget_band": "1500-4000",
@@ -4223,7 +4227,11 @@
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": false,
-  "dinner_ok": true
+  "dinner_ok": true,
+  "house_rules": [
+   "No credit cards (official site)"
+  ],
+  "rules_checked": "2026-11-30 (official site)"
  },
  {
   "name_en": "Shingari",
@@ -6508,7 +6516,7 @@
   "station": "Asakusa",
   "walk_min": "unknown",
   "hours": "Wed-Sun 11:30-15:00 (LO 12:30), 18:00-22:30 (LO 19:30) (Tabelog, Nov 2026)",
-  "closed_days": "Monday and Tuesday",
+  "closed_days": "Monday and Tuesday; Dec 2026: open Dec 22 and 28, closed Dec 26 and Dec 29-Jan 1; Jan 2027: open Jan 2-6, closed Jan 7-13 (official site)",
   "lunch_price_yen": "from 18000",
   "dinner_price_yen": "from 38500",
   "budget_band": "10000plus",
@@ -6538,12 +6546,12 @@
    "Non-smoking"
   ],
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13008700/",
-  "rules_checked": "2026-11-29",
+  "rules_checked": "2026-11-30 (official site)",
   "special_periods": [
    {
     "from": "2026-12-16",
     "to": "2027-01-06",
-    "note": "Special courses and irregular opening days; regular prices and hours do not apply. Check the official site before booking."
+    "note": "Special courses only: lunch ¥28,000 or ¥50,000, dinner ¥50,000 (tax incl., 15% service extra). Closed Dec 26 and Dec 29-Jan 1; open Jan 2-6 (official site, checked 2026-11-30)."
    }
   ],
   "price_note": "Regular menu prices from the official site (reported by Yu, 2026-11-29): tax included, 15% service charge extra. Not valid Dec 16 to Jan 6."
@@ -6683,10 +6691,10 @@
   "name_ja": "天麩羅 秋光",
   "area": "Asakusa",
   "genre": "Tempura (also takeout)",
-  "station": "Asakusa (Tsukuba Express)",
+  "station": "Asakusa (Tsukuba Express) exit A1, 1 min; Tawaramachi (Ginza Line) 5 min",
   "walk_min": 2,
   "hours": "10:30-21:00 (LO 20:00)",
-  "closed_days": "None (open daily)",
+  "closed_days": "None (open daily, per official site)",
   "lunch_price_yen": "1000-2000",
   "dinner_price_yen": "2000-3000",
   "budget_band": "1500-4000",
@@ -6703,7 +6711,11 @@
   "checked": "2026-11-29",
   "kind": "meal",
   "lunch_ok": true,
-  "dinner_ok": true
+  "dinner_ok": true,
+  "house_rules": [
+   "Cards: Visa, Mastercard, JCB, Amex, Diners (official site)"
+  ],
+  "rules_checked": "2026-11-30 (official site)"
  },
  {
   "name_en": "Kameju",
