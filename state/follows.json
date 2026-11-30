@@ -1791,6 +1791,20 @@
    "liked": true,
    "at": "2026-11-30T21:24:00+09:00",
    "source": "location recent: Ueno Park (visitor)"
+  },
+  {
+   "user": "yayio308",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-01T06:23:45+09:00",
+   "source": "location recent: Ueno Park (traveler, travel map tag)"
+  },
+  {
+   "user": "kvntzn_",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-01T06:23:45+09:00",
+   "source": "location recent: Ueno Park (family trip, Tokyo 26)"
   }
  ],
  "candidates": [],
@@ -1983,7 +1997,8 @@
   "2026-11-29 06:20 JST run (Mac): 2 follows+likes, 2 comments (from now 2-3 comments per run, travelers only; no research questions to customers, Yu 11/29). ptown357 followed back after the izakaya comment. 0 DM requests.",
   "2026-11-29 21:20 JST run (Mac): 4 follows+likes, 2 comments (4 today). No new followers to follow back, no keyword comments, 0 DM requests. Skipped clintron1000 (looks resident).",
   "2026-11-30 06:20 JST run (Mac): 3 follows+likes, 2 comments. drodriguezpb_ followed back after the comment; madzia.dziedzic liked the comment. No keyword comments, 0 DM requests. Skipped marisa.smokeblue (resident).",
-  "2026-11-30 21:20 JST run (Mac): 1 follow+like, 1 comment (3 today). isit_liaaa replied thanks to the Ameyoko comment. Skipped cleoangl_ (coach), atticuswarhol (artist/business), bubble_tea_kinz (lives part-time in Tokyo), leonitafajri (shopping service). No keyword comments, 0 DM requests."
+  "2026-11-30 21:20 JST run (Mac): 1 follow+like, 1 comment (3 today). isit_liaaa replied thanks to the Ameyoko comment. Skipped cleoangl_ (coach), atticuswarhol (artist/business), bubble_tea_kinz (lives part-time in Tokyo), leonitafajri (shopping service). No keyword comments, 0 DM requests.",
+  "2026-12-01 06:20 JST run (Mac): 2 follows+likes, 1 comment. Skipped william_colbing, iki_rxn, kumaripriya4323 (residents). No keyword comments, 0 DM requests."
  ],
  "dm_log": [
   {
@@ -2418,6 +2433,13 @@
    "text": "Lovely autumn day! For a sweet break near Ueno Park, Anmitsu Mihashi (3 min from JR Ueno, Shinobazu exit) serves cream anmitsu for ¥840. Open 10:30–21:00, last order 20:30.",
    "at": "2026-11-30T21:24:00+09:00",
    "basis": "Mihashi official site (checked 2026-11-30): Ueno main shop 10:30-21:00 (LO 20:30), cream anmitsu 840 yen, JR Ueno Shinobazu exit 3 min"
+  },
+  {
+   "user": "kvntzn_",
+   "post": "DgXn1IOmNX4",
+   "text": "Nice day in Ueno! If you want eel nearby, Izuei Honten by Shinobazu Pond is open 11:00–21:00 (last order 20:15). Bookings are by phone only, and weekdays 15:00–16:30 it serves just unaju and kabayaki.",
+   "at": "2026-12-01T06:23:45+09:00",
+   "basis": "Izuei official site (checked 2026-11-30): Honten 11:00-21:00 (LO 20:15), phone-only bookings, weekdays 15:00-16:30 unaju and kabayaki only"
   }
  ]
 }
