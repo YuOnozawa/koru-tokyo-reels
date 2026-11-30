@@ -1541,8 +1541,8 @@
   "genre": "Unagi (eel)",
   "station": "Ueno-Hirokoji (Ginza Line) Exit A3",
   "walk_min": 3,
-  "hours": "11:00-21:00 (L.O. 20:15)",
-  "closed_days": "Dec 31-Jan 1 (otherwise open year-round)",
+  "hours": "11:00-21:00 (L.O. 20:15) (official site)",
+  "closed_days": "Open year-round (official site); year-end and New Year hours are posted on the official site in December",
   "lunch_price_yen": "3630-5830",
   "dinner_price_yen": "3630-8800+",
   "budget_band": "4000-10000",
@@ -1555,7 +1555,9 @@
   "sources": [
    "https://www.mapple.net/original/451861/",
    "https://trulytokyo.com/izuei-honten/",
-   "https://www.timeout.com/tokyo/restaurants/izu-ei"
+   "https://www.timeout.com/tokyo/restaurants/izu-ei",
+   "https://izuei.co.jp/shop/",
+   "https://izuei.co.jp/shopinfo/825/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
@@ -1567,11 +1569,13 @@
    "Private rooms: 15% service charge, 3+ people",
    "Weekday evenings and weekends: private rooms from the Matsu course (¥8,800+)",
    "Table seats can't be booked; window seats can't be requested",
-   "Cards, PayPay, Alipay OK; no e-money"
+   "Cards, PayPay, Alipay OK; no e-money",
+   "Bookings by phone only (official site)",
+   "Weekdays 15:00-16:30: only unaju and kabayaki are served (official site)"
   ],
   "review_summary": "20 latest Tabelog reviews (Nov 12, 2026): view of Shinobazu Pond 9/20, old-shop feel 10/20, foreign guests mentioned 4/20.",
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131101/13003586/",
-  "rules_checked": "2026-11-12"
+  "rules_checked": "2026-11-30 (official site)"
  },
  {
   "name_en": "Usagiya",
@@ -5937,8 +5941,8 @@
   "genre": "Dozeu (loach hotpot), Edo-style",
   "station": "Asakusa (Ginza Line)",
   "walk_min": 2,
-  "hours": "11:00-21:00 per Retty (Feb 2026); other listings show last close at 20:00-20:30",
-  "closed_days": "None (open daily; closed Dec 31 and Jan 1)",
+  "hours": "11:00-20:30 (LO 20:00) (official site, Nov 2026)",
+  "closed_days": "December 2026: closed Dec 1, 7, 10, 14, 21 and 31 (official site); other months posted monthly on the official site",
   "lunch_price_yen": "2000-3000",
   "dinner_price_yen": "3000-4000",
   "budget_band": "1500-4000",
@@ -5946,17 +5950,19 @@
   "english_menu": "unknown",
   "reservation": "unknown",
   "what_to_order": "Dozeu nabe (small loach simmered in a shallow iron pot, topped with chopped green onion)",
-  "tourist_tip": "Credit cards accepted. Private rooms need a phone booking. Confirm closing time before a late visit, as listings differ.",
+  "tourist_tip": "Credit cards accepted. Private rooms need a phone booking. Closed days change month to month; the official site lists them.",
   "yu_pick": false,
   "sources": [
    "https://retty.me/restaurant/100000009912/",
    "https://gurunavi.com/en/g492118/rev/rst/",
-   "https://www.mec-h.com/town/mh-ueno/74"
+   "https://www.mec-h.com/town/mh-ueno/74",
+   "https://dozeu.com/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": true,
-  "dinner_ok": true
+  "dinner_ok": true,
+  "rules_checked": "2026-11-30 (official site)"
  },
  {
   "name_en": "Dozeu Iidaya",

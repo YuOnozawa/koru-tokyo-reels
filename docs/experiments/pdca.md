@@ -253,3 +253,9 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Made 12/4 (both H5, problem opener, upper-band rules checked on Tabelog 11/29): r_v_11 "read the small print before you book" (solo = phone only, counter 13+, courses only),
   r_v_12 "10% service charge?" (Isegen after 4pm, Kameya otoshi only with alcohol, Kurofunetei none).
 - Watch: do upper-band rule reels reach as far as cheap-eats ones (late night 138, cash only 115)? If not, reach reels stay broad and the upper-band content lives on the sales page.
+
+## 2026-11-30 08:00 production run
+- summary.md (11/29 20:41 UTC): v1 replica 3/4 batch (median 108), H5 3/5 (median 106), carousels 0/28. Early: r_h4_05 cover 157 at 11 h, r_h4_06 smoking 121 at 6 h — both rule/charge openers in the v1 format, both past the batch. Followers 25+ (drodriguezpb_ followed back after a comment).
+- Yu 11/30: check shop facts on the shop's official site (open it in Chrome) — did so for the 12/2–12/4 fixes (all confirmed; Akimitsu caption fixed to 1 min from TX exit A1).
+- Made 12/5: r_v_13 "New Year: check the dates" (H5, T3 timely; Komagata Dozeu closed Dec 31 + 5 December days, HOMMAGE closed Dec 29–Jan 1, special menu Dec 16–Jan 6), r_h4_10 "phone-only bookings" (v1, Izuei: phone only, weekdays 15:00–16:30 eel only).
+- Note: most shops' 2026–27 year-end notices are not up yet (Izuei and Kurofunetei pages still show last year). A second year-end reel waits until mid-December.

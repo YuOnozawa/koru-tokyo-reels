@@ -258,3 +258,10 @@ V3['h4_09_last_order'] = {'speed': 1.25, 'beats': [
   {'say': "{Tatsumiya|tɑtsumijɑ} in {Akihabara|ɑkihɑbɑɾɑ} closes at eleven. Last order: ten-thirty.", 'video': SV + '51241.mp4', 'vstart': 1, 'tag': '1 · TATSUMIYA', 'big': '23:00\nLO 22:30', 'hl': 1, 'size': 150, 'chips': ['sukiyaki set', 'cards OK'], 'note': 'Footage: Mixkit, similar scenes, not these shops'},
   {'say': "Most places on my list stop orders thirty minutes or more before closing. Arrive early.", 'video': SV + '4451.mp4', 'vstart': 2, 'tag': '2 · ON MY LIST', 'big': '92 OF 107', 'hl': 0, 'size': 150, 'chips': ['30+ min before close'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not these shops'},
 ]}
+# ---- 11/30 run: H4a arm (v1 format), 12/5 17:00. Rule topic. Facts: Izuei official site (izuei.co.jp/shop, /shopinfo/825), opened in Chrome 2026-11-30:
+# Honten bookings by phone only; weekdays 15:00-16:30 only unaju and kabayaki; 11:00-21:00 (L.O. 20:15).
+V3['h4_10_phone_booking'] = {'speed': 1.25, 'beats': [
+  {'say': "Some Tokyo restaurants still take bookings by phone only.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': 'TOKYO RULE', 'big': 'PHONE\nONLY', 'hl': 1, 'size': 190, 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not these shops'},
+  {'say': "{Izuei|izuei}, the eel house in {Ueno|ueno}: bookings by phone only.", 'video': SV + '4437.mp4', 'vstart': 2, 'tag': '1 · IZUEI HONTEN', 'big': 'CALL TO\nBOOK', 'hl': 1, 'size': 160, 'chips': ['eel', 'Ueno'], 'note': 'Footage: Mixkit, similar scenes, not these shops'},
+  {'say': "Weekdays, three to four-thirty: eel only.", 'video': SV + '4451.mp4', 'vstart': 2, 'tag': '2 · WEEKDAYS', 'big': '15:00–16:30\nEEL ONLY', 'hl': 1, 'size': 130, 'chips': ['unaju', 'kabayaki'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not these shops'},
+]}

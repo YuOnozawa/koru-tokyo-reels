@@ -1,0 +1,20 @@
+{
+ "id": "v_13_new_year",
+ "note": "reel only (H5 stock video + AI voice, problem opener). T3 = H6 timely topic (year-end / New Year). Facts from official sites opened in Chrome on 2026-11-30: Komagata Dozeu (dozeu.com) December closed days 1, 7, 10, 14, 21, 31, hours 11:00-20:30 (LO 20:00); HOMMAGE (hommage-arai.com) Dec 16-Jan 6 special courses only, dinner 50,000 yen tax incl. + 15% service, closed Dec 26 and Dec 29-Jan 1, open Jan 2-6. 'Shops post year-end hours in December': Izuei posted 2025-12-01, Kurofunetei 2025-12-30 (their official sites). Footage: Mixkit, similar scenes, not these shops.",
+ "hook": {
+  "q_jp": "年末年始の東京、\n予約の前に確認",
+  "sub_jp": "大みそかと正月は、店の暦が変わる",
+  "sub_en": "Eating out in Tokyo over New Year? Check the dates first",
+  "video": "4404", "vstart": 1, "vpos": 0.5,
+  "say": "Eating out in Tokyo over New Year? Check the dates before you book.",
+  "beats": [
+   {"video": "4405", "vstart": 1, "vpos": 0.5, "jp": "駒形どぜう：12月31日は休み", "sub_en": "Komagata Dozeu, Asakusa · closed Dec 31, plus Dec 1, 7, 10, 14, 21",
+    "say": "Komagata Dozeu, the loach hot pot house in Asakusa, is closed on December thirty-first, and on five other days in December."},
+   {"video": "4452", "vstart": 1, "vpos": 0.5, "jp": "オマージュ：12/29〜1/1休み", "sub_en": "HOMMAGE, Asakusa · closed Dec 29–Jan 1 · special menu only Dec 16–Jan 6",
+    "say": "Hommage, the French restaurant in Asakusa, closes from December twenty-ninth to January first, and serves special courses only from December sixteenth to January sixth."}
+  ],
+  "end_video": "4401", "end_vstart": 1,
+  "end_jp": "年末の営業は、店の公式サイトで。", "end_en": "Shops post year-end hours on their own sites",
+  "end_say": "Many shops post their year-end hours on their own website in December. Check there."
+ }
+}
