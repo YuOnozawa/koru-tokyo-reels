@@ -1,0 +1,20 @@
+{
+ "id": "v_15_before_four",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Buyer topic (adults at ¥4,000+ places). Facts from Unagi Komagata Maekawa official site (unagi-maekawa.com/shop/, Asakusa main shop), opened in Chrome 2026-12-02: 11:30-21:00 (LO 20:30); unaju from 6,300 yen; from 16:00 a 10% service charge is added to menu prices; private rooms +10% at lunch, +15% at night; shoes off at the entrance; cash, Visa, Mastercard, Amex, JCB, Diners. Footage: Mixkit, similar scenes, not this shop.",
+ "hook": {
+  "q_jp": "浅草のうなぎ、\n16時で会計が変わる",
+  "sub_jp": "夕方4時から、サービス料10%",
+  "sub_en": "Eel in Asakusa? The bill changes at 4 p.m.",
+  "video": "4404", "vstart": 1, "vpos": 0.5,
+  "say": "Eel in Asakusa? At some places, the bill changes at four p.m.",
+  "beats": [
+   {"video": "4452", "vstart": 1, "vpos": 0.5, "jp": "駒形 前川：16時から+10%", "sub_en": "Komagata Maekawa · unaju from ¥6,300 · +10% service from 4 p.m.",
+    "say": "Komagata Maekawa, the eel house by the Sumida River. Unaju starts at six thousand three hundred yen. From four p.m., a ten percent service charge is added."},
+   {"video": "4403", "vstart": 1, "vpos": 0.5, "jp": "個室は昼+10%・夜+15%", "sub_en": "Private room · +10% at lunch · +15% at night",
+    "say": "A private room adds ten percent at lunch, and fifteen percent at night."}
+  ],
+  "end_video": "4401", "end_vstart": 1,
+  "end_jp": "4時前に入れば、サービス料なし。", "end_en": "Eat before 4 p.m. to skip the service charge",
+  "end_say": "Eat before four p.m. to skip the service charge."
+ }
+}

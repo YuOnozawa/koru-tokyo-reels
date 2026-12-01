@@ -6281,7 +6281,7 @@
   "genre": "Unagi (grilled eel)",
   "station": "Asakusa (Ginza Line)",
   "walk_min": 1,
-  "hours": "11:30-21:00 (LO 20:30)",
+  "hours": "11:30-21:00 (LO 20:30) (official site)",
   "closed_days": "None (open daily)",
   "lunch_price_yen": "4000-5000",
   "dinner_price_yen": "8000-10000",
@@ -6289,11 +6289,12 @@
   "awards": [],
   "english_menu": "unknown",
   "reservation": "recommended",
-  "what_to_order": "Unaju; eel courses (e.g. Komagata course 17500, Maekawa full eel course 20000)",
+  "what_to_order": "Unaju from ¥6,300 (official site); eel courses ¥15,000-24,000, booking needed for some",
   "tourist_tip": "Cards (Visa, Mastercard, Amex, Diners, JCB) and PayPay accepted. Bookable online via Rakuten Gurunavi or by phone (03-3841-6314). Komagata 2-chome, by the Sumida River.",
   "yu_pick": false,
   "sources": [
-   "https://retty.me/area/PRE13/ARE9/SUB902/100000705685/"
+   "https://retty.me/area/PRE13/ARE9/SUB902/100000705685/",
+   "https://www.unagi-maekawa.com/shop/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
@@ -6302,13 +6303,15 @@
   "tabelog_score": 3.46,
   "tabelog_reviews": 553,
   "house_rules": [
-   "From 16:00, 10% service charge added",
-   "Private rooms by phone: +10% lunch, +15% from 16:00",
-   "Cards and PayPay OK"
+   "From 16:00, 10% service charge added (official site)",
+   "Private rooms: +10% lunch, +15% evening (official site)",
+   "Shoes off at the entrance (official site)",
+   "Non-smoking (official site)",
+   "Cash, Visa, Mastercard, Amex, JCB, Diners (official site)"
   ],
   "review_summary": "20 latest Tabelog reviews (Nov 12, 2026): Sumida River/Skytree view 15/20, lighter sauce 8/20, shirayaki 8/20, polite staff 5/20.",
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13003666/",
-  "rules_checked": "2026-11-12"
+  "rules_checked": "2026-12-02 (official site)"
  },
  {
   "name_en": "Mont Blanc Asakusa",
@@ -9371,8 +9374,9 @@
   "station": "JR Ueno (Park Exit)",
   "what_to_order": "French courses; Christmas menu Dec 18-25, 2026 (not Dec 21): lunch ¥12,000, dinner ¥25,000, tax included, service charge extra",
   "house_rules": [
-   "Service charge added to menu prices (official site)",
-   "Private rooms available (official site)"
+   "Dinner by reservation only: book by 16:00 the day before; Tuesday dinner by Sunday 16:00 (official site)",
+   "Prices tax included, service charge extra (official site)",
+   "3 private rooms (official site)"
   ],
   "special_periods": [
    {
@@ -9384,7 +9388,10 @@
   "sources": [
    "https://www.seiyoken.co.jp/c/archives/news/5433"
   ],
-  "rules_checked": "2026-12-01 (official site)",
-  "tourist_tip": "French cooking since 1872, inside Ueno Park."
+  "rules_checked": "2026-12-02 (official site)",
+  "tourist_tip": "French cooking since 1872, inside Ueno Park.",
+  "hours": "Lunch 11:00-15:00 (LO 14:00; weekends and holidays to 16:00); dinner 17:00-21:00 (LO 20:00), reservation only (official site)",
+  "closed_days": "Monday (official site)",
+  "reservation": "needed for dinner (by 16:00 the day before)"
  }
 ]

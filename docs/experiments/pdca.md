@@ -264,3 +264,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - summary.md (11/30 15:04 UTC): v1 replica (H4) 5/6 past the batch, median 118, best 167; H5 3/5, median 106; carousels 0/28. Pending r_v_06 solo ramen 111 at 5 h. No ≥1,000 yet.
 - Made 12/6 (facts from official sites in Chrome): r_v_14 Christmas week menu (H5, T3 timely; Ueno Seiyoken Grill Dec 18–25 except 21, lunch ¥12,000 / dinner ¥25,000 + service) and r_h4_11 Edo no-windows rule (v1; Komagata Dozeu since 1801, set ¥4,980).
 - Both aim at the buyer (adults dining at ¥4,000+). Footage swaps: removed a clip with Kobe street signs.
+
+## 2026-12-02 08:00 production run
+- summary.md (12/1 15:05 UTC): v1 replica 5/6 past the batch (median 118); H5 now 4/6 (median 110, best 139). r_h4_07 kids 111 at 17 h. Carousels 0/28. No ≥1,000 yet.
+- Made 12/7 (buyer topics, official sites in Chrome): r_v_15 "eel bill changes at 4 p.m." (H5; Komagata Maekawa +10% service from 16:00, private room +10%/+15%), r_h4_12 "book by 4 p.m. the day before" (v1; Seiyoken Grill dinner reservation only, closed Mondays).
+- Both are money/booking rules at ¥4,000+ places — the same kind of opener (cover charge 157, smoking 121) that passes the batch.

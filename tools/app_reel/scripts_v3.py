@@ -273,3 +273,11 @@ V3['h4_11_no_windows'] = {'speed': 1.25, 'beats': [
   {'say': "So {Komagata Dozeu|komɑgɑtɑ doʊzeʊ} in {Asakusa|ɑsɑkusɑ}, open since eighteen oh one, still has no upstairs windows on the street.", 'video': SV + '4403.mp4', 'vstart': 2, 'tag': '1 · KOMAGATA DOZEU', 'big': 'SINCE\n1801', 'hl': 1, 'size': 170, 'chips': ['Asakusa', 'loach hot pot'], 'note': 'Footage: Mixkit, similar scenes, not this shop'},
   {'say': "The loach hot pot set is four thousand nine hundred eighty yen.", 'video': SV + '4405.mp4', 'vstart': 2, 'tag': '2 · THE SET', 'big': '¥4,980\nSET', 'hl': 0, 'size': 170, 'chips': ['hot pot', 'rice', 'soup'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not this shop'},
 ]}
+# ---- 12/2 run: H4a arm (v1 format), 12/7 17:00. Rule topic. Facts: Ueno Seiyoken official site, Honten Grill page (news/5433), opened in Chrome 2026-12-02:
+# dinner 17:00(17:30)-21:00 (LO 20:00) by reservation only, book by 16:00 the day before; closed Mondays, so Tuesday dinner must be booked by Sunday 16:00;
+# lunch 11:00-15:00 (LO 14:00), weekday lunch 7,000 yen (to Dec 17), tax incl., service extra.
+V3['h4_12_book_by_four'] = {'speed': 1.25, 'beats': [
+  {'say': "Some Tokyo dinners need a booking by four p.m. the day before.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': 'TOKYO RULE', 'big': 'BOOK BY\n16:00', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not this restaurant'},
+  {'say': "{Ueno|ueno} {Seiyoken|seiːjoʊken} Grill: dinner is by reservation only.", 'video': SV + '33237.mp4', 'vstart': 2, 'tag': '1 · SEIYOKEN GRILL', 'big': 'DINNER\nBOOKED ONLY', 'hl': 1, 'size': 150, 'chips': ['Ueno Park', 'French'], 'note': 'Footage: Mixkit, similar scenes, not this restaurant'},
+  {'say': "Closed Mondays, so for Tuesday dinner, book by Sunday, four p.m.", 'video': SV + '4448.mp4', 'vstart': 2, 'tag': '2 · TUESDAY', 'big': 'BOOK BY\nSUNDAY', 'hl': 1, 'size': 170, 'chips': ['closed Mon'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not this restaurant'},
+]}
