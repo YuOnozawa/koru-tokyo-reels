@@ -49,7 +49,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 19 | 2.2 | – | 0.0 | 0.0 | 0.1 |
+| carousel | 19 | 2.3 | – | 0.0 | 0.0 | 0.1 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 17 | 25.7 | 21% | 0.1 | 0.0 | 0.2 |
+| A | 17 | 25.8 | 21% | 0.1 | 0.0 | 0.2 |
 | B | 20 | 14.3 | 20% | 0.6 | 0.0 | 0.2 |
 
 **Suggested verdict:** B wins (+331%)
@@ -74,7 +74,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5) | 5 | 96.8 | 20% | 0.5 | 0.0 | 0.6 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 113.0 | 24% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 101.0 | 27% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); rule topic | 1 | 108.0 | 56% | 0.9 | 0.0 | 0.0 |
+| v1 replica (H4); rule topic | 1 | 111.0 | 56% | 0.9 | 0.0 | 0.0 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 167.0 | 52% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 142.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 88.5 | 42% | 3.2 | 0.0 | 0.2 |
