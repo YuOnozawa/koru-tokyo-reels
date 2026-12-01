@@ -1819,6 +1819,20 @@
    "liked": true,
    "at": "2026-12-01T21:23:46+09:00",
    "source": "location recent: Ueno Park (Christmas market post)"
+  },
+  {
+   "user": "emioutofoffice",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-02T06:23:33+09:00",
+   "source": "location recent: Ueno Park (UK traveler, ski season trip)"
+  },
+  {
+   "user": "ashjane_96",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-02T06:23:33+09:00",
+   "source": "location recent: Akihabara (US traveler)"
   }
  ],
  "candidates": [],
@@ -2013,7 +2027,8 @@
   "2026-11-30 06:20 JST run (Mac): 3 follows+likes, 2 comments. drodriguezpb_ followed back after the comment; madzia.dziedzic liked the comment. No keyword comments, 0 DM requests. Skipped marisa.smokeblue (resident).",
   "2026-11-30 21:20 JST run (Mac): 1 follow+like, 1 comment (3 today). isit_liaaa replied thanks to the Ameyoko comment. Skipped cleoangl_ (coach), atticuswarhol (artist/business), bubble_tea_kinz (lives part-time in Tokyo), leonitafajri (shopping service). No keyword comments, 0 DM requests.",
   "2026-12-01 06:20 JST run (Mac): 2 follows+likes, 1 comment. Skipped william_colbing, iki_rxn, kumaripriya4323 (residents). No keyword comments, 0 DM requests.",
-  "2026-12-01 21:20 JST run (Mac): 2 follows+likes, 1 comment (2 today). hi.mynameisyaya followed us (already following). Skipped bina3260 (resident). No keyword comments, 0 DM requests."
+  "2026-12-01 21:20 JST run (Mac): 2 follows+likes, 1 comment (2 today). hi.mynameisyaya followed us (already following). Skipped bina3260 (resident). No keyword comments, 0 DM requests.",
+  "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests."
  ],
  "dm_log": [
   {
@@ -2462,6 +2477,20 @@
    "text": "Gorgeous colors! If you want a special dinner in the park, Ueno Seiyoken Grill (French cooking since 1872) serves a Christmas menu Dec 18–25, except the 21st: lunch ¥12,000, dinner ¥25,000, tax included, service charge extra.",
    "at": "2026-12-01T21:23:46+09:00",
    "basis": "Ueno Seiyoken official site (checked 2026-12-01): Grill Christmas menu Dec 18-25 except Dec 21, lunch 12,000 / dinner 25,000 yen tax incl., service extra; founded 1872"
+  },
+  {
+   "user": "ashjane_96",
+   "post": "DgaX2XYxJdY",
+   "text": "Magikarp taiyaki is too cute! For a proper meal in Akihabara, Tatsumiya on the 8th floor of Yodobashi Akiba serves a beef sukiyaki set for ¥1,628. Open daily 11:00–23:00, last order 22:30, cards OK.",
+   "at": "2026-12-02T06:23:33+09:00",
+   "basis": "Yodobashi Akiba official page (checked 2026-11-30): Tatsumiya beef belly sukiyaki set 1,628 yen, 11:00-23:00 (LO 22:30), cards accepted"
+  },
+  {
+   "user": "emioutofoffice",
+   "post": "DgaEr_NO28w",
+   "text": "Ha, love the festive overload! For a warm-up treat near Ueno Park, Anmitsu Mihashi (3 min from JR Ueno, Shinobazu exit) serves cream anmitsu for ¥840. Open 10:30–21:00, last order 20:30.",
+   "at": "2026-12-02T06:23:33+09:00",
+   "basis": "Mihashi official site (checked 2026-11-30): Ueno main shop 10:30-21:00 (LO 20:30), cream anmitsu 840 yen, JR Ueno Shinobazu exit 3 min"
   }
  ]
 }
