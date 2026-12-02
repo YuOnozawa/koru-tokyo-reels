@@ -1847,6 +1847,34 @@
    "liked": true,
    "at": "2026-12-02T21:24:37+09:00",
    "source": "location recent: Ueno Park (Malaysian traveler)"
+  },
+  {
+   "user": "liock",
+   "state": "following",
+   "liked": false,
+   "at": "2026-12-03T06:24:42+09:00",
+   "source": "follow-back (followed us from a reel)"
+  },
+  {
+   "user": "theecontender",
+   "state": "requested",
+   "liked": false,
+   "at": "2026-12-03T06:24:42+09:00",
+   "source": "follow-back (followed us from a reel; private)"
+  },
+  {
+   "user": "valerie922",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-03T06:24:42+09:00",
+   "source": "location recent: Ueno Park (traveler, Christmas market)"
+  },
+  {
+   "user": "adventureswithjbf",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-03T06:24:42+09:00",
+   "source": "location recent: Akihabara (UK traveler)"
   }
  ],
  "candidates": [],
@@ -2043,7 +2071,8 @@
   "2026-12-01 06:20 JST run (Mac): 2 follows+likes, 1 comment. Skipped william_colbing, iki_rxn, kumaripriya4323 (residents). No keyword comments, 0 DM requests.",
   "2026-12-01 21:20 JST run (Mac): 2 follows+likes, 1 comment (2 today). hi.mynameisyaya followed us (already following). Skipped bina3260 (resident). No keyword comments, 0 DM requests.",
   "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests.",
-  "2026-12-02 21:20 JST run (Mac): 2 follows+likes, 1 comment (3 today). kvntzn_ and emioutofoffice liked our comments. No keyword comments, 0 DM requests. A third browser (Windows, new id 37e0454f) appeared in the connected list; not used."
+  "2026-12-02 21:20 JST run (Mac): 2 follows+likes, 1 comment (3 today). kvntzn_ and emioutofoffice liked our comments. No keyword comments, 0 DM requests. A third browser (Windows, new id 37e0454f) appeared in the connected list; not used.",
+  "2026-12-03 06:20 JST run (Mac): 2 follow-backs (liock, theecontender — both followed us from a reel), 2 follows+likes, 2 comments. being_jordao followed back after yesterday. No keyword comments, 0 DM requests."
  ],
  "dm_log": [
   {
@@ -2513,6 +2542,20 @@
    "text": "Love a proper autumn look! If you want dinner in the park, Ueno Seiyoken Grill (French since 1872) takes dinner by reservation only, booked by 4 p.m. the day before, and it's closed Mondays.",
    "at": "2026-12-02T21:24:37+09:00",
    "basis": "Ueno Seiyoken official site (checked 2026-12-02): Grill dinner reservation only, book by 16:00 the day before; closed Mondays; founded 1872"
+  },
+  {
+   "user": "adventureswithjbf",
+   "post": "DgdTlD5Dd1i",
+   "text": "Great shots! When you need a break from the arcades, Tatsumiya on the 8th floor of Yodobashi Akiba does a beef sukiyaki set for ¥1,628. Open daily 11:00–23:00, last order 22:30, cards OK.",
+   "at": "2026-12-03T06:24:42+09:00",
+   "basis": "Yodobashi Akiba official page (checked 2026-11-30)"
+  },
+  {
+   "user": "valerie922",
+   "post": "Dgdgk2BEtMj",
+   "text": "What a night! If you're back in Ueno, Izuei Honten by Shinobazu Pond serves eel 11:00–21:00 (last order 20:15). Bookings are by phone only, and weekdays 15:00–16:30 it's unaju and kabayaki only.",
+   "at": "2026-12-03T06:24:42+09:00",
+   "basis": "Izuei official site (checked 2026-11-30)"
   }
  ]
 }
