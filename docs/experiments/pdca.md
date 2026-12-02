@@ -274,3 +274,9 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - summary.md (12/2 15:05 UTC): v1 replica 6/7 past the batch (median 114, best 170); H5 4/7 (median 106). Saves 0–2 per reel; profile visits 1 and link taps 0 in the latest account snapshot. Followers 29.
 - Yu 12/3: the purpose is to be relied on by people from overseas; selling is a goal, not the purpose. Strategy is being redone (doc "with KORU マーケティング再設計").
 - No new posts made this run: the queue already holds 12/3–12/7 (10 reels). 12/8 waits for Yu's call on the new direction (e.g. a CTA that makes us easy to ask, fewer reels).
+
+## 2026-12-03 marketing rebuild doc done
+- Doc "with KORU マーケティング再設計" (Claude Docs) filled: 3C, 100 personas, survey, 12 interviews, AIDMA chart, STP, concept test, 4P, 4-week validation, decisions for Yu, sources.
+- Recommendation: free "Ask Yu" window + catch pages first (reliance), paid "Night with Yu" later. Phone booking (C5) dropped.
+- Tallies re-run (survey_tally.py, aidma_flow.py) and match the files. Synthetic data = hypotheses only.
+- Waiting on Yu: ask window (DM rule), bio, forum answering, Yu on camera, hosting nights, payment later.
