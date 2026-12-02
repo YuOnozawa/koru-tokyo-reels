@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 18 | 2.4 | – | 0.0 | 0.0 | 0.1 |
+| carousel | 17 | 2.2 | – | 0.0 | 0.0 | 0.1 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -57,10 +57,10 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 17 | 25.8 | 21% | 0.1 | 0.0 | 0.2 |
-| B | 19 | 14.6 | 20% | 0.6 | 0.0 | 0.2 |
+| A | 16 | 23.1 | 23% | 0.1 | 0.0 | 0.2 |
+| B | 18 | 15.1 | 20% | 0.7 | 0.0 | 0.2 |
 
-**Suggested verdict:** B wins (+356%)
+**Suggested verdict:** B wins (+353%)
 
 ## H16 — The slow magazine-flip reel (design D, ~25 s, no AI voice, real photos) beats the old AI-voice + stock-footage reel on reach and average watch time
 Metric: **reach** · A = magazine reel · B = old reel template · status: running
@@ -68,13 +68,13 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 3 | 30.7 | 17% | 0.0 | 0.0 | 0.7 |
-| clean reel (text <10%) | 1 | 4.0 | 36% | 0.0 | 0.0 | 1.0 |
-| hook reel | 12 | 27.3 | 20% | 1.0 | 0.0 | 0.0 |
+| clean reel (text <10%) | 1 | 5.0 | 32% | 0.0 | 0.0 | 1.0 |
+| hook reel | 11 | 23.5 | 21% | 1.1 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 97.8 | 20% | 0.5 | 0.0 | 0.6 |
-| stock video + AI voice (H5); problem framing | 1 | 38.0 | 12% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem framing | 3 | 45.3 | 19% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 114.0 | 24% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 102.0 | 27% | 0.0 | 0.0 | 0.0 |
-| v1 replica (H4); rule topic | 2 | 113.0 | 47% | 0.4 | 0.0 | 0.0 |
+| v1 replica (H4); rule topic | 2 | 113.5 | 47% | 0.4 | 0.0 | 0.0 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 170.0 | 51% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 143.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 89.5 | 42% | 3.2 | 0.0 | 0.2 |

@@ -1,15 +1,49 @@
 {
- "fetched_at": "2026-12-02T03:00:59.770099+00:00",
+ "fetched_at": "2026-12-02T15:05:00.921849+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 169,
+  "media_count": 171,
   "id": "28241506535529259",
-  "followers_count": 27,
-  "follows_count": 233
+  "followers_count": 29,
+  "follows_count": 236
  },
  "media": [
+  {
+   "id": "17914833888577066",
+   "permalink": "https://www.instagram.com/reel/DgcMOTyxgeA/",
+   "timestamp": "2026-12-02T09:05:20+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Lunch near Senso-ji for under ¥1,000? Yes 🍜 Save this.\n\n1 · ",
+   "reach": 11,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6727,
+   "ig_reels_video_view_total_time": 73998
+  },
+  {
+   "id": "18458232946135772",
+   "permalink": "https://www.instagram.com/reel/Dgbp2IeyXr5/",
+   "timestamp": "2026-12-02T04:04:52+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Hungry at 3pm in Tokyo? Many kitchens close in the afternoon",
+   "reach": 86,
+   "views": 94,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5682,
+   "ig_reels_video_view_total_time": 482985
+  },
   {
    "id": "18145762009614146",
    "permalink": "https://www.instagram.com/reel/DgZncPaN8m3/",
@@ -17,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Can tourists book a table in Tokyo? Not everywhere 📅 Save th",
-   "reach": 111,
-   "views": 138,
+   "reach": 112,
+   "views": 140,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5059,
-   "ig_reels_video_view_total_time": 566695
+   "ig_reels_avg_watch_time": 5171,
+   "ig_reels_video_view_total_time": 584403
   },
   {
    "id": "18043208861844991",
@@ -34,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Vegetarian near Akihabara? Two places to start 🥗 Save this.\n",
-   "reach": 38,
-   "views": 36,
+   "reach": 39,
+   "views": 37,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3478,
-   "ig_reels_video_view_total_time": 128693
+   "ig_reels_avg_watch_time": 3413,
+   "ig_reels_video_view_total_time": 129696
   },
   {
    "id": "18005678802001506",
@@ -590,15 +624,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "What's for breakfast in Naha, Okinawa? 👇\n\nExtra from Okinawa",
-   "reach": 4,
-   "views": 6,
+   "reach": 5,
+   "views": 7,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4500,
-   "ig_reels_video_view_total_time": 27005
+   "ig_reels_avg_watch_time": 3933,
+   "ig_reels_video_view_total_time": 27532
   },
   {
    "id": "18146622445610265",
@@ -791,45 +825,13 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3120,
    "ig_reels_video_view_total_time": 349445
-  },
-  {
-   "id": "18149245759574118",
-   "permalink": "https://www.instagram.com/reel/DfydHZApVo2/",
-   "timestamp": "2026-11-16T04:04:50+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "Where to book eel in Tokyo? 5 places 👇\n\nEel in East Tokyo: f",
-   "reach": 70,
-   "views": 76,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1480,
-   "ig_reels_video_view_total_time": 109538
-  },
-  {
-   "id": "18131632009846656",
-   "permalink": "https://www.instagram.com/p/DfyDrUxkTo4/",
-   "timestamp": "2026-11-16T00:22:18+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "A Saturday eating in Kita-Senju 🍡 Four stops, about 10 minut",
-   "reach": 7,
-   "views": 17,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 263,
-  "views": 352,
-  "profile_views": 5,
+  "reach": 218,
+  "views": 285,
+  "profile_views": 1,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 0
  }
 }
