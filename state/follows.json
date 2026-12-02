@@ -1833,6 +1833,20 @@
    "liked": true,
    "at": "2026-12-02T06:23:33+09:00",
    "source": "location recent: Akihabara (US traveler)"
+  },
+  {
+   "user": "chelsealaneokay",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-02T21:24:37+09:00",
+   "source": "location recent: Ueno Park (traveler from Orlando)"
+  },
+  {
+   "user": "being_jordao",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-02T21:24:37+09:00",
+   "source": "location recent: Ueno Park (Malaysian traveler)"
   }
  ],
  "candidates": [],
@@ -2028,7 +2042,8 @@
   "2026-11-30 21:20 JST run (Mac): 1 follow+like, 1 comment (3 today). isit_liaaa replied thanks to the Ameyoko comment. Skipped cleoangl_ (coach), atticuswarhol (artist/business), bubble_tea_kinz (lives part-time in Tokyo), leonitafajri (shopping service). No keyword comments, 0 DM requests.",
   "2026-12-01 06:20 JST run (Mac): 2 follows+likes, 1 comment. Skipped william_colbing, iki_rxn, kumaripriya4323 (residents). No keyword comments, 0 DM requests.",
   "2026-12-01 21:20 JST run (Mac): 2 follows+likes, 1 comment (2 today). hi.mynameisyaya followed us (already following). Skipped bina3260 (resident). No keyword comments, 0 DM requests.",
-  "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests."
+  "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests.",
+  "2026-12-02 21:20 JST run (Mac): 2 follows+likes, 1 comment (3 today). kvntzn_ and emioutofoffice liked our comments. No keyword comments, 0 DM requests. A third browser (Windows, new id 37e0454f) appeared in the connected list; not used."
  ],
  "dm_log": [
   {
@@ -2491,6 +2506,13 @@
    "text": "Ha, love the festive overload! For a warm-up treat near Ueno Park, Anmitsu Mihashi (3 min from JR Ueno, Shinobazu exit) serves cream anmitsu for ¥840. Open 10:30–21:00, last order 20:30.",
    "at": "2026-12-02T06:23:33+09:00",
    "basis": "Mihashi official site (checked 2026-11-30): Ueno main shop 10:30-21:00 (LO 20:30), cream anmitsu 840 yen, JR Ueno Shinobazu exit 3 min"
+  },
+  {
+   "user": "chelsealaneokay",
+   "post": "DgcNW8DSweg",
+   "text": "Love a proper autumn look! If you want dinner in the park, Ueno Seiyoken Grill (French since 1872) takes dinner by reservation only, booked by 4 p.m. the day before, and it's closed Mondays.",
+   "at": "2026-12-02T21:24:37+09:00",
+   "basis": "Ueno Seiyoken official site (checked 2026-12-02): Grill dinner reservation only, book by 16:00 the day before; closed Mondays; founded 1872"
   }
  ]
 }
