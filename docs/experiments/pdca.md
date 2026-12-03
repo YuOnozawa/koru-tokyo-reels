@@ -280,3 +280,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Recommendation: free "Ask Yu" window + catch pages first (reliance), paid "Night with Yu" later. Phone booking (C5) dropped.
 - Tallies re-run (survey_tally.py, aidma_flow.py) and match the files. Synthetic data = hypotheses only.
 - Waiting on Yu: ask window (DM rule), bio, forum answering, Yu on camera, hosting nights, payment later.
+
+## 2026-12-04 production run (editor memo)
+- Last 24 h-read reels: r_h4_08 booking 112, r_v_08 3 p.m. 107, r_v_07 vegetarian 38, r_v_09 Asakusa cheap 48; r_v_10 cards 37 at 4 h. Rule / problem topics keep passing the batch (~110); "list" topics (vegetarian, cheap lunch) stall at ~40. Still 0 hits.
+- Made 12/8 12:00 r_v_16 late lunch in Ueno (H5; Izuei Honten weekday 15:00–16:30 unaju only + Umegawatei 15:00–17:00 closed; official site re-opened in Mac Chrome 12/4). First day of the one-reel-a-day plan. Dryrun FINISHED, md5 matches.
+- Clip QA: 4451 (izakaya signboard) and 4405/4403 (Senso-ji, wrong area for Ueno) swapped out → 4454 / 33237 / 46122.
