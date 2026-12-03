@@ -1575,7 +1575,7 @@
   ],
   "review_summary": "20 latest Tabelog reviews (Nov 12, 2026): view of Shinobazu Pond 9/20, old-shop feel 10/20, foreign guests mentioned 4/20.",
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131101/13003586/",
-  "rules_checked": "2026-11-30 (official site)"
+  "rules_checked": "2026-12-04 (official site)"
  },
  {
   "name_en": "Usagiya",
@@ -9393,5 +9393,28 @@
   "hours": "Lunch 11:00-15:00 (LO 14:00; weekends and holidays to 16:00); dinner 17:00-21:00 (LO 20:00), reservation only (official site)",
   "closed_days": "Monday (official site)",
   "reservation": "needed for dinner (by 16:00 the day before)"
+ },
+ {
+  "name_en": "Izuei Umegawatei",
+  "name_ja": "伊豆榮 梅川亭",
+  "area": "Ueno",
+  "genre": "Unagi (eel)",
+  "kind": "meal",
+  "station": "JR Ueno (Park Exit)",
+  "walk_min": 5,
+  "hours": "11:00-15:00 (LO 14:30), 17:00-21:00 (LO 20:00) (official site)",
+  "closed_days": "Monday (official site)",
+  "reservation": "phone only (official site)",
+  "house_rules": [
+   "Bookings by phone only (official site)",
+   "Closed 15:00-17:00 between lunch and dinner (official site)"
+  ],
+  "tourist_tip": "Sister shop of Izuei Honten, inside Ueno Park (Ueno Koen 4-34).",
+  "sources": [
+   "https://izuei.co.jp/shop/"
+  ],
+  "rules_checked": "2026-12-04 (official site)",
+  "lunch_ok": true,
+  "dinner_ok": true
  }
 ]

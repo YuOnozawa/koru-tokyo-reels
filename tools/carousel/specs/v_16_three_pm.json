@@ -1,0 +1,36 @@
+{
+ "id": "v_16_three_pm",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Shop-rule pattern (Yu 12/3: one 12:00 reel a day). Facts from Izuei official site (izuei.co.jp/shop/), opened in Mac Chrome 2026-12-04: Honten 11:00-21:00 (LO 20:15), open year-round, weekdays 15:00-16:30 only unaju and kabayaki are served, phone bookings only; Umegawatei (Ueno Park 4-34) 11:00-15:00 (LO 14:30), 17:00-21:00 (LO 20:00), closed Mondays, phone bookings only. Footage: Mixkit, similar scenes, not these shops.",
+ "hook": {
+  "q_jp": "上野で遅めの昼、\n15時に気をつけて",
+  "sub_jp": "午後3時から、メニューや営業が変わる",
+  "sub_en": "Late lunch in Ueno? Watch out for 3 p.m.",
+  "video": "4437",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Late lunch in Ueno? Watch out for three p.m.",
+  "beats": [
+   {
+    "video": "4454",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "伊豆栄本店：平日15時〜はうな重のみ",
+    "sub_en": "Izuei Honten · weekdays 15:00–16:30: unaju and kabayaki only",
+    "say": "Izu-ei Honten, the eel house by Shinobazu Pond, stays open all afternoon. But on weekdays from three to four thirty, it serves only unaju and kabayaki."
+   },
+   {
+    "video": "33237",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "梅川亭：15時〜17時は閉まる",
+    "sub_en": "Izuei Umegawatei, Ueno Park · lunch to 15:00 (last order 14:30) · reopens 17:00 · closed Mondays",
+    "say": "Its sister shop Ume-gawa-tei, inside Ueno Park, stops lunch at three, with last order at two thirty, and reopens at five."
+   }
+  ],
+  "end_video": "46122",
+  "end_vstart": 1,
+  "end_jp": "遅い昼なら、本店でうな重を。",
+  "end_en": "Late lunch? The main shop still serves unaju",
+  "end_say": "Late lunch? Go to the main shop and order the unaju."
+ }
+}
