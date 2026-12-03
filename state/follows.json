@@ -1875,6 +1875,20 @@
    "liked": true,
    "at": "2026-12-03T06:24:42+09:00",
    "source": "location recent: Akihabara (UK traveler)"
+  },
+  {
+   "user": "matt_carrell",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-03T21:30:00+09:00",
+   "source": "location recent: Ueno Park (UK traveler, back in Ueno)"
+  },
+  {
+   "user": "vaasl2701",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-03T21:30:00+09:00",
+   "source": "location recent: Ueno (Ueno Park, museum, Ameyoko)"
   }
  ],
  "candidates": [],
@@ -1934,7 +1948,8 @@
   },
   "kevlinhappy",
   "lisacirque",
-  "crazydudepaul"
+  "crazydudepaul",
+  "ramieseron"
  ],
  "skipped_private": [
   "julie_wilson89",
@@ -2072,7 +2087,8 @@
   "2026-12-01 21:20 JST run (Mac): 2 follows+likes, 1 comment (2 today). hi.mynameisyaya followed us (already following). Skipped bina3260 (resident). No keyword comments, 0 DM requests.",
   "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests.",
   "2026-12-02 21:20 JST run (Mac): 2 follows+likes, 1 comment (3 today). kvntzn_ and emioutofoffice liked our comments. No keyword comments, 0 DM requests. A third browser (Windows, new id 37e0454f) appeared in the connected list; not used.",
-  "2026-12-03 06:20 JST run (Mac): 2 follow-backs (liock, theecontender — both followed us from a reel), 2 follows+likes, 2 comments. being_jordao followed back after yesterday. No keyword comments, 0 DM requests."
+  "2026-12-03 06:20 JST run (Mac): 2 follow-backs (liock, theecontender — both followed us from a reel), 2 follows+likes, 2 comments. being_jordao followed back after yesterday. No keyword comments, 0 DM requests.",
+  "2026-12-03 21:20 run: inbox/requests empty, no keywords; followers all followed back. Skipped the64thgarage (Tokyo resident). 2 follows, 1 comment."
  ],
  "dm_log": [
   {
@@ -2556,6 +2572,13 @@
    "text": "What a night! If you're back in Ueno, Izuei Honten by Shinobazu Pond serves eel 11:00–21:00 (last order 20:15). Bookings are by phone only, and weekdays 15:00–16:30 it's unaju and kabayaki only.",
    "at": "2026-12-03T06:24:42+09:00",
    "basis": "Izuei official site (checked 2026-11-30)"
+  },
+  {
+   "user": "matt_carrell",
+   "post": "Dgb9ns1TuCU",
+   "text": "Glad you made it back to Ueno Park! For a sit-down lunch inside the park, Ueno Seiyoken Grill has served French cooking since 1872: lunch 11:00–15:00 (last order 14:00), closed Mondays.",
+   "at": "2026-12-03T21:30:00+09:00",
+   "basis": "shops.json Ueno Seiyoken Grill (official site, checked 2026-12-02). Note: weekend lunch runs to 16:00"
   }
  ]
 }
