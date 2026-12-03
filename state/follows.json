@@ -1889,6 +1889,20 @@
    "liked": true,
    "at": "2026-12-03T21:30:00+09:00",
    "source": "location recent: Ueno (Ueno Park, museum, Ameyoko)"
+  },
+  {
+   "user": "iamdanialazril",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-04T06:30:00+09:00",
+   "source": "location recent: Akihabara (Malaysian traveler)"
+  },
+  {
+   "user": "chaneriza2824",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-04T06:30:00+09:00",
+   "source": "location recent: Shibuya (tokyotrip)"
   }
  ],
  "candidates": [],
@@ -1949,7 +1963,9 @@
   "kevlinhappy",
   "lisacirque",
   "crazydudepaul",
-  "ramieseron"
+  "ramieseron",
+  "belle.dara",
+  "eatwithshelly"
  ],
  "skipped_private": [
   "julie_wilson89",
@@ -2088,7 +2104,8 @@
   "2026-12-02 06:20 JST run (Mac): 2 follows+likes, 2 comments. Skipped tokyotourguide_ayano (guide), explorerforeverr/athome_peter/masumi.senga (creators/residents, not checked). No keyword comments, 0 DM requests.",
   "2026-12-02 21:20 JST run (Mac): 2 follows+likes, 1 comment (3 today). kvntzn_ and emioutofoffice liked our comments. No keyword comments, 0 DM requests. A third browser (Windows, new id 37e0454f) appeared in the connected list; not used.",
   "2026-12-03 06:20 JST run (Mac): 2 follow-backs (liock, theecontender — both followed us from a reel), 2 follows+likes, 2 comments. being_jordao followed back after yesterday. No keyword comments, 0 DM requests.",
-  "2026-12-03 21:20 run: inbox/requests empty, no keywords; followers all followed back. Skipped the64thgarage (Tokyo resident). 2 follows, 1 comment."
+  "2026-12-03 21:20 run: inbox/requests empty, no keywords; followers all followed back. Skipped the64thgarage (Tokyo resident). 2 follows, 1 comment.",
+  "2026-12-04 06:20 run: inbox/requests empty, no keyword comments; matt_carrell followed back (already following). Asakusa recent returned nothing. 2 follows, 0 comments (no fitting traveler post with an official-checked shop nearby)."
  ],
  "dm_log": [
   {
