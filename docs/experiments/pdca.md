@@ -285,3 +285,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Last 24 h-read reels: r_h4_08 booking 112, r_v_08 3 p.m. 107, r_v_07 vegetarian 38, r_v_09 Asakusa cheap 48; r_v_10 cards 37 at 4 h. Rule / problem topics keep passing the batch (~110); "list" topics (vegetarian, cheap lunch) stall at ~40. Still 0 hits.
 - Made 12/8 12:00 r_v_16 late lunch in Ueno (H5; Izuei Honten weekday 15:00–16:30 unaju only + Umegawatei 15:00–17:00 closed; official site re-opened in Mac Chrome 12/4). First day of the one-reel-a-day plan. Dryrun FINISHED, md5 matches.
 - Clip QA: 4451 (izakaya signboard) and 4405/4403 (Senso-ji, wrong area for Ueno) swapped out → 4454 / 33237 / 46122.
+
+## 2026-12-05 production run (editor memo)
+- 24 h reads: r_v_10 cards 108, r_h4_09 last order 105 (both pass the batch). r_v_12 service charge 85 at 7 h with watch 8.3 s (best watch of the H5 arm); r_v_11 booking small print 11 at 11 h (watch 7.4 s). Buyer topics hold attention; whether they pass the batch is mixed. Still 0 hits.
+- Made 12/9 12:00 r_v_17 monkfish hot pot (Isegen, Kanda; official site opened in Mac Chrome 12/5): courses from ¥9,000, +10% from 16:00, chair table guarantee ¥2,000 per group, walk-in seats kept, closed Mondays. Same H5 format; topic = buyer + winter season.
+- Dryrun FINISHED, md5 matches. Footage: rain walk / teapot / tea pouring / night city (no food, so no wrong dish).
