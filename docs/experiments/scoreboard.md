@@ -71,11 +71,11 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | clean reel (text <10%) | 1 | 5.0 | 32% | 0.0 | 0.0 | 1.0 |
 | hook reel | 9 | 14.3 | 22% | 1.2 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
-| stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 85.0 | 31% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 102.0 | 28% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 67.3 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 108.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 115.0 | 24% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 11.0 | 21% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 14.0 | 18% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 103.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.0 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 171.0 | 51% | 0.0 | 0.0 | 1.0 |

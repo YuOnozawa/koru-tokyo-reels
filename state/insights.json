@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T15:04:05.498948+00:00",
+ "fetched_at": "2026-12-04T20:58:58.656090+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 175,
   "id": "28241506535529259",
   "followers_count": 33,
-  "follows_count": 246
+  "follows_count": 245
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "No tipping in Japan. But a 10% service charge? At some place",
-   "reach": 85,
-   "views": 108,
+   "reach": 102,
+   "views": 124,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8299,
-   "ig_reels_video_view_total_time": 722037
+   "ig_reels_avg_watch_time": 7469,
+   "ig_reels_video_view_total_time": 776830
   },
   {
    "id": "18028177904940691",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booking a nice dinner in Tokyo? Read the small print first 🍶",
-   "reach": 11,
-   "views": 12,
+   "reach": 14,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7433,
-   "ig_reels_video_view_total_time": 81764
+   "ig_reels_avg_watch_time": 6471,
+   "ig_reels_video_view_total_time": 90596
   },
   {
    "id": "18116276954145714",
@@ -832,9 +832,9 @@
   }
  ],
  "account_daily": {
-  "reach": 264,
-  "views": 319,
-  "profile_views": 2,
+  "reach": 284,
+  "views": 341,
+  "profile_views": 5,
   "profile_links_taps": 0,
   "accounts_engaged": 4
  }
