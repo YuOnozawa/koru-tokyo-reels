@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-04T08:02:02.187788+00:00",
+ "fetched_at": "2026-12-04T15:04:05.498948+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 174,
+  "media_count": 175,
   "id": "28241506535529259",
-  "followers_count": 32,
-  "follows_count": 244
+  "followers_count": 33,
+  "follows_count": 246
  },
  "media": [
+  {
+   "id": "17978673138159444",
+   "permalink": "https://www.instagram.com/reel/DghRDgTtc2r/",
+   "timestamp": "2026-12-04T08:23:44+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "No tipping in Japan. But a 10% service charge? At some place",
+   "reach": 85,
+   "views": 108,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8299,
+   "ig_reels_video_view_total_time": 722037
+  },
   {
    "id": "18028177904940691",
    "permalink": "https://www.instagram.com/reel/Dggzaf0uYd7/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booking a nice dinner in Tokyo? Read the small print first 🍶",
-   "reach": 4,
-   "views": 6,
+   "reach": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 14326,
-   "ig_reels_video_view_total_time": 57307
+   "ig_reels_avg_watch_time": 7433,
+   "ig_reels_video_view_total_time": 81764
   },
   {
    "id": "18116276954145714",
@@ -340,13 +357,13 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Extra from Okinawa: a dashi chazuke breakfast in Naha 🍵\n\nFuu",
-   "reach": 4,
-   "views": 5,
-   "likes": 0,
+   "reach": 5,
+   "views": 8,
+   "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "id": "17929186119200852",
@@ -389,8 +406,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Extra from Okinawa: one night in Naha, three stops 🥩🍶🎹\n\n1 · ",
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "likes": 1,
    "comments": 0,
    "saved": 0,
@@ -500,15 +517,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Which tempura in Asakusa? 👇\n\nNo.17 · Asakusa tempura: two ol",
-   "reach": 51,
-   "views": 61,
+   "reach": 52,
+   "views": 62,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3299,
-   "ig_reels_video_view_total_time": 168268
+   "ig_reels_avg_watch_time": 3243,
+   "ig_reels_video_view_total_time": 168662
   },
   {
    "id": "18101702135099957",
@@ -517,8 +534,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Dinner after 10pm in East Tokyo 🌙 Five still serving\n\n① Ajib",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -532,8 +549,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Ueno, slowly: a no-fail day 🌳 Coffee, the park, sweets and y",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -812,30 +829,13 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2803,
    "ig_reels_video_view_total_time": 36443
-  },
-  {
-   "id": "18005252304040021",
-   "permalink": "https://www.instagram.com/reel/Df1B7fRoA3K/",
-   "timestamp": "2026-11-17T04:04:58+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "Which curry in Jimbocho? 5 famous plates 👇\n\nCurry in Jimboch",
-   "reach": 18,
-   "views": 21,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1384,
-   "ig_reels_video_view_total_time": 29070
   }
  ],
  "account_daily": {
-  "reach": 177,
-  "views": 204,
+  "reach": 264,
+  "views": 319,
   "profile_views": 2,
   "profile_links_taps": 0,
-  "accounts_engaged": 3
+  "accounts_engaged": 4
  }
 }
