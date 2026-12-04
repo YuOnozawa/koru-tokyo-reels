@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-03T15:04:39.317186+00:00",
+ "fetched_at": "2026-12-04T08:02:02.187788+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 173,
+  "media_count": 174,
   "id": "28241506535529259",
   "followers_count": 32,
-  "follows_count": 242
+  "follows_count": 244
  },
  "media": [
+  {
+   "id": "18028177904940691",
+   "permalink": "https://www.instagram.com/reel/Dggzaf0uYd7/",
+   "timestamp": "2026-12-04T04:04:38+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Booking a nice dinner in Tokyo? Read the small print first 🍶",
+   "reach": 4,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 14326,
+   "ig_reels_video_view_total_time": 57307
+  },
   {
    "id": "18116276954145714",
    "permalink": "https://www.instagram.com/reel/DgexF52B7Du/",
@@ -18,14 +35,14 @@
    "media_type": "VIDEO",
    "caption_head": "Still open? Check the last-order time ⏰ Save this.\n\n107 plac",
    "reach": 105,
-   "views": 122,
+   "views": 123,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4990,
-   "ig_reels_video_view_total_time": 519004
+   "ig_reels_avg_watch_time": 5000,
+   "ig_reels_video_view_total_time": 525051
   },
   {
    "id": "17975060975962125",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Out of cash in Tokyo? 2 places that take cards 💳 Save this.\n",
-   "reach": 102,
-   "views": 115,
+   "reach": 108,
+   "views": 121,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4028,
-   "ig_reels_video_view_total_time": 431070
+   "ig_reels_avg_watch_time": 4020,
+   "ig_reels_video_view_total_time": 446314
   },
   {
    "id": "17914833888577066",
@@ -102,15 +119,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Vegetarian near Akihabara? Two places to start 🥗 Save this.\n",
-   "reach": 40,
-   "views": 38,
+   "reach": 41,
+   "views": 39,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3364,
-   "ig_reels_video_view_total_time": 131218
+   "ig_reels_avg_watch_time": 3351,
+   "ig_reels_video_view_total_time": 134044
   },
   {
    "id": "18005678802001506",
@@ -187,15 +204,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "A bar by Asakusa Station, open since 1880 🥃 Save this.\n\nKami",
-   "reach": 106,
-   "views": 123,
+   "reach": 107,
+   "views": 124,
    "likes": 2,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 3551,
-   "ig_reels_video_view_total_time": 383572
+   "ig_reels_avg_watch_time": 3530,
+   "ig_reels_video_view_total_time": 384869
   },
   {
    "id": "17980119663170330",
@@ -272,15 +289,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Bring cash in East Tokyo 💴 Save this.\n\nOf the 310 places I t",
-   "reach": 118,
-   "views": 126,
+   "reach": 119,
+   "views": 127,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5064,
-   "ig_reels_video_view_total_time": 602647
+   "ig_reels_avg_watch_time": 5031,
+   "ig_reels_video_view_total_time": 603737
   },
   {
    "id": "18150747166603950",
@@ -387,8 +404,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "No.18 · Akihabara after work: two izakaya 🍶\n\n1 · Akatsuka (s",
-   "reach": 2,
-   "views": 2,
+   "reach": 3,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -812,27 +829,12 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1384,
    "ig_reels_video_view_total_time": 29070
-  },
-  {
-   "id": "17994854538106346",
-   "permalink": "https://www.instagram.com/p/Df0rY6Mm8To/",
-   "timestamp": "2026-11-17T00:47:47+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Where an Akihabara office worker eats lunch 🥢 Yu's five week",
-   "reach": 3,
-   "views": 9,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 331,
-  "views": 396,
-  "profile_views": 3,
+  "reach": 177,
+  "views": 204,
+  "profile_views": 2,
   "profile_links_taps": 0,
   "accounts_engaged": 3
  }

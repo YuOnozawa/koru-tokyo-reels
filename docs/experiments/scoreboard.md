@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 16 | 2.4 | – | 0.0 | 0.0 | 0.2 |
+| carousel | 15 | 2.5 | – | 0.0 | 0.0 | 0.2 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -57,10 +57,10 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 15 | 24.7 | 23% | 0.2 | 0.0 | 0.3 |
-| B | 17 | 9.6 | 19% | 0.7 | 0.0 | 0.4 |
+| A | 15 | 24.8 | 23% | 0.2 | 0.0 | 0.3 |
+| B | 16 | 10.0 | 19% | 0.7 | 0.0 | 0.4 |
 
-**Suggested verdict:** B wins (+319%)
+**Suggested verdict:** B wins (+346%)
 
 ## H16 — The slow magazine-flip reel (design D, ~25 s, no AI voice, real photos) beats the old AI-voice + stock-footage reel on reach and average watch time
 Metric: **reach** · A = magazine reel · B = old reel template · status: running
@@ -70,15 +70,16 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | clean + AI voice, no music (H1) | 3 | 31.3 | 17% | 0.0 | 0.0 | 1.0 |
 | clean reel (text <10%) | 1 | 5.0 | 32% | 0.0 | 0.0 | 1.0 |
 | hook reel | 10 | 14.6 | 21% | 1.1 | 0.0 | 0.0 |
-| stock video + AI voice (H5) | 5 | 98.8 | 20% | 0.5 | 0.0 | 1.0 |
-| stock video + AI voice (H5); problem framing | 3 | 67.0 | 16% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 102.0 | 17% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
+| stock video + AI voice (H5); problem framing | 3 | 67.3 | 16% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 108.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 115.0 | 24% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 4.0 | 41% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 103.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.0 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 171.0 | 51% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 144.0 | 41% | 1.4 | 0.0 | 2.0 |
-| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 90.5 | 42% | 2.9 | 0.0 | 0.5 |
+| v1 replica: stock video + AI voice + big text, short (H4) | 4 | 90.8 | 42% | 2.9 | 0.0 | 0.5 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -104,7 +105,7 @@ Metric: **comp** · A = <=12 s · B = 20 s+ · status: running
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | concrete dish + price | 1 | 48.0 | 18% | 0.0 | 0.0 | 0.0 |
-| hack/data | 2 | 114.0 | 23% | 0.5 | 0.0 | 1.5 |
+| hack/data | 2 | 114.5 | 23% | 0.5 | 0.0 | 1.5 |
 | late-night | 1 | 140.0 | 24% | 1.4 | 0.0 | 2.0 |
 | same topic as r_c_14 (format only) | 1 | 78.0 | 13% | 0.0 | 0.0 | 0.0 |
 
