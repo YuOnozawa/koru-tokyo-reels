@@ -931,35 +931,37 @@
   "genre": "Monkfish hot pot (anko nabe)",
   "station": "Awajicho (Exit A3)",
   "walk_min": 3,
-  "hours": "Tue-Fri 11:30-14:00 (LO 13:30), 17:00-22:00 (LO 21:00); Sat 11:30-15:00 (LO 14:00), 16:00-22:00 (LO 21:00); Sun and holidays 11:30-15:00 (LO 14:00), 16:00-21:00 (LO 20:00) (Tabelog, Nov 2026)",
-  "closed_days": "Monday (April-October: also Sundays and holidays)",
+  "hours": "Weekdays 11:30-14:00 (LO 13:30), 17:00-22:00 (LO 21:00); Sat, Sun, holidays 11:30-15:00 and 16:00-22:00; Sunday closes 21:00 (LO 20:00) (official site)",
+  "closed_days": "Monday (April-October: also Sundays and holidays); summer and year-end breaks (official site)",
   "lunch_price_yen": "up to 3000",
   "dinner_price_yen": "10000-20000",
   "budget_band": "10000plus",
   "awards": [],
   "english_menu": "unknown",
-  "reservation": "Bookable (9 or more by phone)",
-  "what_to_order": "Anko nabe (monkfish hot pot)",
+  "reservation": "Online booking; 9+ by phone; walk-in seats kept (official site)",
+  "what_to_order": "Anko nabe courses: ¥9,000 / ¥11,000 / ¥14,000; ¥18,000 and ¥22,000 by reservation, dinner only (official site)",
   "tourist_tip": "Founded in 1830, in a 1930s building that Tokyo lists as historic. From April to October it is closed on weekends and holidays.",
   "yu_pick": false,
   "sources": [
    "https://visit-chiyoda.tokyo/app/spot/detail/120",
    "https://visit-chiyoda.tokyo/app/spot/detail/277",
-   "https://retty.me/restaurant/100000006212/"
+   "https://retty.me/restaurant/100000006212/",
+   "https://isegen.com/info/",
+   "https://isegen.com/menu-course/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true,
   "house_rules": [
-   "Bookings accepted",
-   "10% service charge after 16:00",
-   "Cards and QR payment OK",
-   "Children welcome",
-   "Non-smoking"
+   "10% service charge from 16:00 (official site)",
+   "Guaranteed chair table: ¥2,000 per group of 1-4; chair private room ¥12,000 (official site)",
+   "Walk-in seats kept even when online slots are full (official site)",
+   "Same-day cancellation: 50% of the course price (official site)",
+   "Groups of 9+ book by phone; whole building non-smoking (official site)"
   ],
   "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13000338/",
-  "rules_checked": "2026-11-29"
+  "rules_checked": "2026-12-05 (official site)"
  },
  {
   "name_en": "Tori Sukiyaki Botan",

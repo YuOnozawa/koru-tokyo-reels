@@ -1,0 +1,36 @@
+{
+ "id": "v_17_monkfish",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Shop-rule pattern, buyer topic (¥4,000+), seasonal (winter hot pot). Facts from Isegen official site (isegen.com/info/, /menu-course/), opened in Mac Chrome 2026-12-05: founded 1830 (Tenpo 1), calls itself Tokyo's only monkfish restaurant; weekdays 11:30-14:00 (LO 13:30), 17:00-22:00 (LO 21:00); Sat/Sun/holidays 11:30-15:00 and 16:00-22:00, Sunday closes 21:00 (LO 20:00); closed Mondays (Apr-Oct also Sun and holidays); courses 9,000 / 11,000 / 14,000 yen (18,000 / 22,000 by reservation, dinner only); from 16:00 a 10% service charge; chair seat guarantee 2,000 yen per group (1-4 people), chair private room 12,000 yen; free seats kept for walk-ins even when online slots are full; same-day cancellation 50% of the course price. Footage: Mixkit, similar scenes, not this shop.",
+ "hook": {
+  "q_jp": "冬のあんこう鍋、\n行く前に知っておくこと",
+  "sub_jp": "神田いせ源、椅子席は確約料",
+  "sub_en": "Monkfish hot pot in Tokyo? Know this first",
+  "video": "35909",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Monkfish hot pot season in Tokyo? Know this before you go.",
+  "beats": [
+   {
+    "video": "46015",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "いせ源：コース9,000円〜、夜+10%",
+    "sub_en": "Isegen, Kanda · since 1830 · courses from ¥9,000 · +10% service from 4 p.m.",
+    "say": "Ee-seh-gen, in Kanda, has served monkfish hot pot since eighteen thirty. Courses start at nine thousand yen, and from four p.m. a ten percent service charge is added."
+   },
+   {
+    "video": "48686",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "椅子席の確約：1組2,000円",
+    "sub_en": "Want chairs? A guaranteed chair table is ¥2,000 per group (1–4 people)",
+    "say": "Want to sit on chairs? A guaranteed chair table costs two thousand yen per group of up to four."
+   }
+  ],
+  "end_video": "46122",
+  "end_vstart": 1,
+  "end_jp": "満席でも当日席あり。月曜休み。",
+  "end_en": "Fully booked online? Walk-in seats are kept. Closed Mondays",
+  "end_say": "Fully booked online? They keep seats for walk-ins. Closed Mondays."
+ }
+}
