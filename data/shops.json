@@ -7494,8 +7494,8 @@
   "genre": "Japanese (kaiseki, sukiyaki)",
   "station": "Keisei Ueno; JR/Ginza Line Ueno about 10 min",
   "walk_min": 7,
-  "hours": "Mon-Sat 11:00-16:00 (LO 15:00), 17:00-22:00 (LO 21:30); Sun and holidays 11:00-16:00 (LO 15:00), 17:00-21:30 (LO 20:30)",
-  "closed_days": "Year-end and New Year holidays only",
+  "hours": "Lunch 11:00- (LO 15:00); dinner Mon-Sat 17:00-22:00 (LO 21:00), Sun/holidays LO 20:30 (official site)",
+  "closed_days": "none (official site)",
   "lunch_price_yen": "3000-4000",
   "dinner_price_yen": "8000-10000",
   "budget_band": "1500-4000",
@@ -7509,7 +7509,9 @@
   "yu_pick": false,
   "sources": [
    "https://tabelog.com/en/tokyo/A1311/A131101/13003560/",
-   "https://tabelog.com/en/tokyo/A1311/A131101/13003560/dtlrvwlst/"
+   "https://tabelog.com/en/tokyo/A1311/A131101/13003560/dtlrvwlst/",
+   "https://www.innsyoutei.jp/access/",
+   "https://www.innsyoutei.jp/food/lunch.html"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
@@ -7520,9 +7522,12 @@
   "review_summary": "20 latest Tabelog reviews (Nov 14, 2026): the setting in Ueno Park 9/20, hanakago basket lunch 6/20, tofu and yuba 6/20, a wait 6/20.",
   "house_rules": [
    "Lunch bookings only for the hanakago sets: weekdays from ¥2,950, weekends and holidays from ¥4,180",
-   "Cards OK; no e-money or QR pay"
+   "Cards OK; no e-money or QR pay",
+   "Cancellation: day before 80% of the course, same day 100%, no-show 100% (official site)",
+   "Private room for 2: lunch from Botan ¥7,800, dinner from Aoi ¥11,000 (tax incl.) (official site)",
+   "Without a booking, kaiseki last order at lunch is 14:00 (official site)"
   ],
-  "rules_checked": "2026-11-14"
+  "rules_checked": "2026-12-06 (official site)"
  },
  {
   "name_en": "Shoryu",

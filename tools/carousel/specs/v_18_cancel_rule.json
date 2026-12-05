@@ -1,0 +1,36 @@
+{
+ "id": "v_18_cancel_rule",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Shop-rule pattern, buyer topic (kaiseki ¥7,800+). Facts from Inshotei official site (innsyoutei.jp/access/, /food/lunch.html, /food/dinner.html), opened in Chrome 2026-12-06: Ueno Koen 4-59; open daily; lunch 11:00- (LO 15:00); dinner Mon-Sat 17:00-22:00 (LO 21:00), Sun/holidays LO 20:30; cancellation: day before 80% of the course price, same day 100%, no-show 100%; private room for 2: lunch from Botan course, dinner from Aoi course; Botan 7,800 yen, Aoi 11,000 yen (tax included); without a booking, kaiseki last order at lunch is 14:00. Footage: Mixkit, similar scenes, not this shop.",
+ "hook": {
+  "q_jp": "会席を予約したら、\nキャンセル規定を確認",
+  "sub_jp": "前日でも8割かかる店がある",
+  "sub_en": "Booked kaiseki in Tokyo? Read the cancellation rule",
+  "video": "17441",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Booked a kai-seki dinner in Tokyo? Read the cancellation rule first.",
+  "beats": [
+   {
+    "video": "35909",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "韻松亭：前日キャンセルは8割",
+    "sub_en": "Inshotei, Ueno Park · cancel the day before: 80% of the course · same day or no-show: 100%",
+    "say": "At Inn-show-tay, inside Ueno Park, cancelling the day before costs eighty percent of the course. On the day, or a no-show, it's the full price."
+   },
+   {
+    "video": "46017",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "2人で個室：夜は11,000円から",
+    "sub_en": "Private room for two · dinner from the ¥11,000 course · lunch from ¥7,800 (tax incl.)",
+    "say": "Want a private room for two? At dinner it starts from the eleven-thousand-yen course, at lunch from seven thousand eight hundred."
+   }
+  ],
+  "end_video": "33237",
+  "end_vstart": 1,
+  "end_jp": "予約なしなら、昼の会席は14時まで。",
+  "end_en": "No booking? Lunch kaiseki last order is 2 p.m.",
+  "end_say": "No booking? At lunch, the last order for kai-seki is two p.m."
+ }
+}
