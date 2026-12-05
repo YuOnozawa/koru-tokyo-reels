@@ -290,3 +290,10 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 24 h reads: r_v_10 cards 108, r_h4_09 last order 105 (both pass the batch). r_v_12 service charge 85 at 7 h with watch 8.3 s (best watch of the H5 arm); r_v_11 booking small print 11 at 11 h (watch 7.4 s). Buyer topics hold attention; whether they pass the batch is mixed. Still 0 hits.
 - Made 12/9 12:00 r_v_17 monkfish hot pot (Isegen, Kanda; official site opened in Mac Chrome 12/5): courses from ¥9,000, +10% from 16:00, chair table guarantee ¥2,000 per group, walk-in seats kept, closed Mondays. Same H5 format; topic = buyer + winter season.
 - Dryrun FINISHED, md5 matches. Footage: rain walk / teapot / tea pouring / night city (no food, so no wrong dish).
+
+## 2026-12-06 production run (editor memo)
+- 24 h reads: r_v_12 service charge 102 (watch 7.5 s, passes the batch), r_v_11 booking small print 18 (watch 7.4 s). r_h4_10 phone booking 101 at 7 h; r_v_13 New Year 41 at 11 h. Buyer "hidden cost" topics keep high watch time; 2 of 3 passed the batch.
+- Made 12/10 12:00 r_v_18 kaiseki cancellation rule (Inshotei, Ueno Park; official site opened in Windows Chrome 12/6 since Mac Chrome was offline): day-before cancel 80%, same day/no-show 100%, private room for two from ¥11,000 dinner / ¥7,800 lunch, no-booking lunch kaiseki LO 14:00. Same H5 format.
+- Clip note: mixkit 25094 shows a corgi-like dog in a park; viewers could read it as Koru. Don't use it with Yu/Koru framing. Swapped to 35909.
+- Dryrun FINISHED, md5 matches.
+- Follow runs 12/5 21:20 and 12/6 06:20 stopped: only Windows Chrome online and logged in to another IG account.
