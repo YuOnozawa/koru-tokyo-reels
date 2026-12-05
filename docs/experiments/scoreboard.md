@@ -58,9 +58,9 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 14 | 25.4 | 25% | 0.2 | 0.0 | 0.4 |
-| B | 16 | 10.2 | 19% | 0.7 | 0.0 | 0.4 |
+| B | 15 | 10.3 | 20% | 0.0 | 0.0 | 0.5 |
 
-**Suggested verdict:** B wins (+316%)
+**Suggested verdict:** A wins (+inf%)
 
 ## H16 — The slow magazine-flip reel (design D, ~25 s, no AI voice, real photos) beats the old AI-voice + stock-footage reel on reach and average watch time
 Metric: **reach** · A = magazine reel · B = old reel template · status: running
@@ -69,16 +69,17 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 3 | 31.3 | 17% | 0.0 | 0.0 | 1.0 |
 | clean reel (text <10%) | 1 | 5.0 | 32% | 0.0 | 0.0 | 1.0 |
-| hook reel | 9 | 14.3 | 22% | 1.2 | 0.0 | 0.0 |
+| hook reel | 8 | 15.0 | 23% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 102.0 | 28% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 67.3 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 108.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 115.0 | 24% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 14.0 | 18% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); problem opener | 1 | 23.0 | 11% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 103.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.0 | 46% | 0.6 | 0.0 | 0.3 |
-| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 171.0 | 51% | 0.0 | 0.0 | 1.0 |
+| v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 172.0 | 51% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 144.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 90.8 | 42% | 2.9 | 0.0 | 0.5 |
 
@@ -133,6 +134,7 @@ Metric: **reach** · A = 5 hashtags · B = 2 hashtags · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
+| T3 timely topic: year-end / New Year dates (official sites) | 1 | 23.0 | 11% | 0.0 | 0.0 | 0.0 |
 | timely: Ueno Christmas market | 1 | 103.0 | 27% | 0.0 | 0.0 | 1.0 |
 
 _Not enough reels yet (need n≥3 per arm)._

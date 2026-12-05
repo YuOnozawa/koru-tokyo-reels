@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-04T20:58:58.656090+00:00",
+ "fetched_at": "2026-12-05T08:00:28.379032+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 175,
+  "media_count": 176,
   "id": "28241506535529259",
   "followers_count": 33,
   "follows_count": 245
  },
  "media": [
+  {
+   "id": "18119274302122302",
+   "permalink": "https://www.instagram.com/reel/DgjYMgrhUM_/",
+   "timestamp": "2026-12-05T04:04:36+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eating out in Tokyo over New Year? Check the dates before yo",
+   "reach": 23,
+   "views": 29,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3212,
+   "ig_reels_video_view_total_time": 73895
+  },
   {
    "id": "17978673138159444",
    "permalink": "https://www.instagram.com/reel/DghRDgTtc2r/",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booking a nice dinner in Tokyo? Read the small print first 🍶",
-   "reach": 14,
-   "views": 16,
+   "reach": 18,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6471,
-   "ig_reels_video_view_total_time": 90596
+   "ig_reels_avg_watch_time": 7404,
+   "ig_reels_video_view_total_time": 133282
   },
   {
    "id": "18116276954145714",
@@ -204,15 +221,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Paying before you order anything? Some Tokyo bars add a cove",
-   "reach": 171,
-   "views": 217,
+   "reach": 172,
+   "views": 218,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6561,
-   "ig_reels_video_view_total_time": 1115393
+   "ig_reels_avg_watch_time": 6530,
+   "ig_reels_video_view_total_time": 1116746
   },
   {
    "id": "18108038957197086",
@@ -812,30 +829,13 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "17912328018660552",
-   "permalink": "https://www.instagram.com/reel/Df1g0j_tWoK/",
-   "timestamp": "2026-11-17T08:34:56+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "What does an Akihabara office worker eat for lunch? 👇\n\nWhere",
-   "reach": 9,
-   "views": 11,
-   "likes": 0,
-   "comments": 0,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2803,
-   "ig_reels_video_view_total_time": 36443
   }
  ],
  "account_daily": {
-  "reach": 284,
-  "views": 341,
+  "reach": 138,
+  "views": 171,
   "profile_views": 5,
   "profile_links_taps": 0,
-  "accounts_engaged": 4
+  "accounts_engaged": 1
  }
 }
