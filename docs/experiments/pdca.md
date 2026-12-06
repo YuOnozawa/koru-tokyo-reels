@@ -297,3 +297,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Clip note: mixkit 25094 shows a corgi-like dog in a park; viewers could read it as Koru. Don't use it with Yu/Koru framing. Swapped to 35909.
 - Dryrun FINISHED, md5 matches.
 - Follow runs 12/5 21:20 and 12/6 06:20 stopped: only Windows Chrome online and logged in to another IG account.
+
+## 2026-12-07 production run (editor memo)
+- 24 h reads: r_v_13 New Year 67, r_h4_10 phone booking 103. Early: r_h4_11 no windows 128 @6h (strong start), r_v_14 Christmas 30 @11h (weak). Checked 12:00 vs 17:00 across 21 reels: no clear time effect (both slots range 18–167); topic matters more. Seasonal calendar topics (New Year, Christmas) start weak; concrete "rule at the door" topics pass ~100.
+- Made 12/11 12:00 r_v_19 Asakusa Imahan lunch (official site opened in Windows Chrome 12/7; Mac Chrome offline): lunch 11:30–14:30, no bookings, ¥2,200 beef bowl limited to 20 a day, +10% service from ¥5,500 per person. Rule-at-the-door topic, same H5 format. Asakusa clips (Senso-ji) used because the shop is in Asakusa; no food shown.
+- Dryrun FINISHED, md5 matches. Follow runs stopped 4 times in a row (other IG account in Windows Chrome).
