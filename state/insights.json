@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T09:42:07.589163+00:00",
+ "fetched_at": "2026-12-06T15:04:10.358179+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 0,
-   "views": 20,
+   "reach": 128,
+   "views": 148,
    "likes": 0,
    "comments": 0,
-   "saved": 0,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5566,
+   "ig_reels_video_view_total_time": 695814
   },
   {
    "id": "18667131058034672",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 18,
-   "views": 20,
+   "reach": 30,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4394,
-   "ig_reels_video_view_total_time": 83499
+   "ig_reels_avg_watch_time": 4094,
+   "ig_reels_video_view_total_time": 122833
   },
   {
    "id": "18125829457737795",
@@ -51,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo restaurants still take bookings by phone only 📞 S",
-   "reach": 103,
-   "views": 127,
+   "reach": 104,
+   "views": 130,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4096,
-   "ig_reels_video_view_total_time": 430160
+   "ig_reels_avg_watch_time": 4037,
+   "ig_reels_video_view_total_time": 432050
   },
   {
    "id": "18119274302122302",
@@ -137,14 +137,14 @@
    "media_type": "VIDEO",
    "caption_head": "Out of cash in Tokyo? 2 places that take cards 💳 Save this.\n",
    "reach": 109,
-   "views": 122,
+   "views": 123,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4026,
-   "ig_reels_video_view_total_time": 450950
+   "ig_reels_avg_watch_time": 4027,
+   "ig_reels_video_view_total_time": 455087
   },
   {
    "id": "17914833888577066",
@@ -187,15 +187,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Can tourists book a table in Tokyo? Not everywhere 📅 Save th",
-   "reach": 116,
-   "views": 143,
+   "reach": 117,
+   "views": 144,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5103,
-   "ig_reels_video_view_total_time": 591975
+   "ig_reels_avg_watch_time": 5074,
+   "ig_reels_video_view_total_time": 593660
   },
   {
    "id": "18043208861844991",
@@ -440,15 +440,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Steak, awamori, then live jazz? 👇\n\nExtra from Okinawa: one n",
-   "reach": 62,
-   "views": 64,
+   "reach": 63,
+   "views": 65,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2850,
-   "ig_reels_video_view_total_time": 179605
+   "ig_reels_avg_watch_time": 2846,
+   "ig_reels_video_view_total_time": 182204
   },
   {
    "id": "18110169254212354",
@@ -836,10 +836,10 @@
   }
  ],
  "account_daily": {
-  "reach": 154,
-  "views": 202,
+  "reach": 283,
+  "views": 365,
   "profile_views": 0,
   "profile_links_taps": 0,
-  "accounts_engaged": 2
+  "accounts_engaged": 3
  }
 }
