@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T15:04:10.358179+00:00",
+ "fetched_at": "2026-12-06T20:42:25.080317+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 128,
-   "views": 148,
+   "reach": 131,
+   "views": 151,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5566,
-   "ig_reels_video_view_total_time": 695814
+   "ig_reels_avg_watch_time": 5551,
+   "ig_reels_video_view_total_time": 710543
   },
   {
    "id": "18667131058034672",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 30,
-   "views": 34,
+   "reach": 35,
+   "views": 38,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4094,
-   "ig_reels_video_view_total_time": 122833
+   "ig_reels_avg_watch_time": 4113,
+   "ig_reels_video_view_total_time": 143973
   },
   {
    "id": "18125829457737795",
@@ -289,7 +289,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "A bar by Asakusa Station, open since 1880 🥃 Save this.\n\nKami",
-   "reach": 107,
+   "reach": 108,
    "views": 124,
    "likes": 2,
    "comments": 0,
@@ -538,8 +538,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Extra: four sweet stops in Kuramae 🍫 About 15 minutes' walk ",
-   "reach": 3,
-   "views": 3,
+   "reach": 4,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -836,9 +836,9 @@
   }
  ],
  "account_daily": {
-  "reach": 283,
-  "views": 365,
-  "profile_views": 0,
+  "reach": 288,
+  "views": 376,
+  "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 3
  }
