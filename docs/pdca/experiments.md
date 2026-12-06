@@ -80,14 +80,46 @@ Both only fix stage 1 (getting the batch back). Stage 2 (1,000 → 10,000) needs
   Metric = reach24 and watch. Keep the winner as the single format from 12/7.
 - Frozen: H3 (watch) is measured inside T4; H7 waits. Carousels stay paused for reel slots.
 
+## Weekly retro (12/6, week 11/30–12/6)
+- Reels posted: 13 (12 read at 24 h; r_v_14 christmas 15 at 4 h, pending). Carousels: 0 (paused).
+- Reach24 median **104** (last week 101), batch (≥80) **8/12**, hits (≥1,000) **0**. Best 114 (week); 167 r_h4_05 cover (11/29, read late). Followers 25 → **33** (+8; flat at 33 since 12/4).
+- Top 3: r_h4_07 kids 114 (watch 6.8 s, 1 share), r_v_06 solo ramen 113, r_h4_08 booking 112.
+- Bottom 3: r_v_11 small print 18 (watch 7.4 s!), r_v_07 vegetarian 38, r_v_09 Asakusa lunch under ¥1,000 48.
+- Why (guess): top = one yes/no rule every traveler hits (kids allowed? alone? can I book?). Bottom = narrow audience (vegetarian),
+  one-area cheap list (Asakusa), or a vague hook ("read the small print") — watch time was high but it never got the batch.
+  Every reel still stops at ~100–170: shares 0–1, saves 0–2. Stage 1 is stable; stage 2 still untouched.
+- Benchmarks: not refreshed this week (Claude in Chrome not available on this cloud run).
+
+### T3 / T4 reads
+- **T4 (visual): v1 replica wins.** v1 replica 114/112/105/103 → median 108.5, 4/4 batch (10 all-time: median 112, 9/10, best 173)
+  vs H5 stock + subtitle 113/38/107/48/108/18/102/67 → median 84.5, 4/8. Watch the same (~5 s). Not 2×, but more reliable → single format from 12/7.
+  Inside H5, problem openings scored 102–113 again; the losers were topic, not visuals.
+- **T3 (timely, H6): not winning so far.** r_v_13 New Year dates 67 (0 shares), r_h6_01 Ueno market 99, r_v_14 christmas 15@4h. Control (evergreen problem reels) ~105.
+  Timely topic alone gives no sends. Final read when r_v_14 hits 24 h; unless it ≥ 210 → H6 rejected.
+- H3 (watch): not supported as the gate. small print 7.4 s → 18, service charge 7.5 s → 102, kids 6.8 s → 114. Watch does not decide the batch or the ceiling.
+
+### Winning pattern (as of 12/6)
+1. Format: v1 replica (stock video + AI voice + big text + chips, no music, 6–11 s) — 9/10 batch. Stock+subtitle is second.
+2. Topic: one yes/no rule every traveler hits (kids, alone, booking, cover charge, smoking, cash) → 100–170. Avoid narrow-audience, one-area lists and vague hooks.
+3. Still nothing past 173 and shares ≈ 0: what gets 1,000+ is unknown. Benchmarks get it from sends (list/dates in caption, real footage).
+
+### Next week (decide by 12/13) — only these two
+- **T5 = caption only (stage 2, sends):** v1 replica + rule topic, caption = the full list/how-to in the caption + "Send this to who you're going to Tokyo with"
+  vs current "Save this." caption. Alternate days. Win = median reach24 ≥ 2× control (~110) or any ≥ 1,000; also count shares (control ≈ 0).
+- **T6 = footage only (stage 2):** same v1 replica + rule topic, but Yu's own phone clip of the real place (named shop / street) instead of stock video, n ≥ 3.
+  Needs Yu's clips — if none arrive by 12/10, skip T6 and run only T5.
+- Frozen: H5 stock+subtitle (format decided), H6 timely (waiting on r_v_14), H7. Carousels stay paused.
+
 ## Hypotheses (ranked)
 | # | Hypothesis | Test | Status |
 |---|---|---|---|
 | H1 | Voice narration (original audio) instead of the shared music track brings back the test batch | Same clean photo reels, narration instead of music: r_x_08 (11/21), r_x_09, r_x_10. Control r_x_07 (music). | **closed 11/29 (n=3): 17 / 59 / 10, median 17.** Passes the 2× rule vs music (3–8) but never the batch → voice helps, stills cap it. Photo+voice dropped |
 | H2 | Text-led visuals block recommendation | v4 clean (text <10%) + music: r_x_07 (11/19) | **not supported (11/20): reach24 = 3.** Less text alone does not bring the batch back |
-| H3 | Expansion past ~100 needs watch ≥ 6 s; late-night and "money/etiquette hack" topics hold attention | Measured inside T4 (watch per reel) | partial: r_v_01 7.9 s → 138 (best), but no reel past 140 yet |
-| H5 | Real moving video beats still photos (all benchmarks are video) | Free stock video clips (Mixkit/Pexels, no credit needed — Yu OK 11/20) + Yu's clips when he has them, same voice; vs H1 stills+voice | **win 11/29 (n=5): 138 / 106 / 115 / 75 / 45, median 106, 3/5 batch** (vs stills+voice 17 = 6×). Main reel format. Stage 2 still 0 |
-| H6 | Timely, actionable topics get sends: illuminations near our areas, year-end/New Year hours of our shops (Dec 29–Jan 3) | r_h6_01 Ueno Christmas market (11/27) = 99, 0 shares. **T3 next week:** year-end closures + one illumination in H5 format | pending (n=1/3) |
-| H4a | Exact v1 format (compose_v3: stock video + AI voice + big text + chips, 6–11 s) still works today | r_h4_01 seat charge, r_h4_03 Kuramae, r_h4_02 closed Mondays, r_h4_04 Kamiya | **win 11/29 (n=4): 112 / 9 / 123 / 103, median 108, 3/4 batch.** The format still works → the 11/12 drop was our format change, not the account (H4 closed). Only loser = shop list |
+| H3 | Expansion past ~100 needs watch ≥ 6 s; late-night and "money/etiquette hack" topics hold attention | Measured inside T4 (watch per reel) | **not supported 12/6:** 7.4 s → 18, 7.5 s → 102, 6.8 s → 114. Watch does not gate the batch or the ceiling (best 173) |
+| H5 | Real moving video beats still photos (all benchmarks are video) | Free stock video clips (Mixkit/Pexels, no credit needed — Yu OK 11/20) + Yu's clips when he has them, same voice; vs H1 stills+voice | **win 11/29 (n=5)** vs stills+voice (6×). 12/6 (n=13): median 102, 7/13 batch. **Lost T4 to v1 replica** (84.5 vs 108.5 this week) → second format |
+| H6 | Timely, actionable topics get sends: illuminations near our areas, year-end/New Year hours of our shops (Dec 29–Jan 3) | r_h6_01 Ueno Christmas market (11/27) = 99, 0 shares. **T3 next week:** year-end closures + one illumination in H5 format | **leaning no 12/6:** 99 / 67 (0 shares) / r_v_14 pending. Control ~105. Close when r_v_14 reads |
+| H4a | Exact v1 format (compose_v3: stock video + AI voice + big text + chips, 6–11 s) still works today | r_h4_01 seat charge, r_h4_03 Kuramae, r_h4_02 closed Mondays, r_h4_04 Kamiya | **win 11/29 (n=4): 112 / 9 / 123 / 103, median 108, 3/4 batch.** 12/6: n=10, median 112, 9/10, best 173 → **single format from 12/7.** The format still works → the 11/12 drop was our format change, not the account (H4 closed). Only loser = shop list |
+| H8 | Sends drive stage 2: list/how-to in the caption + "send this to …" CTA (benchmarks: 3.5k–5.8k sends) | T5 from 12/7 vs "Save this." | testing |
+| H9 | Real footage of the actual place (Yu's clips) beats stock for stage 2 | T6 from 12/7 if Yu sends clips | testing (needs clips) |
 | H7 | Volume/duplication: 4 posts a day, each issue posted twice (reel + carousel of the same pages), drags the account | If H4a/H5 hit while hook reels keep failing, cut to 1–2 reels a day and drop the paired carousel | idea |
 | H4 | Time (new-account boost ended) — not format | – | **rejected 11/29:** v1 format gets ~110 again in week 7 |
