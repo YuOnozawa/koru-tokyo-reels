@@ -1,0 +1,20 @@
+{
+ "id": "v_19_twenty_a_day",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Shop-rule pattern, buyer-adjacent topic (famous sukiyaki house, ¥5,500+ service rule). Facts from Asakusa Imahan official site (asakusaimahan.co.jp/kokusai/), opened in Chrome 2026-12-07: founded 1895 (Meiji 28); Kokusai-dori Honten 11:30-21:30 (LO 20:30); lunch menu 11:30-14:30, cannot be reserved, may stop early when busy; Hyakunen gyudon ¥2,200 and several lunch dishes limited to 20 a day; prices tax included; 10% service charge when spending ¥5,500+ per person; bookings by phone; weekday private rooms from 16:00. Footage: Mixkit, similar scenes, not this shop; no food shown.",
+ "hook": {
+  "q_jp": "老舗すき焼きの昼、\n予約はできない",
+  "sub_jp": "1日20食、早く終わる日も",
+  "sub_en": "Lunch at an 1895 sukiyaki house? You can't book it",
+  "video": "4404", "vstart": 1, "vpos": 0.5,
+  "say": "Lunch at a famous sukiyaki house in Asakusa? You can't book it.",
+  "beats": [
+   {"video": "4405", "vstart": 1, "vpos": 0.5, "jp": "浅草今半：昼は予約不可、1日20食", "sub_en": "Asakusa Imahan, Kokusai-dori · lunch 11:30–14:30, no bookings · beef bowl ¥2,200, 20 a day",
+    "say": "Asakusa Imahan has served sukiyaki since eighteen ninety-five. Its lunch menu, from eleven thirty to two thirty, can't be booked, and the twenty-two-hundred-yen beef bowl is limited to twenty a day."},
+   {"video": "48686", "vstart": 1, "vpos": 0.5, "jp": "1人5,500円以上で+10%", "sub_en": "Spend ¥5,500+ per person: +10% service · prices include tax",
+    "say": "Spend fifty-five hundred yen or more per person, and a ten percent service charge is added."}
+  ],
+  "end_video": "4403", "end_vstart": 1,
+  "end_jp": "昼は早めに。夜の予約は電話で。", "end_en": "Go early for lunch. Dinner bookings by phone",
+  "end_say": "Go early for lunch. For dinner, book by phone."
+ }
+}

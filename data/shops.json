@@ -2253,7 +2253,7 @@
   "genre": "Sukiyaki / shabu-shabu (wagyu)",
   "station": "Asakusa (Tsukuba Express Exit A2)",
   "walk_min": 1,
-  "hours": "11:30-21:30 (LO 20:30); lunch menu 11:30-14:30; no seating 14:30-16:00; last entry 19:00 (official site, Nov 2026)",
+  "hours": "11:30-21:30 (LO 20:30); lunch menu 11:30-14:30; seating paused 14:30-16:00 for now (official site)",
   "closed_days": "No regular closing day (open 365 days); temporary closures are announced on the official site",
   "lunch_price_yen": "2200-11000",
   "dinner_price_yen": "9680-33000 (set menus; 10% service charge on orders over 5500 per person; 440 appetizer charge)",
@@ -2267,7 +2267,8 @@
   "sources": [
    "https://www.asakusaimahan.co.jp//en/kokusai/",
    "https://www.asakusaimahan.co.jp/english/e_restaurant",
-   "https://www.asakusaimahan.co.jp/archives/news-category/honten_news-en"
+   "https://www.asakusaimahan.co.jp/archives/news-category/honten_news-en",
+   "https://www.asakusaimahan.co.jp/kokusai/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
@@ -2277,12 +2278,14 @@
   "tabelog_reviews": 794,
   "review_summary": "20 latest Tabelog reviews (Nov 14, 2026): sukiyaki 11/20, tender wagyu 5/20, lunch bowls 5/20, a wait at lunch 7/20.",
   "house_rules": [
-   "Lunch menu (11:30-14:30) cannot be booked and may end early when busy",
-   "No seating 14:30-16:00; enter by 19:00",
-   "10% service charge when you spend ¥5,500+ per person",
-   "Cards and QR pay OK"
+   "Lunch menu cannot be reserved; some lunch dishes limited to 20 a day; lunch may end early when busy (official site)",
+   "Prices include tax; 10% service charge when spending ¥5,500+ per person (official site)",
+   "Grand menu orders come with beef tsukudani starter, ¥440 per person (official site)",
+   "Bookings by phone; latest booking start 19:00 (official site)",
+   "Private rooms: no room fee but course minimum (2F rooms ¥16,500+, special rooms ¥18,700+); weekdays from 16:00, lunch rooms weekends/holidays only; no children under junior-high age in 2F/3F rooms (official site)",
+   "Year-end hours Dec 29-Jan 3: last entry 18:30, LO 19:30, close 20:30; closed Jan 6 (official site)"
   ],
-  "rules_checked": "2026-11-14"
+  "rules_checked": "2026-12-07 (official site)"
  },
  {
   "name_en": "Yonekyu Honten",
