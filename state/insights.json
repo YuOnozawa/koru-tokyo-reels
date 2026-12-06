@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-06T07:47:59.962667+00:00",
+ "fetched_at": "2026-12-06T09:42:07.589163+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 178,
+  "media_count": 179,
   "id": "28241506535529259",
   "followers_count": 33,
   "follows_count": 245
  },
  "media": [
+  {
+   "id": "18092143343282864",
+   "permalink": "https://www.instagram.com/reel/DgmfW1bB1tg/",
+   "timestamp": "2026-12-06T09:04:50+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
+   "reach": 0,
+   "views": 20,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "id": "18667131058034672",
    "permalink": "https://www.instagram.com/reel/Dgl879UTCCQ/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 15,
-   "views": 16,
+   "reach": 18,
+   "views": 20,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3551,
-   "ig_reels_video_view_total_time": 53274
+   "ig_reels_avg_watch_time": 4394,
+   "ig_reels_video_view_total_time": 83499
   },
   {
    "id": "18125829457737795",
@@ -816,30 +833,13 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3477,
    "ig_reels_video_view_total_time": 24342
-  },
-  {
-   "id": "18111652187620793",
-   "permalink": "https://www.instagram.com/reel/Df3mufzSQWQ/",
-   "timestamp": "2026-11-18T04:05:00+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "How do you spend a no-fail day eating in Asakusa? 👇\n\nA day i",
-   "reach": 6,
-   "views": 4,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3475,
-   "ig_reels_video_view_total_time": 20854
   }
  ],
  "account_daily": {
-  "reach": 281,
-  "views": 370,
-  "profile_views": 5,
+  "reach": 154,
+  "views": 202,
+  "profile_views": 0,
   "profile_links_taps": 0,
-  "accounts_engaged": 3
+  "accounts_engaged": 2
  }
 }
