@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-06T20:42:25.080317+00:00",
+ "fetched_at": "2026-12-07T08:33:05.175676+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 179,
+  "media_count": 180,
   "id": "28241506535529259",
   "followers_count": 33,
   "follows_count": 245
  },
  "media": [
+  {
+   "id": "18092415740280221",
+   "permalink": "https://www.instagram.com/reel/DgohzyqBU4j/",
+   "timestamp": "2026-12-07T04:05:27+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
+   "reach": 106,
+   "views": 116,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6298,
+   "ig_reels_video_view_total_time": 673909
+  },
   {
    "id": "18092143343282864",
    "permalink": "https://www.instagram.com/reel/DgmfW1bB1tg/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 131,
-   "views": 151,
+   "reach": 137,
+   "views": 157,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5551,
-   "ig_reels_video_view_total_time": 710543
+   "ig_reels_avg_watch_time": 5515,
+   "ig_reels_video_view_total_time": 739042
   },
   {
    "id": "18667131058034672",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 35,
-   "views": 38,
+   "reach": 43,
+   "views": 46,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4113,
-   "ig_reels_video_view_total_time": 143973
+   "ig_reels_avg_watch_time": 4301,
+   "ig_reels_video_view_total_time": 184955
   },
   {
    "id": "18125829457737795",
@@ -204,15 +221,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Vegetarian near Akihabara? Two places to start 🥗 Save this.\n",
-   "reach": 41,
-   "views": 39,
+   "reach": 42,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3351,
-   "ig_reels_video_view_total_time": 134044
+   "ig_reels_avg_watch_time": 3342,
+   "ig_reels_video_view_total_time": 137038
   },
   {
    "id": "18005678802001506",
@@ -238,15 +255,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating alone in Akihabara? Sit at the counter 🍜 Save this.\n\n",
-   "reach": 115,
-   "views": 121,
+   "reach": 116,
+   "views": 123,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5295,
-   "ig_reels_video_view_total_time": 593065
+   "ig_reels_avg_watch_time": 5267,
+   "ig_reels_video_view_total_time": 595206
   },
   {
    "id": "18110029958564635",
@@ -323,15 +340,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Closed on Monday? 📅\n\n50 of the 310 East Tokyo places I track",
-   "reach": 129,
-   "views": 164,
+   "reach": 130,
+   "views": 165,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4360,
-   "ig_reels_video_view_total_time": 553824
+   "ig_reels_avg_watch_time": 4346,
+   "ig_reels_video_view_total_time": 556303
   },
   {
    "id": "17944423269391665",
@@ -816,30 +833,13 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "18122465822066543",
-   "permalink": "https://www.instagram.com/reel/Df4JFLTyO35/",
-   "timestamp": "2026-11-18T09:05:28+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "What to eat in Naha, Okinawa? 👇\n\nExtra from Okinawa: a Japan",
-   "reach": 6,
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3477,
-   "ig_reels_video_view_total_time": 24342
   }
  ],
  "account_daily": {
-  "reach": 288,
-  "views": 376,
+  "reach": 265,
+  "views": 311,
   "profile_views": 1,
   "profile_links_taps": 0,
-  "accounts_engaged": 3
+  "accounts_engaged": 1
  }
 }
