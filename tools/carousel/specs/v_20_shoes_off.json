@@ -1,0 +1,36 @@
+{
+ "id": "v_20_shoes_off",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Shop-rule pattern (door rule). Facts from official sites opened in Chrome: Komagata Dozeu (dozeu.com/table/, 2026-12-08): ground floor is irekomi zashiki (tatami floor seating at low boards); basement has chair seating; founded 1801. Unagi Komagata Maekawa (unagi-maekawa.com/shop/, checked 2026-12-02): shoes off at the entrance. Footage: Mixkit, similar scenes, not these shops; no food shown.",
+ "hook": {
+  "q_jp": "老舗の店、\n靴を脱ぐことがある",
+  "sub_jp": "床の座敷か、椅子席か",
+  "sub_en": "Old Tokyo restaurants: you may take your shoes off",
+  "video": "4437",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Eating at an old Tokyo restaurant? You may be taking your shoes off.",
+  "beats": [
+   {
+    "video": "46015",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "駒形どぜう：1階は座敷、椅子は地下",
+    "sub_en": "Komagata Dozeu, Asakusa (since 1801) · ground floor: tatami floor seating · chairs in the basement",
+    "say": "At Komagata Dozeu in Asakusa, open since eighteen oh one, the ground floor is tatami floor seating. The chairs are in the basement."
+   },
+   {
+    "video": "46017",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "駒形 前川：入口で靴を脱ぐ",
+    "sub_en": "Unagi Komagata Maekawa · shoes off at the entrance",
+    "say": "At Komagata Maekawa, the eel house by the river, you take your shoes off at the entrance."
+   }
+  ],
+  "end_video": "33237",
+  "end_vstart": 1,
+  "end_jp": "見せても平気な靴下で。",
+  "end_en": "Wear socks you're happy to show",
+  "end_say": "Dinner at an old house? Wear socks you're happy to show."
+ }
+}

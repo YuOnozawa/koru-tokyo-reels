@@ -5961,13 +5961,17 @@
    "https://retty.me/restaurant/100000009912/",
    "https://gurunavi.com/en/g492118/rev/rst/",
    "https://www.mec-h.com/town/mh-ueno/74",
-   "https://dozeu.com/"
+   "https://dozeu.com/",
+   "https://dozeu.com/table/"
   ],
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true,
-  "rules_checked": "2026-11-30 (official site)"
+  "rules_checked": "2026-12-08 (official site)",
+  "house_rules": [
+   "Ground floor: irekomi zashiki (tatami floor seating at low boards); chair seating in the basement (official site)"
+  ]
  },
  {
   "name_en": "Dozeu Iidaya",
