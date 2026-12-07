@@ -302,3 +302,9 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 24 h reads: r_v_13 New Year 67, r_h4_10 phone booking 103. Early: r_h4_11 no windows 128 @6h (strong start), r_v_14 Christmas 30 @11h (weak). Checked 12:00 vs 17:00 across 21 reels: no clear time effect (both slots range 18–167); topic matters more. Seasonal calendar topics (New Year, Christmas) start weak; concrete "rule at the door" topics pass ~100.
 - Made 12/11 12:00 r_v_19 Asakusa Imahan lunch (official site opened in Windows Chrome 12/7; Mac Chrome offline): lunch 11:30–14:30, no bookings, ¥2,200 beef bowl limited to 20 a day, +10% service from ¥5,500 per person. Rule-at-the-door topic, same H5 format. Asakusa clips (Senso-ji) used because the shop is in Asakusa; no food shown.
 - Dryrun FINISHED, md5 matches. Follow runs stopped 4 times in a row (other IG account in Windows Chrome).
+
+## 2026-12-08 production run (editor memo)
+- 24 h reads: r_h4_11 no windows 137 (1 save, the first save in a while), r_v_14 Christmas 43 (watch 4.3 s). Early: r_v_15 before four 106 @4h (watch 6.3 s). Door rules and "extra charge" topics keep passing; calendar topics (Christmas, New Year) stall.
+- Made 12/12 12:00 r_v_20 shoes off (Komagata Dozeu: ground floor tatami floor seating, chairs in the basement, official site read 12/8; Komagata Maekawa: shoes off at the entrance, official 12/2). Door-rule topic, same H5 format, no food on screen.
+- Isegen-style "rules" sources: tried Yonekyu (no official site) and Ueno Taishoen (official page has hours only); skipped both.
+- Dryrun FINISHED, md5 matches. Follow runs stopped 6 times in a row (other IG account in Windows Chrome, Mac Chrome offline).
