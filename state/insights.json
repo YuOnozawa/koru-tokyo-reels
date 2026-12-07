@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-07T08:33:05.175676+00:00",
+ "fetched_at": "2026-12-07T15:04:10.255589+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 180,
+  "media_count": 181,
   "id": "28241506535529259",
   "followers_count": 33,
   "follows_count": 245
  },
  "media": [
+  {
+   "id": "18225425854352090",
+   "permalink": "https://www.instagram.com/reel/DgpEM1sBCsW/",
+   "timestamp": "2026-12-07T09:05:34+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
+   "reach": 99,
+   "views": 141,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4698,
+   "ig_reels_video_view_total_time": 465141
+  },
   {
    "id": "18092415740280221",
    "permalink": "https://www.instagram.com/reel/DgohzyqBU4j/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
-   "reach": 106,
-   "views": 116,
-   "likes": 0,
+   "reach": 107,
+   "views": 117,
+   "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6298,
-   "ig_reels_video_view_total_time": 673909
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6257,
+   "ig_reels_video_view_total_time": 675862
   },
   {
    "id": "18092143343282864",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 137,
-   "views": 157,
-   "likes": 0,
+   "reach": 139,
+   "views": 159,
+   "likes": 1,
    "comments": 0,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5515,
-   "ig_reels_video_view_total_time": 739042
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 5480,
+   "ig_reels_video_view_total_time": 745363
   },
   {
    "id": "18667131058034672",
@@ -51,7 +68,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 43,
+   "reach": 44,
    "views": 46,
    "likes": 0,
    "comments": 0,
@@ -818,28 +835,13 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "18116619047334873",
-   "permalink": "https://www.instagram.com/p/Df4d1VukYZd/",
-   "timestamp": "2026-11-18T12:06:18+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "A day in Asakusa: five no-fail stops ⛩️ Morning to dinner, a",
-   "reach": 2,
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 265,
-  "views": 311,
-  "profile_views": 1,
+  "reach": 354,
+  "views": 433,
+  "profile_views": 2,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 2
  }
 }
