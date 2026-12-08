@@ -1,0 +1,36 @@
+{
+ "id": "v_21_soba_seats",
+ "note": "reel only (H5 stock video + AI voice, problem/rule opener). Door-rule topic (booking / seats). Facts from Kanda Yabu Soba official site (yabusoba.net, /reserve/index2.html, /reserve/index.html), opened in Mac Chrome 2026-12-09: open 11:30, last order 20:00, closed Wednesdays (may change on holidays); ground-floor bookings: up to 8 seats per hour, by the day before, no seat choice, whole party must arrive on time or the booking is cancelled; after that, seats in order of arrival; upstairs private rooms for courses (Dangozaka ¥12,100, Renjaku ¥14,300, drinks extra), 2+ people, book 2 days ahead; room-only booking ¥5,500 room fee. Footage: Mixkit, similar scenes, not this shop; no food shown.",
+ "hook": {
+  "q_jp": "神田の老舗そば、\n席はほぼ先着順",
+  "sub_jp": "予約は1時間に8席まで",
+  "sub_en": "Famous soba house in Kanda? Most seats are first come, first served",
+  "video": "4454",
+  "vstart": 1,
+  "vpos": 0.5,
+  "say": "Going to the famous soba house in Kanda? Most seats are first come, first served.",
+  "beats": [
+   {
+    "video": "35909",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "かんだやぶそば：予約は1時間8席",
+    "sub_en": "Kanda Yabu Soba · ground floor: up to 8 booked seats an hour, book by the day before · then arrival order",
+    "say": "At Kanda Yabu Soba, the ground floor takes up to eight booked seats an hour, booked by the day before. Everyone else is seated in order of arrival."
+   },
+   {
+    "video": "48686",
+    "vstart": 1,
+    "vpos": 0.5,
+    "jp": "2階個室：12,100円〜、2日前まで",
+    "sub_en": "Upstairs private rooms · courses from ¥12,100 (drinks extra) · 2+ people, book 2 days ahead",
+    "say": "Upstairs, private rooms serve courses from twelve thousand one hundred yen, for two or more, booked two days ahead."
+   }
+  ],
+  "end_video": "46122",
+  "end_vstart": 1,
+  "end_jp": "水曜休み。ラストオーダー20時。",
+  "end_en": "Closed Wednesdays · last order 8 p.m.",
+  "end_say": "Closed Wednesdays. Last order is eight p.m."
+ }
+}
