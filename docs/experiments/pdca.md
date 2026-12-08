@@ -308,3 +308,9 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Made 12/12 12:00 r_v_20 shoes off (Komagata Dozeu: ground floor tatami floor seating, chairs in the basement, official site read 12/8; Komagata Maekawa: shoes off at the entrance, official 12/2). Door-rule topic, same H5 format, no food on screen.
 - Isegen-style "rules" sources: tried Yonekyu (no official site) and Ueno Taishoen (official page has hours only); skipped both.
 - Dryrun FINISHED, md5 matches. Follow runs stopped 6 times in a row (other IG account in Windows Chrome, Mac Chrome offline).
+
+## 2026-12-09 production run (editor memo)
+- 24 h reads: r_v_15 before four 109 (watch 6.2 s), r_h4_12 book by four 129. Early: r_v_16 late lunch in Ueno 15 @11h, watch 3.4 s (weak). Account reach for 24 h: 147, profile views 1, link taps 0, followers 33.
+- Made 12/13 12:00 r_v_21 Kanda Yabu Soba seats (official site in Mac Chrome 12/9): 8 booked seats an hour on the ground floor (book by the day before), the rest first come; upstairs private rooms from ¥12,100, 2 days ahead; closed Wednesdays, LO 20:00. Door-rule topic, same H5 format, no food on screen.
+- Data slip fixed: a name match ("Yabu") first wrote Kanda's facts onto Ueno Yabu Soba and Namiki Yabusoba too; restored those two from the previous commit. Match shop entries by exact name from now on.
+- Dryrun FINISHED, md5 matches.
