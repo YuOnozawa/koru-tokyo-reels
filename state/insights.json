@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-08T02:17:47.575106+00:00",
+ "fetched_at": "2026-12-08T15:04:15.615832+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 181,
+  "media_count": 182,
   "id": "28241506535529259",
   "followers_count": 33,
   "follows_count": 245
  },
  "media": [
+  {
+   "id": "18064227920551135",
+   "permalink": "https://www.instagram.com/reel/DgrGkBLxdVY/",
+   "timestamp": "2026-12-08T04:04:50+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
+   "reach": 15,
+   "views": 15,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3410,
+   "ig_reels_video_view_total_time": 44335
+  },
   {
    "id": "18225425854352090",
    "permalink": "https://www.instagram.com/reel/DgpEM1sBCsW/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 127,
-   "views": 150,
+   "reach": 129,
+   "views": 152,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4728,
-   "ig_reels_video_view_total_time": 595818
+   "ig_reels_avg_watch_time": 4722,
+   "ig_reels_video_view_total_time": 604467
   },
   {
    "id": "18092415740280221",
@@ -820,28 +837,13 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 7904,
    "ig_reels_video_view_total_time": 31616
-  },
-  {
-   "id": "18150867061572850",
-   "permalink": "https://www.instagram.com/p/Df5p-H9Edpf/",
-   "timestamp": "2026-11-18T23:11:35+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Extra from Okinawa: miso soup for breakfast in Naha 🍲 Open f",
-   "reach": 4,
-   "views": 5,
-   "likes": 1,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ],
  "account_daily": {
-  "reach": 383,
-  "views": 466,
-  "profile_views": 2,
+  "reach": 145,
+  "views": 171,
+  "profile_views": 1,
   "profile_links_taps": 0,
-  "accounts_engaged": 2
+  "accounts_engaged": 1
  }
 }

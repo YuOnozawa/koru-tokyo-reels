@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 12 | 2.8 | – | 0.0 | 0.0 | 0.3 |
+| carousel | 11 | 2.7 | – | 0.0 | 0.0 | 0.3 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 11 | 31.4 | 25% | 0.2 | 0.0 | 0.5 |
-| B | 13 | 11.3 | 19% | 0.0 | 0.0 | 0.5 |
+| B | 12 | 11.9 | 19% | 0.0 | 0.0 | 0.5 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -78,9 +78,10 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem opener | 2 | 55.5 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 109.0 | 25% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 15.0 | 12% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.7 | 46% | 0.6 | 0.0 | 0.3 |
-| v1 replica (H4); rule topic (T4 visual arm) | 3 | 123.3 | 44% | 0.2 | 0.0 | 0.7 |
+| v1 replica (H4); rule topic (T4 visual arm) | 3 | 124.0 | 44% | 0.2 | 0.0 | 0.7 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 173.0 | 51% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 144.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 91.5 | 42% | 2.9 | 0.0 | 0.5 |
