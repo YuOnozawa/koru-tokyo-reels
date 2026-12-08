@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T15:04:10.255589+00:00",
+ "fetched_at": "2026-12-08T02:17:47.575106+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 99,
-   "views": 141,
+   "reach": 127,
+   "views": 150,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4698,
-   "ig_reels_video_view_total_time": 465141
+   "ig_reels_avg_watch_time": 4728,
+   "ig_reels_video_view_total_time": 595818
   },
   {
    "id": "18092415740280221",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
-   "reach": 107,
-   "views": 117,
+   "reach": 109,
+   "views": 119,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6257,
-   "ig_reels_video_view_total_time": 675862
+   "ig_reels_avg_watch_time": 6181,
+   "ig_reels_video_view_total_time": 679962
   },
   {
    "id": "18092143343282864",
@@ -838,8 +838,8 @@
   }
  ],
  "account_daily": {
-  "reach": 354,
-  "views": 433,
+  "reach": 383,
+  "views": 466,
   "profile_views": 2,
   "profile_links_taps": 0,
   "accounts_engaged": 2

@@ -77,10 +77,10 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 116.0 | 23% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem opener | 2 | 55.5 | 16% | 0.0 | 0.0 | 0.5 |
-| stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 107.0 | 25% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 109.0 | 25% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.7 | 46% | 0.6 | 0.0 | 0.3 |
-| v1 replica (H4); rule topic (T4 visual arm) | 3 | 114.0 | 44% | 0.2 | 0.0 | 0.7 |
+| v1 replica (H4); rule topic (T4 visual arm) | 3 | 123.3 | 44% | 0.2 | 0.0 | 0.7 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 173.0 | 51% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 144.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 91.5 | 42% | 2.9 | 0.0 | 0.5 |
