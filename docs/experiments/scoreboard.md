@@ -78,7 +78,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem opener | 2 | 55.5 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 109.0 | 25% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 15.0 | 12% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 19.0 | 11% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 112.7 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); rule topic (T4 visual arm) | 3 | 124.0 | 44% | 0.2 | 0.0 | 0.7 |
