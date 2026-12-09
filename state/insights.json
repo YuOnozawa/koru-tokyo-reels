@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-08T18:46:19.189171+00:00",
+ "fetched_at": "2026-12-09T11:41:03.792773+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 182,
+  "media_count": 183,
   "id": "28241506535529259",
   "followers_count": 33,
-  "follows_count": 245
+  "follows_count": 246
  },
  "media": [
+  {
+   "id": "18290692612289231",
+   "permalink": "https://www.instagram.com/reel/DgtrWqFIIE0/",
+   "timestamp": "2026-12-09T04:04:25+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
+   "reach": 28,
+   "views": 29,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2148,
+   "ig_reels_video_view_total_time": 62310
+  },
   {
    "id": "18064227920551135",
    "permalink": "https://www.instagram.com/reel/DgrGkBLxdVY/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 19,
-   "views": 18,
+   "reach": 69,
+   "views": 73,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3228,
-   "ig_reels_video_view_total_time": 51648
+   "ig_reels_avg_watch_time": 3300,
+   "ig_reels_video_view_total_time": 221121
   },
   {
    "id": "18225425854352090",
@@ -51,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
-   "reach": 109,
-   "views": 119,
+   "reach": 110,
+   "views": 120,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6181,
-   "ig_reels_video_view_total_time": 679962
+   "ig_reels_avg_watch_time": 6141,
+   "ig_reels_video_view_total_time": 681665
   },
   {
    "id": "18092143343282864",
@@ -102,15 +119,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo restaurants still take bookings by phone only 📞 S",
-   "reach": 104,
-   "views": 130,
+   "reach": 105,
+   "views": 132,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4037,
-   "ig_reels_video_view_total_time": 432050
+   "ig_reels_avg_watch_time": 4090,
+   "ig_reels_video_view_total_time": 441801
   },
   {
    "id": "18119274302122302",
@@ -272,15 +289,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Travelling with kids? Some Tokyo restaurants say no 👶 Save t",
-   "reach": 116,
-   "views": 160,
+   "reach": 117,
+   "views": 161,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6775,
-   "ig_reels_video_view_total_time": 792702
+   "ig_reels_avg_watch_time": 6726,
+   "ig_reels_video_view_total_time": 793720
   },
   {
    "id": "18047045588833361",
@@ -820,30 +837,13 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3933,
    "ig_reels_video_view_total_time": 27532
-  },
-  {
-   "id": "18146622445610265",
-   "permalink": "https://www.instagram.com/reel/Df6LeLJBSrQ/",
-   "timestamp": "2026-11-19T04:04:36+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "Where to eat breakfast in Tokyo? 5 places open early 👇\n\nBrea",
-   "reach": 6,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7904,
-   "ig_reels_video_view_total_time": 31616
   }
  ],
  "account_daily": {
-  "reach": 147,
-  "views": 175,
+  "reach": 88,
+  "views": 100,
   "profile_views": 1,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 0
  }
 }
