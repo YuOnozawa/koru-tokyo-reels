@@ -314,3 +314,8 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Made 12/13 12:00 r_v_21 Kanda Yabu Soba seats (official site in Mac Chrome 12/9): 8 booked seats an hour on the ground floor (book by the day before), the rest first come; upstairs private rooms from ¥12,100, 2 days ahead; closed Wednesdays, LO 20:00. Door-rule topic, same H5 format, no food on screen.
 - Data slip fixed: a name match ("Yabu") first wrote Kanda's facts onto Ueno Yabu Soba and Namiki Yabusoba too; restored those two from the previous commit. Match shop entries by exact name from now on.
 - Dryrun FINISHED, md5 matches.
+
+## 2026-12-10 production run (editor memo)
+- 24 h reads: r_v_16 late lunch Ueno 69 (watch 3.3 s). Early: r_v_17 monkfish 28 @8h (watch 2.1 s). The last two H5 stock reels at 12:00 fell under the batch line. H4 replica reels: 10/11 passed (median 112); H5: 7/14 (median 88).
+- Changed ONE thing for 12/14 12:00: format back to H4 v1 replica (big text, speed 1.25, IPA names) — topic held as a door rule: r_h4_13 "closed Mondays" (Seiyoken Grill, Izuei Umegawatei, Isegen closed; Izuei Honten open every day). 12/14 is a Monday. Facts reused from official checks 12/2–12/5.
+- Ask window opened 12/9 (Yu OK): "DM me the place and your date" line added to queued captions. 0 question DMs so far. Dryrun FINISHED, md5 matches.
