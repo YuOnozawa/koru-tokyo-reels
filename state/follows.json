@@ -2086,7 +2086,8 @@
   "yanni.hew",
   "mayeeeahh",
   "jeanniebean1",
-  "hsia.0_0"
+  "hsia.0_0",
+  "ian.once"
  ],
  "already_following": [
   "reefalon1",
@@ -2158,7 +2159,8 @@
   "2026-12-08 06:20 run: only Windows Chrome connected, still logged in to a different Instagram account. Stopped without any action (6th in a row).",
   "2026-12-08 21:20 run: Mac Chrome back, logged in as koru.tokyo_guide. Inbox/requests empty, no keyword comments, no new followers. Location POST /api/v1/locations/<pk>/sections/ now returns 404 on Mac too; fallback = open /explore/locations/<pk>/<slug>/recent/ and read captions via og:description of each /p/ page. Ueno Park recent: no English-speaking travelers (residents / non-English). Senso-ji recent: posts mostly older than 2 days. 0 follows, 0 comments.",
   "2026-12-09 06:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty, no keyword comments, no new followers. Candidates via location page /explore/locations/412398549294497/akihabara/recent/ + og:description. 1 follow, 1 comment.",
-  "2026-12-09 21:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty (no question DMs yet; ask window open since 12/9), no keyword comments, no new followers. 2 follows, 1 comment."
+  "2026-12-09 21:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty (no question DMs yet; ask window open since 12/9), no keyword comments, no new followers. 2 follows, 1 comment.",
+  "2026-12-10 06:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty (no question DMs), no keyword comments, no new followers. Senso-ji recent page shows only old posts; Akihabara recent: 1 private, 1 shop. 0 follows, 0 comments."
  ],
  "dm_log": [
   {
@@ -2251,7 +2253,8 @@
   "artem.akmulin_music",
   "explorewithadya",
   "karenlippowiths",
-  "yukivelvetmoon"
+  "yukivelvetmoon",
+  "snows.mini"
  ],
  "comment_queue": [
   {
