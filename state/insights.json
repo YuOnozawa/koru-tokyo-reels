@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T11:41:03.792773+00:00",
+ "fetched_at": "2026-12-09T15:04:12.640610+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 183,
   "id": "28241506535529259",
   "followers_count": 33,
-  "follows_count": 246
+  "follows_count": 248
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 28,
-   "views": 29,
+   "reach": 30,
+   "views": 32,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2148,
-   "ig_reels_video_view_total_time": 62310
+   "ig_reels_avg_watch_time": 3196,
+   "ig_reels_video_view_total_time": 99079
   },
   {
    "id": "18064227920551135",
@@ -840,8 +840,8 @@
   }
  ],
  "account_daily": {
-  "reach": 88,
-  "views": 100,
+  "reach": 90,
+  "views": 103,
   "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 0
