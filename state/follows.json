@@ -1924,6 +1924,20 @@
    "liked": true,
    "at": "2026-12-09T06:35:00+09:00",
    "source": "location recent page: Akihabara (2nd trip to Japan, staying in Akiba)"
+  },
+  {
+   "user": "wanderkirk",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-09T21:35:00+09:00",
+   "source": "location recent page: Ueno Park (traveler, japantravel)"
+  },
+  {
+   "user": "savquezv",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-09T21:35:00+09:00",
+   "source": "location recent page: Ueno Park (traveler, \"stumbled upon\" festival)"
   }
  ],
  "candidates": [],
@@ -2143,7 +2157,8 @@
   "2026-12-07 21:20 run: only Windows Chrome connected, still logged in to a different Instagram account. Stopped without any action (5th in a row).",
   "2026-12-08 06:20 run: only Windows Chrome connected, still logged in to a different Instagram account. Stopped without any action (6th in a row).",
   "2026-12-08 21:20 run: Mac Chrome back, logged in as koru.tokyo_guide. Inbox/requests empty, no keyword comments, no new followers. Location POST /api/v1/locations/<pk>/sections/ now returns 404 on Mac too; fallback = open /explore/locations/<pk>/<slug>/recent/ and read captions via og:description of each /p/ page. Ueno Park recent: no English-speaking travelers (residents / non-English). Senso-ji recent: posts mostly older than 2 days. 0 follows, 0 comments.",
-  "2026-12-09 06:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty, no keyword comments, no new followers. Candidates via location page /explore/locations/412398549294497/akihabara/recent/ + og:description. 1 follow, 1 comment."
+  "2026-12-09 06:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty, no keyword comments, no new followers. Candidates via location page /explore/locations/412398549294497/akihabara/recent/ + og:description. 1 follow, 1 comment.",
+  "2026-12-09 21:20 run (Mac Chrome, koru.tokyo_guide): inbox/requests empty (no question DMs yet; ask window open since 12/9), no keyword comments, no new followers. 2 follows, 1 comment."
  ],
  "dm_log": [
   {
@@ -2662,6 +2677,13 @@
    "text": "Akiba as a home base makes total sense. For a late bite near the station, Yakiton Genki grills black-pork skewers: Mon–Sat 17:00–24:00 (last order 23:00), Sundays and holidays 15:00–22:00. No credit cards.",
    "at": "2026-12-09T06:35:00+09:00",
    "basis": "shops.json Yakiton Genki (official site, checked 2026-11-30)"
+  },
+  {
+   "user": "wanderkirk",
+   "post": "DgtVE6-E8n4",
+   "text": "Lovely Ueno shots! If you eat inside the park, Ueno Seiyoken Grill does lunch from 11:00 walk-in, but dinner is reservation only: book by 16:00 the day before. Closed Mondays.",
+   "at": "2026-12-09T21:35:00+09:00",
+   "basis": "shops.json Ueno Seiyoken Grill (official site, checked 2026-12-02). Note: \"walk-in\" for lunch is implied (only dinner is stated as reservation-only)."
   }
  ]
 }
