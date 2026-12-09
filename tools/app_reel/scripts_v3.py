@@ -281,3 +281,12 @@ V3['h4_12_book_by_four'] = {'speed': 1.25, 'beats': [
   {'say': "{Ueno|ueno} {Seiyoken|seiːjoʊken} Grill: dinner is by reservation only.", 'video': SV + '33237.mp4', 'vstart': 2, 'tag': '1 · SEIYOKEN GRILL', 'big': 'DINNER\nBOOKED ONLY', 'hl': 1, 'size': 150, 'chips': ['Ueno Park', 'French'], 'note': 'Footage: Mixkit, similar scenes, not this restaurant'},
   {'say': "Closed Mondays, so for Tuesday dinner, book by Sunday, four p.m.", 'video': SV + '4448.mp4', 'vstart': 2, 'tag': '2 · TUESDAY', 'big': 'BOOK BY\nSUNDAY', 'hl': 1, 'size': 170, 'chips': ['closed Mon'], 'min': 2.2, 'note': 'Footage: Mixkit, similar scenes, not this restaurant'},
 ]}
+
+# 2026-12-10: Monday closures (facts: official sites — Seiyoken Grill 12/2, Izuei 12/4, Isegen 12/5)
+V3['h4_13_monday'] = {'speed': 1.25, 'beats': [
+  {'say': "Eating out in Tokyo on a Monday? Check first.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': 'MONDAY RULE', 'big': 'CLOSED\nMONDAYS', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Ueno|ueno} {Seiyoken|seiːjoʊken} Grill, in Ueno Park: closed Mondays.", 'video': SV + '33237.mp4', 'vstart': 2, 'tag': '1 · SEIYOKEN GRILL', 'big': 'CLOSED\nMONDAY', 'hl': 1, 'size': 170, 'chips': ['Ueno Park', 'French'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Izuei|izuːeɪ} {Umegawatei|umeɡawateɪ}, the eel house in the park: closed Mondays too.", 'video': SV + '17441.mp4', 'vstart': 2, 'tag': '2 · UMEGAWATEI', 'big': 'ALSO\nCLOSED', 'hl': 1, 'size': 170, 'chips': ['Ueno Park', 'eel'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Isegen|iːseɪɡen} in Kanda, monkfish hot pot: closed Mondays.", 'video': SV + '35909.mp4', 'vstart': 2, 'tag': '3 · ISEGEN', 'big': 'CLOSED\nMONDAY', 'hl': 1, 'size': 170, 'chips': ['Kanda', 'hot pot'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Open on Monday: {Izuei|izuːeɪ} Honten, by the pond, every day of the year.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': 'OPEN', 'big': 'OPEN\nEVERY DAY', 'hl': 1, 'size': 170, 'chips': ['Izuei Honten', 'eel'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
