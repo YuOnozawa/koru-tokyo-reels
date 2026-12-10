@@ -290,3 +290,11 @@ V3['h4_13_monday'] = {'speed': 1.25, 'beats': [
   {'say': "{Isegen|iːseɪɡen} in Kanda, monkfish hot pot: closed Mondays.", 'video': SV + '35909.mp4', 'vstart': 2, 'tag': '3 · ISEGEN', 'big': 'CLOSED\nMONDAY', 'hl': 1, 'size': 170, 'chips': ['Kanda', 'hot pot'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "Open on Monday: {Izuei|izuːeɪ} Honten, by the pond, every day of the year.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': 'OPEN', 'big': 'OPEN\nEVERY DAY', 'hl': 1, 'size': 170, 'chips': ['Izuei Honten', 'eel'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-11: kids rules (facts: official sites — HOMMAGE 11/30, Asakusa Imahan 12/7)
+V3['h4_14_kids'] = {'speed': 1.25, 'beats': [
+  {'say': "Eating out in Tokyo with kids? Some rooms say no.", 'video': SV + '4437.mp4', 'vstart': 2, 'tag': 'KIDS RULE', 'big': 'CHECK\nTHE AGE', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Hommage|ɔmɑːʒ}, French in Asakusa: children from elementary school age, eating the adult course.", 'video': SV + '48686.mp4', 'vstart': 2, 'tag': '1 · HOMMAGE', 'big': 'SCHOOL AGE\nAND UP', 'hl': 1, 'size': 150, 'chips': ['Asakusa', 'French'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Asakusa|ɑːsɑːkuːsɑː} {Imahan|imɑːhɑːn}, the sukiyaki house: upstairs rooms are for junior high age and up.", 'video': SV + '4405.mp4', 'vstart': 2, 'tag': '2 · ASAKUSA IMAHAN', 'big': 'NO KIDS\nUPSTAIRS', 'hl': 1, 'size': 170, 'chips': ['Asakusa', 'sukiyaki'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "With younger kids, you are seated on the ground floor.", 'video': SV + '4404.mp4', 'vstart': 2, 'tag': 'WITH KIDS', 'big': 'GROUND\nFLOOR', 'hl': 1, 'size': 190, 'chips': ['Asakusa Imahan'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
