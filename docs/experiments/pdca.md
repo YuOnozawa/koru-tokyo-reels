@@ -319,3 +319,10 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 24 h reads: r_v_16 late lunch Ueno 69 (watch 3.3 s). Early: r_v_17 monkfish 28 @8h (watch 2.1 s). The last two H5 stock reels at 12:00 fell under the batch line. H4 replica reels: 10/11 passed (median 112); H5: 7/14 (median 88).
 - Changed ONE thing for 12/14 12:00: format back to H4 v1 replica (big text, speed 1.25, IPA names) — topic held as a door rule: r_h4_13 "closed Mondays" (Seiyoken Grill, Izuei Umegawatei, Isegen closed; Izuei Honten open every day). 12/14 is a Monday. Facts reused from official checks 12/2–12/5.
 - Ask window opened 12/9 (Yu OK): "DM me the place and your date" line added to queued captions. 0 question DMs so far. Dryrun FINISHED, md5 matches.
+
+## 2026-12-11 production run (editor memo)
+- 24 h reads: r_v_17 monkfish 36 (watch 3.7 s). r_v_18 cancel rule posted 12/10 12:04, insights not in yet. Account 12/10: reach 23, profile views 1, link taps 0, followers 33. The 12:00 H5 stock reels keep falling (69 → 36).
+- Made 12/15 12:00 r_h4_14 kids rules (H4 replica, 2nd in a row): HOMMAGE children from elementary school age on the adult course; Asakusa Imahan upstairs rooms junior-high age and up, younger kids on the ground floor. Official facts (11/30, 12/7).
+- r_h4_13 (12/14) is the first H4 in the 12:00 slot; decide H4 vs H5 on 12/15 with its 24 h number.
+- Follow runs 12/10 21:20 and 12/11 06:20 skipped: no Chrome connected. Question DMs: 0 (and unchecked since 12/10 06:20).
+- Dryrun FINISHED, md5 matches.
