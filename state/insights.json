@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T15:04:13.822724+00:00",
+ "fetched_at": "2026-12-10T23:05:03.858558+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 10,
-   "views": 15,
+   "reach": 12,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1108,
-   "ig_reels_video_view_total_time": 16634
+   "ig_reels_avg_watch_time": 1063,
+   "ig_reels_video_view_total_time": 18083
   },
   {
    "id": "18290692612289231",
@@ -840,8 +840,8 @@
   }
  ],
  "account_daily": {
-  "reach": 23,
-  "views": 33,
+  "reach": 25,
+  "views": 35,
   "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 1

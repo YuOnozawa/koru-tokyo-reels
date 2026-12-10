@@ -78,7 +78,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem opener | 2 | 55.5 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 110.0 | 24% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 69.0 | 12% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 10.0 | 4% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 12.0 | 4% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 36.0 | 13% | 0.0 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 113.0 | 46% | 0.6 | 0.0 | 0.3 |
