@@ -298,3 +298,11 @@ V3['h4_14_kids'] = {'speed': 1.25, 'beats': [
   {'say': "{Asakusa|ɑːsɑːkuːsɑː} {Imahan|imɑːhɑːn}, the sukiyaki house: upstairs rooms are for junior high age and up.", 'video': SV + '4405.mp4', 'vstart': 2, 'tag': '2 · ASAKUSA IMAHAN', 'big': 'NO KIDS\nUPSTAIRS', 'hl': 1, 'size': 170, 'chips': ['Asakusa', 'sukiyaki'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "With younger kids, you are seated on the ground floor.", 'video': SV + '4404.mp4', 'vstart': 2, 'tag': 'WITH KIDS', 'big': 'GROUND\nFLOOR', 'hl': 1, 'size': 190, 'chips': ['Asakusa Imahan'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-12: fully booked online? walk-in seats (facts: official sites — Isegen 12/5, Kanda Yabu Soba 12/9, Asakusa Imahan 12/7)
+V3['h4_15_walk_in'] = {'speed': 1.25, 'beats': [
+  {'say': "Fully booked online in Tokyo? Don't give up yet.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': 'BOOKING RULE', 'big': 'FULL\nONLINE?', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Isegen|iːseɪɡen} in Kanda keeps seats for walk-ins, even when online slots are full.", 'video': SV + '35909.mp4', 'vstart': 2, 'tag': '1 · ISEGEN', 'big': 'WALK-IN\nSEATS', 'hl': 1, 'size': 170, 'chips': ['Kanda', 'hot pot'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Kanda Yabu Soba seats most guests in order of arrival.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': '2 · KANDA YABU SOBA', 'big': 'FIRST\nCOME', 'hl': 1, 'size': 190, 'chips': ['Kanda', 'soba'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Asakusa|ɑːsɑːkuːsɑː} {Imahan|imɑːhɑːn} takes no bookings for lunch at all. Just go early.", 'video': SV + '4404.mp4', 'vstart': 2, 'tag': '3 · ASAKUSA IMAHAN', 'big': 'LUNCH\nNO BOOKING', 'hl': 1, 'size': 160, 'chips': ['Asakusa', 'sukiyaki'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
