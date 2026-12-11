@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T15:04:08.368987+00:00",
+ "fetched_at": "2026-12-11T15:23:05.361838+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 56,
+   "reach": 57,
    "views": 67,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 32010,
-   "ig_reels_video_view_total_time": 1920617
+   "ig_reels_avg_watch_time": 31505,
+   "ig_reels_video_view_total_time": 1921838
   },
   {
    "id": "17932690449430432",
@@ -842,8 +842,8 @@
   }
  ],
  "account_daily": {
-  "reach": 64,
-  "views": 75,
+  "reach": 65,
+  "views": 76,
   "profile_views": 0,
   "profile_links_taps": 0,
   "accounts_engaged": 0
