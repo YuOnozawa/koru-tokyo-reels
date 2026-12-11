@@ -326,3 +326,10 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - r_h4_13 (12/14) is the first H4 in the 12:00 slot; decide H4 vs H5 on 12/15 with its 24 h number.
 - Follow runs 12/10 21:20 and 12/11 06:20 skipped: no Chrome connected. Question DMs: 0 (and unchecked since 12/10 06:20).
 - Dryrun FINISHED, md5 matches.
+
+## 2026-12-12 production run (editor memo)
+- 24 h reads: r_v_18 cancel rule 13 (watch 1.1 s, lowest yet). Early: r_v_19 Imahan lunch 56 @11h. Account 12/11: reach 65, profile views 0, link taps 0, followers 33. H5 stock reels at 12:00: 69 → 36 → 13.
+- The sandbox had been reset (render/, tts/, fonts/, asr/, videos/ gone). Rebuilt from the repo: render_kit/tts.py + Kokoro model (GitHub release), Google Fonts, clips from the stock-video release. Added tools/setup_render.sh so the next run can rebuild in one step. ASR check not rebuilt this time (same TTS voice and pipeline; frames checked against r_h4_14).
+- Made 12/16 12:00 r_h4_15 "Fully booked online? Don't give up" (H4, 3rd in a row): Isegen keeps walk-in seats; Kanda Yabu Soba seats most guests by arrival; Asakusa Imahan lunch takes no bookings. Official facts (12/5, 12/7, 12/9). Gain-framed booking rule.
+- Follow runs 12/11 21:20 and 12/12 06:20 stopped: only Windows Chrome, logged in to another IG account. DMs unchecked since 12/10 06:20.
+- Dryrun FINISHED, md5 matches.
