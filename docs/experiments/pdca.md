@@ -333,3 +333,10 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Made 12/16 12:00 r_h4_15 "Fully booked online? Don't give up" (H4, 3rd in a row): Isegen keeps walk-in seats; Kanda Yabu Soba seats most guests by arrival; Asakusa Imahan lunch takes no bookings. Official facts (12/5, 12/7, 12/9). Gain-framed booking rule.
 - Follow runs 12/11 21:20 and 12/12 06:20 stopped: only Windows Chrome, logged in to another IG account. DMs unchecked since 12/10 06:20.
 - Dryrun FINISHED, md5 matches.
+
+## 2026-12-13 production run (editor memo)
+- 24 h reads: r_v_19 Asakusa Imahan lunch 82, watch 25.1 s, 1 save (best watch time so far; a famous shop + a hard rule: "no lunch bookings, 20 a day"). Early: r_v_20 shoes off 85 @6h. Account 12/12: reach 124, profile views 3, followers 34 (+1). So H5 recovered when the topic was a famous shop with a concrete rule — topic may matter more than format.
+- Made 12/17 12:00 r_h4_16 "Meeting friends for dinner? Arrive together" (H4, 4th): Isegen no saving seats when busy, whole group goes in together; Kanda Yabu Soba late = booking cancelled. Official facts (12/5, 12/9).
+- Tried Daikokuya Tempura (Asakusa) as a new famous shop: official site would not load (http only); skipped.
+- Follow runs stopped 4 times in a row (Windows Chrome logged in to another IG account). DMs unchecked since 12/10 06:20.
+- Dryrun FINISHED, md5 matches.
