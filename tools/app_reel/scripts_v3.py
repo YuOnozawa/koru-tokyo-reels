@@ -306,3 +306,11 @@ V3['h4_15_walk_in'] = {'speed': 1.25, 'beats': [
   {'say': "Kanda Yabu Soba seats most guests in order of arrival.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': '2 · KANDA YABU SOBA', 'big': 'FIRST\nCOME', 'hl': 1, 'size': 190, 'chips': ['Kanda', 'soba'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "{Asakusa|ɑːsɑːkuːsɑː} {Imahan|imɑːhɑːn} takes no bookings for lunch at all. Just go early.", 'video': SV + '4404.mp4', 'vstart': 2, 'tag': '3 · ASAKUSA IMAHAN', 'big': 'LUNCH\nNO BOOKING', 'hl': 1, 'size': 160, 'chips': ['Asakusa', 'sukiyaki'], 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-13: arrive together (facts: official sites — Isegen /info 12/5, Kanda Yabu Soba /reserve 12/9)
+V3['h4_16_arrive_together'] = {'speed': 1.25, 'beats': [
+  {'say': "Meeting friends for dinner in Tokyo? Arrive together.", 'video': SV + '4437.mp4', 'vstart': 2, 'tag': 'DOOR RULE', 'big': 'ARRIVE\nTOGETHER', 'hl': 1, 'size': 180, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Isegen|iːseɪɡen} in Kanda: when it's busy, no saving seats inside. Your whole group goes in together.", 'video': SV + '35909.mp4', 'vstart': 2, 'tag': '1 · ISEGEN', 'big': 'NO SAVING\nSEATS', 'hl': 1, 'size': 160, 'chips': ['Kanda', 'hot pot'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Kanda Yabu Soba: everyone must be there at the booked time, or the booking is cancelled.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': '2 · KANDA YABU SOBA', 'big': 'LATE?\nCANCELLED', 'hl': 1, 'size': 170, 'chips': ['Kanda', 'soba'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Wait for your friends outside, then walk in together.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': 'TIP', 'big': 'MEET\nOUTSIDE', 'hl': 1, 'size': 165, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
