@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-11T15:23:05.361838+00:00",
+ "fetched_at": "2026-12-12T09:44:41.514383+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 185,
+  "media_count": 186,
   "id": "28241506535529259",
-  "followers_count": 33,
+  "followers_count": 34,
   "follows_count": 247
  },
  "media": [
+  {
+   "id": "18029737361946475",
+   "permalink": "https://www.instagram.com/reel/Dg1ZuRtBtD6/",
+   "timestamp": "2026-12-12T04:04:18+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eating at an old Tokyo restaurant? You may be taking your sh",
+   "reach": 85,
+   "views": 113,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3931,
+   "ig_reels_video_view_total_time": 408893
+  },
   {
    "id": "18233717677329181",
    "permalink": "https://www.instagram.com/reel/Dgy1D49RfOw/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 57,
-   "views": 67,
+   "reach": 82,
+   "views": 95,
    "likes": 0,
    "comments": 0,
-   "saved": 0,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 31505,
-   "ig_reels_video_view_total_time": 1921838
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 25139,
+   "ig_reels_video_view_total_time": 2161965
   },
   {
    "id": "17932690449430432",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 13,
-   "views": 18,
+   "reach": 14,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1050,
-   "ig_reels_video_view_total_time": 18913
+   "ig_reels_avg_watch_time": 1008,
+   "ig_reels_video_view_total_time": 19159
   },
   {
    "id": "18290692612289231",
@@ -51,7 +68,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 36,
+   "reach": 37,
    "views": 39,
    "likes": 0,
    "comments": 0,
@@ -68,15 +85,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 69,
-   "views": 73,
+   "reach": 70,
+   "views": 74,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3300,
-   "ig_reels_video_view_total_time": 221121
+   "ig_reels_avg_watch_time": 3666,
+   "ig_reels_video_view_total_time": 249310
   },
   {
    "id": "18225425854352090",
@@ -136,15 +153,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 44,
-   "views": 46,
+   "reach": 45,
+   "views": 47,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4301,
-   "ig_reels_video_view_total_time": 184955
+   "ig_reels_avg_watch_time": 4244,
+   "ig_reels_video_view_total_time": 186768
   },
   {
    "id": "18125829457737795",
@@ -824,28 +841,13 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2369,
    "ig_reels_video_view_total_time": 33177
-  },
-  {
-   "id": "18256520746313157",
-   "permalink": "https://www.instagram.com/p/Df8b3MaHbar/",
-   "timestamp": "2026-11-20T01:06:03+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Kanda soba: four houses near Akihabara 🥢 About 10 minutes' w",
-   "reach": 1,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 65,
-  "views": 76,
-  "profile_views": 0,
+  "reach": 124,
+  "views": 160,
+  "profile_views": 3,
   "profile_links_taps": 0,
-  "accounts_engaged": 0
+  "accounts_engaged": 1
  }
 }

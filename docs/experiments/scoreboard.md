@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 10 | 2.7 | – | 0.0 | 0.0 | 0.3 |
+| carousel | 9 | 2.9 | – | 0.0 | 0.0 | 0.3 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 9 | 37.3 | 21% | 0.3 | 0.0 | 0.6 |
-| B | 11 | 12.5 | 16% | 0.0 | 0.0 | 0.5 |
+| B | 10 | 13.7 | 16% | 0.0 | 0.0 | 0.5 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -71,16 +71,17 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | hook reel | 5 | 20.4 | 17% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 102.0 | 28% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 85.0 | 17% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 68.3 | 16% | 0.0 | 0.0 | 0.3 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 109.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 116.0 | 23% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); problem opener | 2 | 55.5 | 16% | 0.0 | 0.0 | 0.5 |
+| stock video + AI voice (H5); problem opener | 2 | 56.0 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 110.0 | 24% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 69.0 | 12% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 13.0 | 4% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 36.0 | 13% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 57.0 | 116% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 70.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 14.0 | 4% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 37.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 82.0 | 93% | 1.2 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 113.3 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); rule topic (T4 visual arm) | 3 | 125.0 | 44% | 0.2 | 0.0 | 0.7 |
@@ -139,7 +140,7 @@ Metric: **reach** · A = 5 hashtags · B = 2 hashtags · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| T3 timely topic: Christmas week menu (official site) | 1 | 44.0 | 16% | 0.0 | 0.0 | 0.0 |
+| T3 timely topic: Christmas week menu (official site) | 1 | 45.0 | 15% | 0.0 | 0.0 | 0.0 |
 | T3 timely topic: year-end / New Year dates (official sites) | 1 | 67.0 | 16% | 0.0 | 0.0 | 1.0 |
 | timely: Ueno Christmas market | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 

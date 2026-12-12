@@ -862,5 +862,13 @@
   "profile_views": 0,
   "profile_links_taps": 0,
   "accounts_engaged": 0
+ },
+ {
+  "at": "2026-12-12T09:44:41.514383+00:00",
+  "reach": 124,
+  "views": 160,
+  "profile_views": 3,
+  "profile_links_taps": 0,
+  "accounts_engaged": 1
  }
 ]
