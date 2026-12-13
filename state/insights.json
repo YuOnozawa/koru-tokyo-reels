@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-13T04:39:51.051680+00:00",
+ "fetched_at": "2026-12-13T15:04:16.808553+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
   "media_count": 187,
   "id": "28241506535529259",
-  "followers_count": 34,
+  "followers_count": 35,
   "follows_count": 246
  },
  "media": [
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Going to the famous soba house in Kanda? Most seats are firs",
-   "reach": 1,
-   "views": 12,
+   "reach": 98,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3689,
-   "ig_reels_video_view_total_time": 11067
+   "ig_reels_avg_watch_time": 4212,
+   "ig_reels_video_view_total_time": 450708
   },
   {
    "id": "18029737361946475",
@@ -844,10 +844,10 @@
   }
  ],
  "account_daily": {
-  "reach": 126,
-  "views": 168,
-  "profile_views": 3,
+  "reach": 99,
+  "views": 121,
+  "profile_views": 0,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 0
  }
 }
