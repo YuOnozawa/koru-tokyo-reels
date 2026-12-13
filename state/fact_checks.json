@@ -1,0 +1,93 @@
+{
+ "note": "Shops cited in guide pages. last_official_check = date the shop official site was opened in Chrome. Refresh oldest first (>30 days).",
+ "shops": [
+  {
+   "slug": "kanda-yabu-soba",
+   "name_en": "Kanda Yabu Soba",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-09"
+  },
+  {
+   "slug": "isegen",
+   "name_en": "Isegen (Monkfish Hot Pot)",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-05"
+  },
+  {
+   "slug": "izuei-honten",
+   "name_en": "Izuei Honten",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-04"
+  },
+  {
+   "slug": "izuei-umegawatei",
+   "name_en": "Izuei Umegawatei",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-04"
+  },
+  {
+   "slug": "asakusa-imahan-kokusai-dori-honten",
+   "name_en": "Asakusa Imahan Kokusai-dori Honten",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-07"
+  },
+  {
+   "slug": "yakiton-genki",
+   "name_en": "Yakiton Genki",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-11-30"
+  },
+  {
+   "slug": "komagata-dozeu-honten",
+   "name_en": "Komagata Dozeu Honten",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-08"
+  },
+  {
+   "slug": "unagi-komagata-maekawa",
+   "name_en": "Unagi Komagata Maekawa",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-02"
+  },
+  {
+   "slug": "hommage",
+   "name_en": "HOMMAGE",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-11-30"
+  },
+  {
+   "slug": "innsyoutei",
+   "name_en": "Innsyoutei",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-06"
+  },
+  {
+   "slug": "ueno-seiyoken-main-restaurant",
+   "name_en": "Ueno Seiyoken Grill",
+   "pages": [
+    "guide/house-rules"
+   ],
+   "last_official_check": "2026-12-02"
+  }
+ ]
+}

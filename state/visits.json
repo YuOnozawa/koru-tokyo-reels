@@ -1,0 +1,26 @@
+{
+ "note": "Owner visits (Track B). target 5 per month. status: planned / visited / material_received / published. Already-visited Tokyo shops = yu_pick in data/shops.json (article backlog).",
+ "backlog_yu_pick_tokyo": [
+  "Shinpuku Saikan Akihabara",
+  "Tsujita Kanda Suehirocho",
+  "Akihabara Ramen Waizu",
+  "Tonkatsu Aoki's Curry Shop Ippekoppe Akihabara",
+  "Akihabara Karigari (main store)",
+  "Uogashi Onihei",
+  "Minogasa Kanda-Izumicho",
+  "Curry Bondy Jimbocho Main Store",
+  "Tonkatsu Yamabe Ueno",
+  "Niku no Oyama",
+  "Szechuan Dandan Noodles A-un (Yushima main store)",
+  "Sushizanmai Ueno",
+  "Mochizuki Curry",
+  "Indira",
+  "Tamazen",
+  "Domannaka Akihabara Bettei",
+  "Sozai Kazama",
+  "Dango no Miyoshi Kita-Senju",
+  "Musashiya (tofu shop)",
+  "Bella Bella Kita-Senju"
+ ],
+ "visits": []
+}

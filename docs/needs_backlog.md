@@ -1,4 +1,4 @@
-# Needs & trends backlog (update every production run)
+# Needs & trends backlog (update every editorial run; see docs/ops/RUNBOOK.md)
 
 Purpose: plan content from what travelers actually need *now*, not only from our shop DB.
 Check each production run (~15 min): (1) questions in comments on top Tokyo food/travel reels seen during follow runs,
@@ -24,6 +24,8 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 - Allergies / vegetarian / halal → allergy card exists in the free guide's phrase page; only 2 veg/halal entries in DB, so research before promising
 - "Open" ≠ last order, late-night varies → done (h_07, c_08)
 - Comment asks: "Spots please", "where is this?", "locals", prices, kids → always name the place, station, price, and a kids/smoking note
+
+## Questions seen (from 2026-12-14: one line each — date | area | question | source type; no handles)
 
 ## Done (avoid repeats)
 Sunday/holiday closures, cash, sumimasen, no tipping, lunch-only, last order, 3pm break, sold out, smoking, otoshi, ticket machine,
