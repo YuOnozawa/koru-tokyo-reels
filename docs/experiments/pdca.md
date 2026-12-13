@@ -340,3 +340,11 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Tried Daikokuya Tempura (Asakusa) as a new famous shop: official site would not load (http only); skipped.
 - Follow runs stopped 4 times in a row (Windows Chrome logged in to another IG account). DMs unchecked since 12/10 06:20.
 - Dryrun FINISHED, md5 matches.
+
+## 12/13 strategy reset (Yu agreed)
+- Yu: "stop and rethink from zero". New plan in the Claude Docs doc "with KORU 0ベース戦略見直し" (section "12/13 Yuと合意した形").
+- Two tracks. A (main, Claude alone): "how eating out in Japan works" guides + area guides for Akihabara / Kanda / Ueno, facts from official sites only, framed as "this is how it works, here's how not to lose out" (never "mind your manners"). B (Yu, 5 shops/month): visited-shop articles; start with the 16 Tokyo shops Yu already visited (yu_pick).
+- Owner questions (only if not busy): what should a first-timer order / since when, origin of name or building / what should overseas guests know. Ask if OK to quote. Articles work without it.
+- Sponsors / sales: later (~3 months). Yu's name and face: not shown.
+- Daily stock reels: stop after the 4 queued (to 12/17). Follows and DM replies continue.
+- A#1 published: site/guide/house-rules/ "The house rules nobody tells you" (11 shops, official-site rules only + JNTO, gov-online tax display, Tokyo smoking ordinance, 2018 no-show report). Linked from tips + sitemap.
