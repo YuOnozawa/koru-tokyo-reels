@@ -21,17 +21,19 @@
    "slug": "izuei-honten",
    "name_en": "Izuei Honten",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/ueno-old-houses"
    ],
-   "last_official_check": "2026-12-04"
+   "last_official_check": "2026-12-14"
   },
   {
    "slug": "izuei-umegawatei",
    "name_en": "Izuei Umegawatei",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/ueno-old-houses"
    ],
-   "last_official_check": "2026-12-04"
+   "last_official_check": "2026-12-14"
   },
   {
    "slug": "asakusa-imahan-kokusai-dori-honten",
@@ -77,17 +79,27 @@
    "slug": "innsyoutei",
    "name_en": "Innsyoutei",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/ueno-old-houses"
    ],
-   "last_official_check": "2026-12-06"
+   "last_official_check": "2026-12-14"
   },
   {
    "slug": "ueno-seiyoken-main-restaurant",
    "name_en": "Ueno Seiyoken Grill",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/ueno-old-houses"
    ],
-   "last_official_check": "2026-12-02"
+   "last_official_check": "2026-12-14"
+  },
+  {
+   "slug": "anmitsu-mihashi-ueno-main-store",
+   "name_en": "Anmitsu Mihashi Ueno Main Store",
+   "pages": [
+    "guide/ueno-old-houses"
+   ],
+   "last_official_check": "2026-12-14"
   }
  ]
 }

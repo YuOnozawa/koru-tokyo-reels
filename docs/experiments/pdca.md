@@ -356,3 +356,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 訪問: 12月 0/5（5店 planned）。事実の古さ: 30日超 0/11店。
 - 効いたこと: 「有名店＋入口のはっきりしたルール」（神田やぶ 101、今半ランチ 83・保存1・視聴25秒、4時までの予約 131）。季節・一般論（懐石キャンセル 14、あんこう 37）は弱い。リールは保存・プロフィール表示につながっていない。
 - 来週変える1つ: 木曜(12/17)の記事を一般ルールではなく「神田エリアガイド」にし、有名店ごとに入口のルール1つを立てる形で書く（今週効いた型を記事に移す）。測るもの: g_ の open と最後まで読んだ率。
+- 12/14 (Mon, editorial run): Track A #2 published: site/guide/ueno-old-houses/ (Izuei, Innsyoutei, Seiyoken Grill, Mihashi; history + order + getting in + catch + New Year hours, all official sites, Chrome 12/14). Innsyoutei's proprietress notes used as the "owner's words" (paraphrased). New Year hours added to shops.json. Follow runs still blocked (Windows Chrome on another IG account).
