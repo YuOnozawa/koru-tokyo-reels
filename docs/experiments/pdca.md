@@ -348,3 +348,11 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - Sponsors / sales: later (~3 months). Yu's name and face: not shown.
 - Daily stock reels: stop after the 4 queued (to 12/17). Follows and DM replies continue.
 - A#1 published: site/guide/house-rules/ "The house rules nobody tells you" (11 shops, official-site rules only + JNTO, gov-online tax display, Tokyo smoking ordinance, 2018 no-show report). Linked from tips + sitemap.
+
+## 週次レビュー 2026-12-14
+- 記事: 今週1本（house-rules, 12/13）/ 累計1本。読まれ方（events, 12/7–12/13）: g_ イベント 0件（計測は12/13から、まだ記録なし）。
+- Instagram（12/7–12/13 のリール8本）: リーチ 14〜131、保存 計1（今半ランチ）、シェア 0。フォロワー 33→35（+2）。プロフィール表示は日次記録で 0〜3/日。
+- 質問: Questions seen 0件、DM 0件（返事 0）。フォロー/返信の回は今週ずっと停止（別アカウントのChrome）。
+- 訪問: 12月 0/5（5店 planned）。事実の古さ: 30日超 0/11店。
+- 効いたこと: 「有名店＋入口のはっきりしたルール」（神田やぶ 101、今半ランチ 83・保存1・視聴25秒、4時までの予約 131）。季節・一般論（懐石キャンセル 14、あんこう 37）は弱い。リールは保存・プロフィール表示につながっていない。
+- 来週変える1つ: 木曜(12/17)の記事を一般ルールではなく「神田エリアガイド」にし、有名店ごとに入口のルール1つを立てる形で書く（今週効いた型を記事に移す）。測るもの: g_ の open と最後まで読んだ率。
