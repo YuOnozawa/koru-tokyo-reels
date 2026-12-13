@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T15:04:16.808553+00:00",
+ "fetched_at": "2026-12-13T21:55:59.693145+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Going to the famous soba house in Kanda? Most seats are firs",
-   "reach": 98,
-   "views": 116,
+   "reach": 101,
+   "views": 119,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4212,
-   "ig_reels_video_view_total_time": 450708
+   "ig_reels_avg_watch_time": 4170,
+   "ig_reels_video_view_total_time": 458801
   },
   {
    "id": "18029737361946475",
@@ -119,15 +119,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 130,
-   "views": 153,
+   "reach": 131,
+   "views": 154,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4696,
-   "ig_reels_video_view_total_time": 605802
+   "ig_reels_avg_watch_time": 4671,
+   "ig_reels_video_view_total_time": 607312
   },
   {
    "id": "18092415740280221",
@@ -187,15 +187,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo restaurants still take bookings by phone only 📞 S",
-   "reach": 106,
-   "views": 133,
+   "reach": 107,
+   "views": 134,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4071,
-   "ig_reels_video_view_total_time": 443827
+   "ig_reels_avg_watch_time": 4083,
+   "ig_reels_video_view_total_time": 449202
   },
   {
    "id": "18119274302122302",
@@ -221,15 +221,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "No tipping in Japan. But a 10% service charge? At some place",
-   "reach": 102,
-   "views": 124,
+   "reach": 103,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7469,
-   "ig_reels_video_view_total_time": 776830
+   "ig_reels_avg_watch_time": 7598,
+   "ig_reels_video_view_total_time": 797881
   },
   {
    "id": "18028177904940691",
@@ -306,15 +306,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Hungry at 3pm in Tokyo? Many kitchens close in the afternoon",
-   "reach": 107,
-   "views": 114,
+   "reach": 108,
+   "views": 115,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5751,
-   "ig_reels_video_view_total_time": 603944
+   "ig_reels_avg_watch_time": 5725,
+   "ig_reels_video_view_total_time": 606920
   },
   {
    "id": "18145762009614146",
@@ -374,15 +374,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating alone in Akihabara? Sit at the counter 🍜 Save this.\n\n",
-   "reach": 116,
-   "views": 123,
+   "reach": 117,
+   "views": 124,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5267,
-   "ig_reels_video_view_total_time": 595206
+   "ig_reels_avg_watch_time": 5221,
+   "ig_reels_video_view_total_time": 595247
   },
   {
    "id": "18110029958564635",
@@ -844,8 +844,8 @@
   }
  ],
  "account_daily": {
-  "reach": 99,
-  "views": 121,
+  "reach": 102,
+  "views": 129,
   "profile_views": 0,
   "profile_links_taps": 0,
   "accounts_engaged": 0
