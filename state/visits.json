@@ -22,5 +22,31 @@
   "Musashiya (tofu shop)",
   "Bella Bella Kita-Senju"
  ],
- "visits": []
+ "visits": [
+  {
+   "month": "2026-12",
+   "name_en": "Isegen (Monkfish Hot Pot)",
+   "status": "planned"
+  },
+  {
+   "month": "2026-12",
+   "name_en": "Kanda Yabu Soba",
+   "status": "planned"
+  },
+  {
+   "month": "2026-12",
+   "name_en": "Akatsuka",
+   "status": "planned"
+  },
+  {
+   "month": "2026-12",
+   "name_en": "Izuei Honten",
+   "status": "planned"
+  },
+  {
+   "month": "2026-12",
+   "name_en": "Innsyoutei",
+   "status": "planned"
+  }
+ ]
 }
