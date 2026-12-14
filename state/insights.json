@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-13T22:50:04.935221+00:00",
+ "fetched_at": "2026-12-14T14:29:17.330544+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 187,
+  "media_count": 188,
   "id": "28241506535529259",
   "followers_count": 35,
-  "follows_count": 246
+  "follows_count": 247
  },
  "media": [
+  {
+   "id": "18120990509011364",
+   "permalink": "https://www.instagram.com/reel/Dg637uTglWr/",
+   "timestamp": "2026-12-14T07:04:30+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eating out in Tokyo on a Monday? Check first. 📅 Save this.\n\n",
+   "reach": 3,
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2448,
+   "ig_reels_video_view_total_time": 7346
+  },
   {
    "id": "18110896330970187",
    "permalink": "https://www.instagram.com/reel/Dg3-hCxzoQR/",
@@ -34,7 +51,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating at an old Tokyo restaurant? You may be taking your sh",
-   "reach": 85,
+   "reach": 86,
    "views": 113,
    "likes": 0,
    "comments": 0,
@@ -68,15 +85,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 14,
-   "views": 19,
+   "reach": 15,
+   "views": 20,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1008,
-   "ig_reels_video_view_total_time": 19159
+   "ig_reels_avg_watch_time": 992,
+   "ig_reels_video_view_total_time": 19853
   },
   {
    "id": "18290692612289231",
@@ -255,15 +272,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Still open? Check the last-order time ⏰ Save this.\n\n107 plac",
-   "reach": 106,
-   "views": 124,
+   "reach": 107,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4970,
-   "ig_reels_video_view_total_time": 526832
+   "ig_reels_avg_watch_time": 4951,
+   "ig_reels_video_view_total_time": 529841
   },
   {
    "id": "17975060975962125",
@@ -340,15 +357,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Vegetarian near Akihabara? Two places to start 🥗 Save this.\n",
-   "reach": 43,
-   "views": 41,
+   "reach": 44,
+   "views": 43,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3308,
-   "ig_reels_video_view_total_time": 138939
+   "ig_reels_avg_watch_time": 3271,
+   "ig_reels_video_view_total_time": 140664
   },
   {
    "id": "18005678802001506",
@@ -824,29 +841,12 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
-  },
-  {
-   "id": "18182163697430315",
-   "permalink": "https://www.instagram.com/reel/Df9SwRDOKJb/",
-   "timestamp": "2026-11-20T09:06:17+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "Which soba in Kanda? 4 old houses near Akihabara 👇\n\nKanda so",
-   "reach": 9,
-   "views": 8,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2412,
-   "ig_reels_video_view_total_time": 19298
   }
  ],
  "account_daily": {
-  "reach": 102,
-  "views": 129,
-  "profile_views": 0,
+  "reach": 11,
+  "views": 20,
+  "profile_views": 2,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }
