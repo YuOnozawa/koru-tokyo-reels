@@ -1938,6 +1938,48 @@
    "liked": true,
    "at": "2026-12-09T21:35:00+09:00",
    "source": "location recent page: Ueno Park (traveler, \"stumbled upon\" festival)"
+  },
+  {
+   "user": "kasihdanisa",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "location recent page: Ueno Park (family trip, Dec 14)"
+  },
+  {
+   "user": "khaingkhaing5630",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "location recent page: Ueno Park (evening in Ueno, Dec 14)"
+  },
+  {
+   "user": "noircyan",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "location recent page: Akihabara (\"Day 1\", Dec 13)"
+  },
+  {
+   "user": "nastena.lemcke",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "location recent page: Akihabara (traveler, Dec 14)"
+  },
+  {
+   "user": "servaltoursandtravel",
+   "state": "following",
+   "liked": false,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "follow-back (they followed us)"
+  },
+  {
+   "user": "memexo1212",
+   "state": "following",
+   "liked": false,
+   "at": "2026-12-15T08:40:00+09:00",
+   "source": "follow-back (they followed us)"
   }
  ],
  "candidates": [],
@@ -2166,7 +2208,8 @@
   "2026-12-11 21:20 run: only Windows Chrome connected, logged in to a different Instagram account. Stopped without any action.",
   "2026-12-12 06:20 run: only Windows Chrome connected, logged in to a different Instagram account. Stopped without any action.",
   "2026-12-12 21:20 run: only Windows Chrome connected, logged in to a different Instagram account. Stopped without any action.",
-  "2026-12-13 06:20 run: only Windows Chrome connected, logged in to a different Instagram account. Stopped without any action (4th in a row)."
+  "2026-12-13 06:20 run: only Windows Chrome connected, logged in to a different Instagram account. Stopped without any action (4th in a row).",
+  "2026-12-15: Yu asked to switch Windows Chrome back; switched via account switcher (no password). Inbox/requests: no new DMs since 12/10. Follow runs resume."
  ],
  "dm_log": [
   {
@@ -2260,7 +2303,9 @@
   "explorewithadya",
   "karenlippowiths",
   "yukivelvetmoon",
-  "snows.mini"
+  "snows.mini",
+  "menesesmark",
+  "sometimesoverdressed"
  ],
  "comment_queue": [
   {
