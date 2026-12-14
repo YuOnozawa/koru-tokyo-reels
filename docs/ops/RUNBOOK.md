@@ -31,6 +31,7 @@ Strategy doc: Claude Docs "with KORU 0ベース戦略見直し" (section "12/13 
 6. Re-schedule tomorrow's 08:00 run with send_later (same text).
 
 ## Follow / reply runs (21:20 and 06:20 JST, send_later chain) — unchanged, plus one step
+- If Instagram is logged in as another account, switch to koru.tokyo_guide with the account switcher (Yu 12/15 OK). Never type a password; if the switcher asks for one, stop and tell Yu.
 - Same rules as before (account must be koru.tokyo_guide; stop on warnings; follows 75/day 30/3h; comments 5/day; DM replies within a day for food questions; no cold DMs).
 - **New:** every traveler question seen (DMs, comments on our posts, comments read while looking for candidates) is added as one line to docs/needs_backlog.md under "Questions seen" (date, area, question in short, source type; no handles).
 - DM answers may link to the matching guide with `?via=dm`.
