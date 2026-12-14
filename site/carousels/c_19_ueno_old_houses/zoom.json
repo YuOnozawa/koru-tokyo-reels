@@ -1,0 +1,88 @@
+{
+ "id": "c_19_ueno_old_houses",
+ "reel": {},
+ "pages": [
+  {
+   "page": "01.jpg",
+   "type": "cover",
+   "caption": "Ueno's old houses: read this before you go",
+   "boxes": []
+  },
+  {
+   "page": "02.jpg",
+   "type": "list",
+   "caption": "Four old houses around Ueno Park",
+   "boxes": [
+    {
+     "x": 44,
+     "y": 208.953125,
+     "w": 992,
+     "h": 184,
+     "cap": "1. Izuei Honten · eel"
+    },
+    {
+     "x": 44,
+     "y": 392.953125,
+     "w": 992,
+     "h": 184,
+     "cap": "2. Innsyoutei · tofu kaiseki"
+    },
+    {
+     "x": 44,
+     "y": 576.953125,
+     "w": 992,
+     "h": 184,
+     "cap": "3. Seiyoken Grill · French"
+    },
+    {
+     "x": 44,
+     "y": 760.953125,
+     "w": 992,
+     "h": 184,
+     "cap": "4. Anmitsu Mihashi · sweets"
+    }
+   ]
+  },
+  {
+   "page": "03.jpg",
+   "type": "rules",
+   "caption": "New Year hours",
+   "boxes": [
+    {
+     "x": 44,
+     "y": 217.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "1. Izuei Honten"
+    },
+    {
+     "x": 548,
+     "y": 217.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "2. Seiyoken Grill"
+    },
+    {
+     "x": 44,
+     "y": 740.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "3. Anmitsu Mihashi"
+    },
+    {
+     "x": 548,
+     "y": 740.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "4. Innsyoutei"
+    }
+   ]
+  },
+  {
+   "page": "04.jpg",
+   "type": "back",
+   "caption": "Before your Ueno day",
+   "boxes": []
+  }
+ ]
+}

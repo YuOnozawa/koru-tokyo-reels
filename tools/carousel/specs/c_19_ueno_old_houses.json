@@ -1,0 +1,179 @@
+{
+ "id": "c_19_ueno_old_houses",
+ "issue": "No.19",
+ "place": "TOKYO · UENO",
+ "slides": [
+  {
+   "type": "cover",
+   "jp": "上野の[老舗]、\n行く前に。",
+   "jp_size": 118,
+   "en": "Ueno's old houses: read this before you go",
+   "en_size": 48,
+   "lines": [
+    [
+     "鰻は江戸時代から。",
+     "Eel since the 1700s"
+    ],
+    [
+     "洋食は1872年から。",
+     "French since 1872"
+    ]
+   ],
+   "sticker": [
+    "保存版",
+    "for your trip"
+   ],
+   "bg": "#2E3A2A",
+   "big": "老",
+   "big_size": 820
+  },
+  {
+   "type": "list",
+   "kicker": "UENO · SINCE 1700s–1948",
+   "jp": "上野の老舗、4軒",
+   "en": "Four old houses around Ueno Park",
+   "items": [
+    {
+     "jp": "伊豆榮 本店",
+     "en": "Izuei Honten · eel",
+     "area": "不忍池前 · Facing Shinobazu Pond",
+     "badge": "SINCE THE 1700s",
+     "facts": [
+      [
+       "ORDER",
+       "Unaju ¥3,630–5,830"
+      ],
+      [
+       "SEATS",
+       "Tables can't be booked"
+      ],
+      [
+       "CATCH",
+       "Wkdy 15:00–16:30 eel only"
+      ]
+     ]
+    },
+    {
+     "jp": "韻松亭",
+     "en": "Innsyoutei · tofu kaiseki",
+     "area": "上野公園内 · Inside Ueno Park",
+     "badge": "SINCE 1875",
+     "facts": [
+      [
+       "ORDER",
+       "Hanakago lunch from ¥2,950"
+      ],
+      [
+       "SEATS",
+       "Shoes off"
+      ],
+      [
+       "CATCH",
+       "Cancel day before: 80%"
+      ]
+     ]
+    },
+    {
+     "jp": "上野精養軒 グリル",
+     "en": "Seiyoken Grill · French",
+     "area": "上野公園内 · Inside Ueno Park",
+     "badge": "SINCE 1872",
+     "facts": [
+      [
+       "ORDER",
+       "Weekend lunch ¥9,000"
+      ],
+      [
+       "SEATS",
+       "Dinner: book by 16:00 day before"
+      ],
+      [
+       "CATCH",
+       "Closed Mon · +service"
+      ]
+     ]
+    },
+    {
+     "jp": "あんみつ みはし",
+     "en": "Anmitsu Mihashi · sweets",
+     "area": "上野駅不忍口 3分 · 3 min from JR Ueno",
+     "badge": "SINCE 1948",
+     "facts": [
+      [
+       "ORDER",
+       "Cream anmitsu ¥840"
+      ],
+      [
+       "HOURS",
+       "10:30–21:00 (LO 20:30)"
+      ],
+      [
+       "CATCH",
+       "Closed Jan 1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rules",
+   "kicker": "NEW YEAR · 年末年始",
+   "jp": "年末年始の営業",
+   "en": "New Year hours",
+   "items": [
+    {
+     "jp": "伊豆榮 本店",
+     "en": "Izuei Honten",
+     "do": "Open again Jan 2–3. Normal from Jan 4.",
+     "stat": "LAST DAY 12/30"
+    },
+    {
+     "jp": "精養軒 グリル",
+     "en": "Seiyoken Grill",
+     "do": "Closed Dec 28–31. Book by Dec 27, 16:00.",
+     "stat": "LUNCH ONLY 1/1–3"
+    },
+    {
+     "jp": "みはし",
+     "en": "Anmitsu Mihashi",
+     "do": "All Mihashi shops closed. Hours change Dec 29–Jan 4.",
+     "stat": "CLOSED 1/1"
+    },
+    {
+     "jp": "韻松亭",
+     "en": "Innsyoutei",
+     "do": "Check their site again before you go.",
+     "stat": "NOT POSTED"
+    }
+   ],
+   "do_size": 30,
+   "sub": "From each shop’s official site, checked Dec 14, 2026"
+  },
+  {
+   "type": "back",
+   "jp": "老舗の日、\n行く前に。",
+   "en": "Before your Ueno day",
+   "checks": [
+    [
+     "伊豆榮はテーブル予約不可",
+     "Izuei: tables can't be booked"
+    ],
+    [
+     "韻松亭は靴を脱ぐ",
+     "Innsyoutei: shoes off, bring socks"
+    ],
+    [
+     "精養軒の夜は前日16時まで",
+     "Seiyoken dinner: book by 16:00 the day before"
+    ],
+    [
+     "元日はみはし全店休み",
+     "Mihashi: closed Jan 1"
+    ]
+   ],
+   "note": "Full guide with history: with KORU site › Guides › Ueno's old houses"
+  }
+ ],
+ "month": "DEC 2026",
+ "month_jp": "2026年12月号"
+}
