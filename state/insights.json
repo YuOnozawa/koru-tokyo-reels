@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T14:08:54.506509+00:00",
+ "fetched_at": "2026-12-15T15:04:02.079899+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -68,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating at an old Tokyo restaurant? You may be taking your sh",
-   "reach": 87,
+   "reach": 88,
    "views": 115,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3909,
-   "ig_reels_video_view_total_time": 410521
+   "ig_reels_avg_watch_time": 3913,
+   "ig_reels_video_view_total_time": 414883
   },
   {
    "id": "18233717677329181",
@@ -846,8 +846,8 @@
   }
  ],
  "account_daily": {
-  "reach": 116,
-  "views": 162,
+  "reach": 117,
+  "views": 163,
   "profile_views": 4,
   "profile_links_taps": 0,
   "accounts_engaged": 0
