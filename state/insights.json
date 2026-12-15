@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-14T15:04:06.551325+00:00",
+ "fetched_at": "2026-12-15T14:08:54.506509+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 188,
+  "media_count": 189,
   "id": "28241506535529259",
   "followers_count": 35,
-  "follows_count": 247
+  "follows_count": 256
  },
  "media": [
+  {
+   "id": "18112088204254137",
+   "permalink": "https://www.instagram.com/reel/Dg9IImoBXBl/",
+   "timestamp": "2026-12-15T04:04:32+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
+   "reach": 101,
+   "views": 126,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6521,
+   "ig_reels_video_view_total_time": 652120
+  },
   {
    "id": "18120990509011364",
    "permalink": "https://www.instagram.com/reel/Dg637uTglWr/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo on a Monday? Check first. 📅 Save this.\n\n",
-   "reach": 3,
-   "views": 3,
+   "reach": 21,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2448,
-   "ig_reels_video_view_total_time": 7346
+   "ig_reels_avg_watch_time": 8259,
+   "ig_reels_video_view_total_time": 173455
   },
   {
    "id": "18110896330970187",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Going to the famous soba house in Kanda? Most seats are firs",
-   "reach": 101,
-   "views": 119,
+   "reach": 102,
+   "views": 120,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4170,
-   "ig_reels_video_view_total_time": 458801
+   "ig_reels_avg_watch_time": 4141,
+   "ig_reels_video_view_total_time": 459744
   },
   {
    "id": "18029737361946475",
@@ -51,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating at an old Tokyo restaurant? You may be taking your sh",
-   "reach": 86,
-   "views": 113,
+   "reach": 87,
+   "views": 115,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3931,
-   "ig_reels_video_view_total_time": 408893
+   "ig_reels_avg_watch_time": 3909,
+   "ig_reels_video_view_total_time": 410521
   },
   {
    "id": "18233717677329181",
@@ -68,15 +85,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 83,
-   "views": 98,
+   "reach": 84,
+   "views": 99,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 24884,
-   "ig_reels_video_view_total_time": 2164942
+   "ig_reels_avg_watch_time": 24662,
+   "ig_reels_video_view_total_time": 2170287
   },
   {
    "id": "17932690449430432",
@@ -85,15 +102,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 15,
-   "views": 20,
+   "reach": 16,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 992,
-   "ig_reels_video_view_total_time": 19853
+   "ig_reels_avg_watch_time": 978,
+   "ig_reels_video_view_total_time": 20547
   },
   {
    "id": "18290692612289231",
@@ -102,15 +119,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 37,
-   "views": 39,
+   "reach": 38,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3679,
-   "ig_reels_video_view_total_time": 136155
+   "ig_reels_avg_watch_time": 3597,
+   "ig_reels_video_view_total_time": 136697
   },
   {
    "id": "18064227920551135",
@@ -119,15 +136,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 70,
-   "views": 74,
+   "reach": 71,
+   "views": 75,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3666,
-   "ig_reels_video_view_total_time": 249310
+   "ig_reels_avg_watch_time": 3616,
+   "ig_reels_video_view_total_time": 249534
   },
   {
    "id": "18225425854352090",
@@ -136,15 +153,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 131,
-   "views": 154,
+   "reach": 132,
+   "views": 155,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4671,
-   "ig_reels_video_view_total_time": 607312
+   "ig_reels_avg_watch_time": 4656,
+   "ig_reels_video_view_total_time": 610021
   },
   {
    "id": "18092415740280221",
@@ -153,15 +170,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
-   "reach": 110,
-   "views": 120,
+   "reach": 111,
+   "views": 121,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6141,
-   "ig_reels_video_view_total_time": 681665
+   "ig_reels_avg_watch_time": 6120,
+   "ig_reels_video_view_total_time": 685550
   },
   {
    "id": "18092143343282864",
@@ -826,27 +843,12 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "18119694190820902",
-   "permalink": "https://www.instagram.com/p/Df98AAXm3s9/",
-   "timestamp": "2026-11-20T15:06:05+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Ueno's old coffee houses: four to know before you sit ☕ All ",
-   "reach": 2,
-   "views": 2,
-   "likes": 1,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ],
  "account_daily": {
-  "reach": 11,
-  "views": 20,
-  "profile_views": 2,
+  "reach": 116,
+  "views": 162,
+  "profile_views": 4,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }
