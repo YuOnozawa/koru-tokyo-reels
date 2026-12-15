@@ -959,10 +959,12 @@
    "Guaranteed chair table: ¥2,000 per group of 1-4; chair private room ¥12,000 (official site)",
    "Walk-in seats kept even when online slots are full (official site)",
    "Same-day cancellation: 50% of the course price (official site)",
-   "Groups of 9+ book by phone; whole building non-smoking (official site)"
+   "Groups of 9+ book by phone; whole building non-smoking (official site)",
+   "When busy, no holding seats or waiting for friends inside; enter together (official site)",
+   "Founded 1830 (Tenpo 1); building from 1930, Tokyo selected historic building (official site)"
   ],
   "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13000338/",
-  "rules_checked": "2026-12-05 (official site)"
+  "rules_checked": "2026-12-16 (official site)"
  },
  {
   "name_en": "Tori Sukiyaki Botan",
@@ -4241,9 +4243,11 @@
   "lunch_ok": false,
   "dinner_ok": true,
   "house_rules": [
-   "No credit cards (official site)"
+   "No credit cards (official site)",
+   "All seats allow smoking (official site)",
+   "Open daily; Mon-Sat 17:00-24:00 (LO 23:00), Sun/holidays 15:00-22:00 (LO 21:00); New Year: check (official site)"
   ],
-  "rules_checked": "2026-11-30 (official site)"
+  "rules_checked": "2026-12-16 (official site)"
  },
  {
   "name_en": "Shingari",
@@ -6323,7 +6327,7 @@
   ],
   "review_summary": "20 latest Tabelog reviews (Nov 12, 2026): Sumida River/Skytree view 15/20, lighter sauce 8/20, shirayaki 8/20, polite staff 5/20.",
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13003666/",
-  "rules_checked": "2026-12-02 (official site)"
+  "rules_checked": "2026-12-16 (official site)"
  },
  {
   "name_en": "Mont Blanc Asakusa",
@@ -6564,10 +6568,13 @@
    "Dec 16 to Jan 6: special courses and irregular opening days; the regular prices and hours do not apply",
    "Children: elementary school age and up, eating the adult course",
    "Cards and PayPay OK",
-   "Non-smoking"
+   "Non-smoking",
+   "Bookings open on the 1st of each month up to the end of the month after next (official site)",
+   "Dec 16-Jan 6 special courses: lunch ¥28,000/¥50,000, dinner ¥50,000 (tax incl., +15%); closed Dec 26, Dec 29-Jan 1, Jan 7-13 (official site)",
+   "Kids Days (under school age OK): Feb 21, Mar 21, Apr 18 2027 lunch (official site)"
   ],
   "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13008700/",
-  "rules_checked": "2026-11-30 (official site)",
+  "rules_checked": "2026-12-16 (official site)",
   "special_periods": [
    {
     "from": "2026-12-16",
