@@ -2001,6 +2001,27 @@
    "liked": true,
    "at": "2026-12-15T21:35:00+09:00",
    "source": "location recent page: Ueno Park (Christmas market, Dec 15)"
+  },
+  {
+   "user": "daaaanzz",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-16T06:30:00+09:00",
+   "source": "location recent page: Akihabara (trip with friends, Dec 15)"
+  },
+  {
+   "user": "michubg",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-16T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 15)"
+  },
+  {
+   "user": "foxwanderr",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-16T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 15)"
   }
  ],
  "candidates": [],
