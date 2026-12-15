@@ -1980,6 +1980,27 @@
    "liked": false,
    "at": "2026-12-15T08:40:00+09:00",
    "source": "follow-back (they followed us)"
+  },
+  {
+   "user": "ashleighayanami",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T21:35:00+09:00",
+   "source": "location recent page: Ueno Park (honeymoon, Christmas market, Dec 15)"
+  },
+  {
+   "user": "fam.bln",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T21:35:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 15)"
+  },
+  {
+   "user": "mundomargus",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-15T21:35:00+09:00",
+   "source": "location recent page: Ueno Park (Christmas market, Dec 15)"
   }
  ],
  "candidates": [],
@@ -2738,6 +2759,13 @@
    "text": "Lovely Ueno shots! If you eat inside the park, Ueno Seiyoken Grill does lunch from 11:00 walk-in, but dinner is reservation only: book by 16:00 the day before. Closed Mondays.",
    "at": "2026-12-09T21:35:00+09:00",
    "basis": "shops.json Ueno Seiyoken Grill (official site, checked 2026-12-02). Note: \"walk-in\" for lunch is implied (only dinner is stated as reservation-only)."
+  },
+  {
+   "user": "ashleighayanami",
+   "post": "Dg99vq5k0Be",
+   "text": "Congrats on the honeymoon! For a special meal by the park, Ueno Seiyoken Grill has served French cooking since 1872. Dinner is reservation only: book by 16:00 the day before, and it's closed Mondays.",
+   "at": "2026-12-15T21:35:00+09:00",
+   "basis": "shops.json Ueno Seiyoken Grill (official site, checked 2026-12-14: founded 1872, dinner reservation only by 16:00 day before, closed Mondays)"
   }
  ]
 }
