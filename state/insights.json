@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-15T15:04:02.079899+00:00",
+ "fetched_at": "2026-12-16T08:42:19.157477+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 189,
+  "media_count": 190,
   "id": "28241506535529259",
   "followers_count": 35,
-  "follows_count": 256
+  "follows_count": 259
  },
  "media": [
+  {
+   "id": "18143566207554275",
+   "permalink": "https://www.instagram.com/reel/Dg_nS3ABgp2/",
+   "timestamp": "2026-12-16T03:15:18+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Fully booked online in Tokyo? Don't give up yet. 🚶 Save this",
+   "reach": 108,
+   "views": 116,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3409,
+   "ig_reels_video_view_total_time": 368226
+  },
   {
    "id": "18112088204254137",
    "permalink": "https://www.instagram.com/reel/Dg9IImoBXBl/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
-   "reach": 101,
-   "views": 126,
+   "reach": 103,
+   "views": 128,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6521,
-   "ig_reels_video_view_total_time": 652120
+   "ig_reels_avg_watch_time": 6563,
+   "ig_reels_video_view_total_time": 669480
   },
   {
    "id": "18120990509011364",
@@ -68,15 +85,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating at an old Tokyo restaurant? You may be taking your sh",
-   "reach": 88,
-   "views": 115,
+   "reach": 89,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3913,
-   "ig_reels_video_view_total_time": 414883
+   "ig_reels_avg_watch_time": 3899,
+   "ig_reels_video_view_total_time": 417225
   },
   {
    "id": "18233717677329181",
@@ -255,15 +272,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "No tipping in Japan. But a 10% service charge? At some place",
-   "reach": 103,
-   "views": 125,
+   "reach": 104,
+   "views": 126,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7598,
-   "ig_reels_video_view_total_time": 797881
+   "ig_reels_avg_watch_time": 7535,
+   "ig_reels_video_view_total_time": 798757
   },
   {
    "id": "18028177904940691",
@@ -306,15 +323,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Out of cash in Tokyo? 2 places that take cards 💳 Save this.\n",
-   "reach": 109,
-   "views": 123,
+   "reach": 110,
+   "views": 124,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4027,
-   "ig_reels_video_view_total_time": 455087
+   "ig_reels_avg_watch_time": 4055,
+   "ig_reels_video_view_total_time": 462328
   },
   {
    "id": "17914833888577066",
@@ -828,27 +845,12 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1065,
    "ig_reels_video_view_total_time": 12788
-  },
-  {
-   "id": "17973056871016533",
-   "permalink": "https://www.instagram.com/p/Df--cWGFrxt/",
-   "timestamp": "2026-11-21T00:46:40+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "Extra from Okinawa: Hakata-style teppan yakiniku in Uruma 🔥\n",
-   "reach": 3,
-   "views": 7,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 117,
-  "views": 163,
-  "profile_views": 4,
+  "reach": 125,
+  "views": 149,
+  "profile_views": 9,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }
