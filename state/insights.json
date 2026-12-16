@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-16T08:42:19.157477+00:00",
+ "fetched_at": "2026-12-16T15:04:03.272600+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
   "media_count": 190,
   "id": "28241506535529259",
-  "followers_count": 35,
-  "follows_count": 259
+  "followers_count": 36,
+  "follows_count": 262
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Fully booked online in Tokyo? Don't give up yet. 🚶 Save this",
-   "reach": 108,
-   "views": 116,
+   "reach": 113,
+   "views": 121,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3409,
-   "ig_reels_video_view_total_time": 368226
+   "ig_reels_avg_watch_time": 3411,
+   "ig_reels_video_view_total_time": 382058
   },
   {
    "id": "18112088204254137",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
-   "reach": 103,
-   "views": 128,
+   "reach": 104,
+   "views": 130,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6563,
-   "ig_reels_video_view_total_time": 669480
+   "ig_reels_avg_watch_time": 6657,
+   "ig_reels_video_view_total_time": 685737
   },
   {
    "id": "18120990509011364",
@@ -51,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo on a Monday? Check first. 📅 Save this.\n\n",
-   "reach": 21,
-   "views": 31,
+   "reach": 22,
+   "views": 33,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8259,
-   "ig_reels_video_view_total_time": 173455
+   "ig_reels_avg_watch_time": 8637,
+   "ig_reels_video_view_total_time": 190033
   },
   {
    "id": "18110896330970187",
@@ -68,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Going to the famous soba house in Kanda? Most seats are firs",
-   "reach": 102,
-   "views": 120,
-   "likes": 0,
+   "reach": 103,
+   "views": 121,
+   "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4141,
-   "ig_reels_video_view_total_time": 459744
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4199,
+   "ig_reels_video_view_total_time": 470296
   },
   {
    "id": "18029737361946475",
@@ -102,15 +102,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 84,
-   "views": 99,
+   "reach": 85,
+   "views": 101,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 24662,
-   "ig_reels_video_view_total_time": 2170287
+   "ig_reels_avg_watch_time": 24426,
+   "ig_reels_video_view_total_time": 2173984
   },
   {
    "id": "17932690449430432",
@@ -119,15 +119,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 16,
-   "views": 21,
-   "likes": 0,
+   "reach": 17,
+   "views": 22,
+   "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 978,
-   "ig_reels_video_view_total_time": 20547
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1088,
+   "ig_reels_video_view_total_time": 23952
   },
   {
    "id": "18290692612289231",
@@ -136,15 +136,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 38,
-   "views": 40,
+   "reach": 39,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3597,
-   "ig_reels_video_view_total_time": 136697
+   "ig_reels_avg_watch_time": 3534,
+   "ig_reels_video_view_total_time": 137843
   },
   {
    "id": "18064227920551135",
@@ -153,15 +153,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 71,
-   "views": 75,
+   "reach": 72,
+   "views": 76,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3616,
-   "ig_reels_video_view_total_time": 249534
+   "ig_reels_avg_watch_time": 3584,
+   "ig_reels_video_view_total_time": 250941
   },
   {
    "id": "18225425854352090",
@@ -170,15 +170,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 132,
-   "views": 155,
+   "reach": 133,
+   "views": 156,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4656,
-   "ig_reels_video_view_total_time": 610021
+   "ig_reels_avg_watch_time": 4631,
+   "ig_reels_video_view_total_time": 611408
   },
   {
    "id": "18092415740280221",
@@ -187,15 +187,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eel in Asakusa? At some places the bill changes at 4 p.m. 🕓 ",
-   "reach": 111,
-   "views": 121,
-   "likes": 1,
+   "reach": 113,
+   "views": 123,
+   "likes": 2,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6120,
-   "ig_reels_video_view_total_time": 685550
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 6038,
+   "ig_reels_video_view_total_time": 688384
   },
   {
    "id": "18092143343282864",
@@ -204,7 +204,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 139,
+   "reach": 140,
    "views": 159,
    "likes": 1,
    "comments": 0,
@@ -323,15 +323,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Out of cash in Tokyo? 2 places that take cards 💳 Save this.\n",
-   "reach": 110,
-   "views": 124,
+   "reach": 111,
+   "views": 125,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4055,
-   "ig_reels_video_view_total_time": 462328
+   "ig_reels_avg_watch_time": 4035,
+   "ig_reels_video_view_total_time": 464069
   },
   {
    "id": "17914833888577066",
@@ -848,10 +848,10 @@
   }
  ],
  "account_daily": {
-  "reach": 125,
-  "views": 149,
-  "profile_views": 9,
+  "reach": 130,
+  "views": 169,
+  "profile_views": 13,
   "profile_links_taps": 0,
-  "accounts_engaged": 0
+  "accounts_engaged": 1
  }
 }
