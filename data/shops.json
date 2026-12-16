@@ -902,7 +902,7 @@
   "english_menu": "yes",
   "reservation": "Ground floor: up to 8 booked seats per hour, by the day before; otherwise arrival order. Upstairs private rooms: courses ¥12,100 / ¥14,300 (drinks extra), 2+ people, 2 days ahead; room-only booking ¥5,500 room fee (official site)",
   "what_to_order": "Seiro soba; kamo nanban / kamo seiro (duck soba)",
-  "tourist_tip": "Founded in 1881 and the head house of the Yabu soba lineage. Closed Wednesdays.",
+  "tourist_tip": "Head house of the Yabu line; founded 1880 per Chiyoda City tourism association. Homepage shows live number of groups waiting. Closed Wednesdays.",
   "yu_pick": false,
   "sources": [
    "https://visit-chiyoda.tokyo/app/en/spot/detail/382",
@@ -923,7 +923,7 @@
    "Room fee ¥5,500 per room for room-only bookings upstairs (official site)",
    "New Year's Eve: takeaway toshikoshi soba ¥2,600, pre-order by Dec 30 20:00 (official site)"
   ],
-  "rules_checked": "2026-12-09 (official site)"
+  "rules_checked": "2026-12-17 (official site top page); rules 2026-12-09"
  },
  {
   "name_en": "Isegen (Monkfish Hot Pot)",
@@ -981,10 +981,12 @@
   "awards": [],
   "english_menu": "unknown",
   "reservation": "unknown",
-  "what_to_order": "Tori sukiyaki; finish with oyakodon or ojiya",
+  "what_to_order": "Chicken sukiyaki ¥9,000 per person (tax incl.; rice, pickles, fruit); lunch oyakodon ¥1,700, soboro-don ¥1,300 (official site)",
   "tourist_tip": "Founded in 1897, in a building that Tokyo lists as historic. Last entry is at 20:00.",
   "yu_pick": false,
   "sources": [
+   "https://kandabotan.com/",
+   "https://sukiyaki-botan.owst.jp/",
    "https://visit-chiyoda.tokyo/app/en/spot/detail/363",
    "https://www.timeout.com/tokyo/restaurants/botan",
    "https://hamoni.jp/shop/WzLnUdgZu3QddqJAuGqc"
@@ -992,7 +994,16 @@
   "checked": "2026-10-31",
   "kind": "meal",
   "lunch_ok": true,
-  "dinner_ok": true
+  "dinner_ok": true,
+  "house_rules": [
+   "Founded 1897; building 1929, Tokyo selected historic building; 5th-generation owner; charcoal and iron pots, no gas (official site)",
+   "Shoes off; socks/stockings recommended; no strong perfume (official site)",
+   "2-hour seating; one portion per person; no kids menu, kids welcome (official site)",
+   "Private tatami rooms for 5-40 (official site)",
+   "No service charge; cards, e-money, QR pay OK; all seats non-smoking (official booking page)",
+   "Closed Sundays and holidays; some New Year days closed (official site)"
+  ],
+  "rules_checked": "2026-12-17 (official site)"
  },
  {
   "name_en": "Mimasuya",

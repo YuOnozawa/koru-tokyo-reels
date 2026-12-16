@@ -5,15 +5,17 @@
    "slug": "kanda-yabu-soba",
    "name_en": "Kanda Yabu Soba",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/kanda-sudacho"
    ],
-   "last_official_check": "2026-12-09"
+   "last_official_check": "2026-12-17"
   },
   {
    "slug": "isegen",
    "name_en": "Isegen (Monkfish Hot Pot)",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/kanda-sudacho"
    ],
    "last_official_check": "2026-12-16"
   },
@@ -100,6 +102,14 @@
     "guide/ueno-old-houses"
    ],
    "last_official_check": "2026-12-14"
+  },
+  {
+   "slug": "tori-sukiyaki-botan",
+   "name_en": "Tori Sukiyaki Botan",
+   "pages": [
+    "guide/kanda-sudacho"
+   ],
+   "last_official_check": "2026-12-17"
   }
  ]
 }
