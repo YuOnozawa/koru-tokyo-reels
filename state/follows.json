@@ -2043,6 +2043,34 @@
    "liked": true,
    "at": "2026-12-16T21:30:00+09:00",
    "source": "location recent page: Ueno Park (Christmas lights, Dec 16)"
+  },
+  {
+   "user": "nanda__partama__",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-17T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 16)"
+  },
+  {
+   "user": "nagisox",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-17T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 16)"
+  },
+  {
+   "user": "cat_ukiyo",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-17T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 16)"
+  },
+  {
+   "user": "dory_nhatphuong",
+   "state": "followed_back_by_them",
+   "liked": false,
+   "at": "2026-12-17T06:30:00+09:00",
+   "source": "they followed us back after our 12/16 follow"
   }
  ],
  "candidates": [],
