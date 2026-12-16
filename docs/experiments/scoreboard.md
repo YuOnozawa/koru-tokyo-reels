@@ -125,7 +125,7 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 22.0 | 52% | 0.0 | 0.0 | 0.0 |
+| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 22.0 | 50% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 104.0 | 41% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 113.0 | 24% | 0.0 | 0.0 | 0.0 |
 

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T15:04:03.272600+00:00",
+ "fetched_at": "2026-12-16T21:13:26.548363+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -24,8 +24,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3411,
-   "ig_reels_video_view_total_time": 382058
+   "ig_reels_avg_watch_time": 3443,
+   "ig_reels_video_view_total_time": 389098
   },
   {
    "id": "18112088204254137",
@@ -35,14 +35,14 @@
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
    "reach": 104,
-   "views": 130,
+   "views": 131,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6657,
-   "ig_reels_video_view_total_time": 685737
+   "ig_reels_avg_watch_time": 6623,
+   "ig_reels_video_view_total_time": 688886
   },
   {
    "id": "18120990509011364",
@@ -58,8 +58,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8637,
-   "ig_reels_video_view_total_time": 190033
+   "ig_reels_avg_watch_time": 8302,
+   "ig_reels_video_view_total_time": 190958
   },
   {
    "id": "18110896330970187",
@@ -194,8 +194,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6038,
-   "ig_reels_video_view_total_time": 688384
+   "ig_reels_avg_watch_time": 6003,
+   "ig_reels_video_view_total_time": 690347
   },
   {
    "id": "18092143343282864",
