@@ -85,7 +85,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 85.0 | 90% | 1.2 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 113.7 | 46% | 0.6 | 0.0 | 0.3 |
-| v1 replica (H4); rule topic (T4 visual arm) | 3 | 127.0 | 44% | 0.2 | 0.0 | 0.7 |
+| v1 replica (H4); rule topic (T4 visual arm) | 3 | 128.0 | 44% | 0.2 | 0.0 | 0.7 |
 | v1 replica (H4); topic = charges again (r_h4_01 got 112 at 11 h) | 1 | 173.0 | 51% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); topic = surprising rule | 1 | 144.0 | 41% | 1.4 | 0.0 | 2.0 |
 | v1 replica: stock video + AI voice + big text, short (H4) | 4 | 91.5 | 41% | 2.9 | 0.0 | 0.5 |
@@ -128,7 +128,7 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 | v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 22.0 | 50% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 105.0 | 41% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 24% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 35.0 | 34% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 111.0 | 31% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 

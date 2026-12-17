@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T06:06:00.443736+00:00",
+ "fetched_at": "2026-12-17T13:26:22.472821+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 191,
   "id": "28241506535529259",
   "followers_count": 37,
-  "follows_count": 265
+  "follows_count": 267
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Meeting friends for dinner in Tokyo? Arrive together. 👥 Save",
-   "reach": 35,
-   "views": 46,
+   "reach": 111,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5424,
-   "ig_reels_video_view_total_time": 189864
+   "ig_reels_avg_watch_time": 5031,
+   "ig_reels_video_view_total_time": 558537
   },
   {
    "id": "18143566207554275",
@@ -187,15 +187,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo dinners need a booking by 4 p.m. the day before 📅",
-   "reach": 133,
-   "views": 156,
+   "reach": 134,
+   "views": 159,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4631,
-   "ig_reels_video_view_total_time": 611408
+   "ig_reels_avg_watch_time": 4766,
+   "ig_reels_video_view_total_time": 633907
   },
   {
    "id": "18092415740280221",
@@ -221,15 +221,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "In old Edo, you could not look down on a lord's procession 🏯",
-   "reach": 140,
-   "views": 159,
+   "reach": 141,
+   "views": 162,
    "likes": 1,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 5480,
-   "ig_reels_video_view_total_time": 745363
+   "ig_reels_avg_watch_time": 5485,
+   "ig_reels_video_view_total_time": 751485
   },
   {
    "id": "18667131058034672",
@@ -255,15 +255,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Some Tokyo restaurants still take bookings by phone only 📞 S",
-   "reach": 108,
-   "views": 135,
+   "reach": 109,
+   "views": 136,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4069,
-   "ig_reels_video_view_total_time": 451701
+   "ig_reels_avg_watch_time": 4047,
+   "ig_reels_video_view_total_time": 453282
   },
   {
    "id": "18119274302122302",
@@ -848,9 +848,9 @@
   }
  ],
  "account_daily": {
-  "reach": 166,
-  "views": 213,
-  "profile_views": 17,
+  "reach": 117,
+  "views": 154,
+  "profile_views": 9,
   "profile_links_taps": 0,
   "accounts_engaged": 1
  }
