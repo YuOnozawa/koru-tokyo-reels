@@ -2071,6 +2071,27 @@
    "liked": false,
    "at": "2026-12-17T06:30:00+09:00",
    "source": "they followed us back after our 12/16 follow"
+  },
+  {
+   "user": "oat.kwt",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-17T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (family trip, Dec 17)"
+  },
+  {
+   "user": "aum_impact",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-17T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 17)"
+  },
+  {
+   "user": "chummyazubuike",
+   "state": "followed_back_by_them",
+   "liked": false,
+   "at": "2026-12-17T21:30:00+09:00",
+   "source": "they followed us back after our 12/16 follow"
   }
  ],
  "candidates": [],
