@@ -1,0 +1,159 @@
+{
+ "id": "c_20_kanda_sudacho",
+ "issue": "No.20",
+ "place": "TOKYO · KANDA",
+ "slides": [
+  {
+   "type": "cover",
+   "jp": "戦火を越えた\n神田の[三軒]",
+   "jp_size": 104,
+   "en": "Kanda's old houses",
+   "en_size": 48,
+   "lines": [
+    [
+     "あんこう鍋、1830年〜",
+     "Monkfish since 1830"
+    ],
+    [
+     "炭火の鳥すき、1897年〜",
+     "Charcoal sukiyaki since 1897"
+    ]
+   ],
+   "sticker": [
+    "保存版",
+    "for your trip"
+   ],
+   "bg": "#3A2A22",
+   "big": "炭",
+   "big_size": 820
+  },
+  {
+   "type": "list",
+   "kicker": "KANDA SUDACHO · PRE-WAR",
+   "jp": "神田須田町の老舗、3軒",
+   "en": "Three houses that outlived the war",
+   "items": [
+    {
+     "jp": "いせ源",
+     "en": "Isegen · monkfish hot pot",
+     "area": "神田須田町 · Kanda Sudacho",
+     "badge": "SINCE 1830",
+     "facts": [
+      [
+       "ORDER",
+       "Minamoto course ¥14,000"
+      ],
+      [
+       "SEATS",
+       "Chairs: ¥2,000 per group"
+      ],
+      [
+       "CATCH",
+       "+10% from 16:00 · closed Mon"
+      ]
+     ]
+    },
+    {
+     "jp": "ぼたん",
+     "en": "Botan · chicken sukiyaki",
+     "area": "神田須田町 · Kanda Sudacho",
+     "badge": "SINCE 1897",
+     "facts": [
+      [
+       "ORDER",
+       "Chicken sukiyaki ¥9,000"
+      ],
+      [
+       "SEATS",
+       "Shoes off · 2-hour seating"
+      ],
+      [
+       "CATCH",
+       "Closed Sun & holidays"
+      ]
+     ]
+    },
+    {
+     "jp": "かんだやぶそば",
+     "en": "Kanda Yabu Soba",
+     "area": "淡路町 · Awajicho",
+     "badge": "SINCE 1880",
+     "facts": [
+      [
+       "ORDER",
+       "Seiro soba"
+      ],
+      [
+       "TIP",
+       "Site shows groups waiting now"
+      ],
+      [
+       "CATCH",
+       "Closed Wednesdays"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rules",
+   "kicker": "THEIR STORY · 店の話",
+   "jp": "ぼたんの話",
+   "en": "Botan, in its own words",
+   "sub": "From Botan's official site, checked Dec 17, 2026",
+   "do_size": 30,
+   "items": [
+    {
+     "jp": "1897",
+     "en": "The name",
+     "stat": "BUTTONS",
+     "do": "The founder had sold clothing buttons, botan, then a stylish new thing."
+    },
+    {
+     "jp": "1929",
+     "en": "The house",
+     "stat": "REBUILT 1929",
+     "do": "The 1923 quake destroyed the first shop; this one came after."
+    },
+    {
+     "jp": "1945",
+     "en": "The war",
+     "stat": "SURVIVED",
+     "do": "The block came through the air raids. Same rooms today."
+    },
+    {
+     "jp": "今",
+     "en": "Now",
+     "stat": "CHARCOAL",
+     "do": "Binchotan and iron pots, never gas. 5th generation."
+    }
+   ]
+  },
+  {
+   "type": "back",
+   "jp": "神田の日、\n行く前に。",
+   "en": "Before your Kanda day",
+   "checks": [
+    [
+     "いせ源は16時から10%",
+     "Isegen: +10% service from 16:00"
+    ],
+    [
+     "ぼたんは靴を脱ぐ",
+     "Botan: shoes off, wear socks"
+    ],
+    [
+     "やぶそばは水曜休み",
+     "Yabu Soba: closed Wednesdays"
+    ],
+    [
+     "混んだら全員そろって入店",
+     "Isegen: enter together when busy"
+    ]
+   ],
+   "note": "Full guide with each house's story: with KORU site › Guides › Kanda Sudacho"
+  }
+ ],
+ "month": "DEC 2026",
+ "month_jp": "2026年12月号"
+}

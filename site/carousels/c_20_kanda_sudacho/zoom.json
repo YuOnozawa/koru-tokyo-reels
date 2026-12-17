@@ -1,0 +1,81 @@
+{
+ "id": "c_20_kanda_sudacho",
+ "reel": {},
+ "pages": [
+  {
+   "page": "01.jpg",
+   "type": "cover",
+   "caption": "Kanda's old houses",
+   "boxes": []
+  },
+  {
+   "page": "02.jpg",
+   "type": "list",
+   "caption": "Three houses that outlived the war",
+   "boxes": [
+    {
+     "x": 44,
+     "y": 208.953125,
+     "w": 992,
+     "h": 226.0625,
+     "cap": "1. Isegen · monkfish hot pot"
+    },
+    {
+     "x": 44,
+     "y": 435.015625,
+     "w": 992,
+     "h": 184,
+     "cap": "2. Botan · chicken sukiyaki"
+    },
+    {
+     "x": 44,
+     "y": 619.015625,
+     "w": 992,
+     "h": 184,
+     "cap": "3. Kanda Yabu Soba"
+    }
+   ]
+  },
+  {
+   "page": "03.jpg",
+   "type": "rules",
+   "caption": "Botan, in its own words",
+   "boxes": [
+    {
+     "x": 44,
+     "y": 217.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "1. The name"
+    },
+    {
+     "x": 548,
+     "y": 217.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "2. The house"
+    },
+    {
+     "x": 44,
+     "y": 740.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "3. The war"
+    },
+    {
+     "x": 548,
+     "y": 740.953125,
+     "w": 488,
+     "h": 507,
+     "cap": "4. Now"
+    }
+   ]
+  },
+  {
+   "page": "04.jpg",
+   "type": "back",
+   "caption": "Before your Kanda day",
+   "boxes": []
+  }
+ ]
+}
