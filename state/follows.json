@@ -2092,6 +2092,13 @@
    "liked": false,
    "at": "2026-12-17T21:30:00+09:00",
    "source": "they followed us back after our 12/16 follow"
+  },
+  {
+   "user": "0uty_vlogz",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-18T06:30:00+09:00",
+   "source": "location recent page: Akihabara (\"Day 1 Japan\", Dec 17)"
   }
  ],
  "candidates": [],
