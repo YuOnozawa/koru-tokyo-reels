@@ -2099,6 +2099,20 @@
    "liked": true,
    "at": "2026-12-18T06:30:00+09:00",
    "source": "location recent page: Akihabara (\"Day 1 Japan\", Dec 17)"
+  },
+  {
+   "user": "ellamariete",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-18T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (\"last two days in Tokyo\", Dec 17)"
+  },
+  {
+   "user": "chaitydev77",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-18T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 18)"
   }
  ],
  "candidates": [],
