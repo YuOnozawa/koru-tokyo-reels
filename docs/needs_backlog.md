@@ -27,6 +27,10 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 
 ## Questions seen (from 2026-12-14: one line each — date | area | question | source type; no handles)
 
+- 2026-12-19 | Tokyo (all) | Will anything be open on Jan 1? What closes, what stays open over New Year | travel forum thread (FlyerTalk) + several 2026 "where to eat on New Year's Day" articles (Time Out, Tokyo Weekender) = recurring December need
+- 2026-12-19 | Tokyo (all) | How do I book when the shop only takes phone calls / Japanese-only site? Deposits, no-show fees, 2-hour limits | JNTO "making reservations" page + Tokyo Cheapo reservation guide (search results)
+- 2026-12-19 | Akihabara | "Where to eat in Akihabara" beyond maid cafes: many listicles, few with checked house rules | search results (savorjapan, livejapan, magical-trip)
+
 ## Done (avoid repeats)
 Sunday/holiday closures, cash, sumimasen, no tipping, lunch-only, last order, 3pm break, sold out, smoking, otoshi, ticket machine,
 breakfast, late night, standing soba, Asakusa English menu, Ueno cheap drinks, eel English menu, kissaten, Asakusa/Ueno sweets, Ueno under ¥1,000, Akiba Sunday ramen, cards OK.
