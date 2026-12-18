@@ -77,7 +77,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 111.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 117.0 | 23% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); problem opener | 2 | 56.5 | 16% | 0.0 | 0.0 | 0.5 |
+| stock video + AI voice (H5); problem opener | 2 | 57.0 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 113.0 | 24% | 0.0 | 0.0 | 2.0 |
 | stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 72.0 | 13% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 19.0 | 4% | 0.0 | 0.0 | 1.0 |
@@ -145,7 +145,7 @@ Metric: **reach** · A = 5 hashtags · B = 2 hashtags · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| T3 timely topic: Christmas week menu (official site) | 1 | 46.0 | 15% | 0.0 | 0.0 | 0.0 |
+| T3 timely topic: Christmas week menu (official site) | 1 | 47.0 | 15% | 0.0 | 0.0 | 0.0 |
 | T3 timely topic: year-end / New Year dates (official sites) | 1 | 67.0 | 16% | 0.0 | 0.0 | 1.0 |
 | timely: Ueno Christmas market | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 

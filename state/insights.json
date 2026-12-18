@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T15:04:00.754718+00:00",
+ "fetched_at": "2026-12-18T22:10:08.785557+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -253,15 +253,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Christmas dinner in Tokyo? Some restaurants switch to a spec",
-   "reach": 46,
-   "views": 49,
+   "reach": 47,
+   "views": 51,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4187,
-   "ig_reels_video_view_total_time": 188437
+   "ig_reels_avg_watch_time": 4207,
+   "ig_reels_video_view_total_time": 193530
   },
   {
    "id": "18125829457737795",
@@ -847,7 +847,7 @@
  ],
  "account_daily": {
   "reach": 6,
-  "views": 23,
+  "views": 25,
   "profile_views": 5,
   "profile_links_taps": 0,
   "accounts_engaged": 0
