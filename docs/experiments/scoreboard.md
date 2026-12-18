@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 6 | 51.5 | 27% | 0.4 | 0.0 | 0.7 |
-| B | 8 | 15.6 | 16% | 0.0 | 0.0 | 0.6 |
+| B | 7 | 15.0 | 15% | 0.0 | 0.0 | 0.7 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -67,7 +67,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| clean + AI voice, no music (H1) | 3 | 31.7 | 17% | 0.0 | 0.0 | 1.0 |
+| clean + AI voice, no music (H1) | 2 | 37.5 | 16% | 0.0 | 0.0 | 1.5 |
 | hook reel | 2 | 34.0 | 24% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
@@ -128,7 +128,7 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 | v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 22.0 | 50% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 105.0 | 41% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 24% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 111.0 | 31% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 113.0 | 31% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -172,6 +172,15 @@ Metric: **com** · A = quiz · B = non-quiz · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
+
+_Not enough reels yet (need n≥3 per arm)._
+
+## S1 — 
+Metric: **comp** · A =  · B =  · status: running
+
+| arm | n | reach | completion | saves+shares /100 | comments | likes |
+|---|---|---|---|---|---|---|
+| first post cut from a Track A article (guide/ueno-old-houses) | 1 | 0.0 | – | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
