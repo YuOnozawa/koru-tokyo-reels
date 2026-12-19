@@ -1,10 +1,10 @@
 # PDCA summary (auto)
 
-Updated 2026-12-19 05:27 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
+Updated 2026-12-19 12:30 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = reach ≥ 80 (passed the test batch). Hit = reach ≥ 1,000 (latest). Goal = 10,000.
 
 | style | n | median reach 24h | batch ≥80 | hit ≥1,000 | best reach | median watch (s) |
 |---|---|---|---|---|---|---|
-| carousel | 28 | 1 | 0/28 | 0/28 | 7 | - |
+| carousel | 29 | 1 | 0/29 | 0/29 | 7 | - |
 | v1 replica (H4) | 16 | 112 | 14/16 | 0/16 | 173 | 4.9 |
 | v1 voice narration, no music | 98 | 110 | 91/98 | 0/98 | 325 | 3.7 |
 | v2 page-flip + music | 6 | 13 | 0/6 | 0/6 | 39 | 2.4 |
@@ -15,4 +15,4 @@ Updated 2026-12-19 05:27 UTC. Reach at 24 h (first snapshot ≥20 h). Batch = re
 | v4 clean photo + music | 1 | 3 | 0/1 | 0/1 | 5 | 3.9 |
 | v5 stock video + AI voice | 21 | 82 | 11/21 | 0/21 | 140 | 4.9 |
 
-Pending (<20 h old): ? None@972h, c_19_ueno_old_houses 2@18h
+Pending (<20 h old): ? None@972h, c_20_kanda_sudacho 1@1h

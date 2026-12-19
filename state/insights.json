@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-19T05:27:05.015238+00:00",
+ "fetched_at": "2026-12-19T12:29:48.764944+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
   "media_count": 193,
   "id": "28241506535529259",
-  "followers_count": 37,
-  "follows_count": 270
+  "followers_count": 38,
+  "follows_count": 272
  },
  "media": [
   {
@@ -17,8 +17,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "No.20 · Kanda's old houses: three that outlived the war 🔥 Sa",
-   "reach": 1,
-   "views": 3,
+   "reach": 5,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -33,7 +33,7 @@
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "No.19 · Ueno's old houses: read this before you go 🏮 Save th",
    "reach": 2,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -846,9 +846,9 @@
   }
  ],
  "account_daily": {
-  "reach": 6,
-  "views": 30,
-  "profile_views": 5,
+  "reach": 5,
+  "views": 18,
+  "profile_views": 2,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }

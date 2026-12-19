@@ -181,7 +181,7 @@ Metric: **comp** · A =  · B =  · status: running
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | first post cut from a Track A article (guide/ueno-old-houses) | 1 | 2.0 | – | 0.0 | 0.0 | 0.0 |
-| post cut from a Track A article (guide/kanda-sudacho); story page (owner history) added | 1 | 1.0 | – | 0.0 | 0.0 | 0.0 |
+| post cut from a Track A article (guide/kanda-sudacho); story page (owner history) added | 1 | 5.0 | – | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
