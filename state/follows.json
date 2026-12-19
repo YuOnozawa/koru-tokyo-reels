@@ -2113,6 +2113,27 @@
    "liked": true,
    "at": "2026-12-18T21:30:00+09:00",
    "source": "location recent page: Ueno Park (Dec 18)"
+  },
+  {
+   "user": "sa__muu_",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-19T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 18-19)"
+  },
+  {
+   "user": "aplususplay",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-19T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 18-19)"
+  },
+  {
+   "user": "aum_impact",
+   "state": "followed_back_by_them",
+   "liked": false,
+   "at": "2026-12-19T21:30:00+09:00",
+   "source": "they followed us back after our 12/17 follow"
   }
  ],
  "candidates": [],
