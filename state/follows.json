@@ -2134,6 +2134,20 @@
    "liked": false,
    "at": "2026-12-19T21:30:00+09:00",
    "source": "they followed us back after our 12/17 follow"
+  },
+  {
+   "user": "vincee_summer",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-20T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 19)"
+  },
+  {
+   "user": "jelly_e.e",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-20T06:30:00+09:00",
+   "source": "location recent page: Akihabara (business trip, Dec 19)"
   }
  ],
  "candidates": [],
