@@ -1001,7 +1001,8 @@
    "2-hour seating; one portion per person; no kids menu, kids welcome (official site)",
    "Private tatami rooms for 5-40 (official site)",
    "No service charge; cards, e-money, QR pay OK; all seats non-smoking (official booking page)",
-   "Closed Sundays and holidays; some New Year days closed (official site)"
+   "Closed Sundays and holidays; some New Year days closed (official site)",
+   "New Year (booking calendar): Dec 31 phone only; Jan 1 and 3 closed; Jan 2 and 4 not bookable online (official booking page, 2026-12-21)"
   ],
   "rules_checked": "2026-12-17 (official site)"
  },
@@ -2299,9 +2300,9 @@
    "Grand menu orders come with beef tsukudani starter, ¥440 per person (official site)",
    "Bookings by phone; latest booking start 19:00 (official site)",
    "Private rooms: no room fee but course minimum (2F rooms ¥16,500+, special rooms ¥18,700+); weekdays from 16:00, lunch rooms weekends/holidays only; no children under junior-high age in 2F/3F rooms (official site)",
-   "Year-end hours Dec 29-Jan 3: last entry 18:30, LO 19:30, close 20:30; closed Jan 6 (official site)"
+   "New Year 2026-27: Dec 29-Jan 3 11:30-20:30 (last entry 18:30, LO 19:30); no lunch menu or takeaway bento Dec 24-Jan 5; closed Jan 6 (official site)"
   ],
-  "rules_checked": "2026-12-07 (official site)"
+  "rules_checked": "2026-12-21 (official site)"
  },
  {
   "name_en": "Yonekyu Honten",
@@ -5976,6 +5977,7 @@
   "tourist_tip": "Credit cards accepted. Private rooms need a phone booking. Closed days change month to month; the official site lists them. Edo merchant-house building with no street-side second-floor windows; one big shared seating room (official site).",
   "yu_pick": false,
   "sources": [
+   "https://dozeu.com/",
    "https://retty.me/restaurant/100000009912/",
    "https://gurunavi.com/en/g492118/rev/rst/",
    "https://www.mec-h.com/town/mh-ueno/74",
@@ -5986,9 +5988,12 @@
   "kind": "meal",
   "lunch_ok": true,
   "dinner_ok": true,
-  "rules_checked": "2026-12-08 (official site)",
+  "rules_checked": "2026-12-21 (official site)",
   "house_rules": [
-   "Ground floor: irekomi zashiki (tatami floor seating at low boards); chair seating in the basement (official site)"
+   "Ground floor: irekomi zashiki (tatami floor seating at low boards); chair seating in the basement (official site)",
+   "Founded 1801 (official site)",
+   "Hours 11:00-20:30 (LO 20:00) (official site)",
+   "Closed Dec 21, Dec 31, Jan 1, 12, 18, 21, 25, 28 (official site)"
   ]
  },
  {

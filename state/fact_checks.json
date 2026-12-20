@@ -6,7 +6,8 @@
    "name_en": "Kanda Yabu Soba",
    "pages": [
     "guide/house-rules",
-    "guide/kanda-sudacho"
+    "guide/kanda-sudacho",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-17"
   },
@@ -15,7 +16,8 @@
    "name_en": "Isegen (Monkfish Hot Pot)",
    "pages": [
     "guide/house-rules",
-    "guide/kanda-sudacho"
+    "guide/kanda-sudacho",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-16"
   },
@@ -24,7 +26,8 @@
    "name_en": "Izuei Honten",
    "pages": [
     "guide/house-rules",
-    "guide/ueno-old-houses"
+    "guide/ueno-old-houses",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-14"
   },
@@ -33,7 +36,8 @@
    "name_en": "Izuei Umegawatei",
    "pages": [
     "guide/house-rules",
-    "guide/ueno-old-houses"
+    "guide/ueno-old-houses",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-14"
   },
@@ -41,9 +45,10 @@
    "slug": "asakusa-imahan-kokusai-dori-honten",
    "name_en": "Asakusa Imahan Kokusai-dori Honten",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/new-year"
    ],
-   "last_official_check": "2026-12-07"
+   "last_official_check": "2026-12-21"
   },
   {
    "slug": "yakiton-genki",
@@ -57,9 +62,10 @@
    "slug": "komagata-dozeu-honten",
    "name_en": "Komagata Dozeu Honten",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/new-year"
    ],
-   "last_official_check": "2026-12-08"
+   "last_official_check": "2026-12-21"
   },
   {
    "slug": "unagi-komagata-maekawa",
@@ -73,7 +79,8 @@
    "slug": "hommage",
    "name_en": "HOMMAGE",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-16"
   },
@@ -82,16 +89,18 @@
    "name_en": "Innsyoutei",
    "pages": [
     "guide/house-rules",
-    "guide/ueno-old-houses"
+    "guide/ueno-old-houses",
+    "guide/new-year"
    ],
-   "last_official_check": "2026-12-14"
+   "last_official_check": "2026-12-21"
   },
   {
    "slug": "ueno-seiyoken-main-restaurant",
    "name_en": "Ueno Seiyoken Grill",
    "pages": [
     "guide/house-rules",
-    "guide/ueno-old-houses"
+    "guide/ueno-old-houses",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-14"
   },
@@ -99,7 +108,8 @@
    "slug": "anmitsu-mihashi-ueno-main-store",
    "name_en": "Anmitsu Mihashi Ueno Main Store",
    "pages": [
-    "guide/ueno-old-houses"
+    "guide/ueno-old-houses",
+    "guide/new-year"
    ],
    "last_official_check": "2026-12-14"
   },
@@ -107,9 +117,10 @@
    "slug": "tori-sukiyaki-botan",
    "name_en": "Tori Sukiyaki Botan",
    "pages": [
-    "guide/kanda-sudacho"
+    "guide/kanda-sudacho",
+    "guide/new-year"
    ],
-   "last_official_check": "2026-12-17"
+   "last_official_check": "2026-12-21"
   }
  ]
 }
