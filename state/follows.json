@@ -2176,6 +2176,27 @@
    "liked": false,
    "at": "2026-12-20T21:30:00+09:00",
    "source": "they followed us back after our 12/20 follow"
+  },
+  {
+   "user": "eddieortizzzzz",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 20)"
+  },
+  {
+   "user": "shotbyrug",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 20)"
+  },
+  {
+   "user": "captain4x4volvo",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T06:30:00+09:00",
+   "source": "location recent page: Akihabara (last day before going home, Dec 20)"
   }
  ],
  "candidates": [],
