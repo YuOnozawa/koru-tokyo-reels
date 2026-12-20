@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T15:13:51.002201+00:00",
+ "fetched_at": "2026-12-20T21:45:23.930790+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 193,
   "id": "28241506535529259",
   "followers_count": 39,
-  "follows_count": 277
+  "follows_count": 280
  },
  "media": [
   {
@@ -848,7 +848,7 @@
  "account_daily": {
   "reach": 4,
   "views": 22,
-  "profile_views": 7,
+  "profile_views": 8,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }
