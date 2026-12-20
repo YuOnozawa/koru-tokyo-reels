@@ -362,3 +362,11 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/17 (Thu, editorial run): Track A #3 published: site/guide/kanda-sudacho/ (Isegen 1830, Botan 1897, Kanda Yabu Soba 1880). Botan's own history page is the strongest "owner's story" so far (button shop name, 1923 quake, 1929 rebuild, survived 1945 raids, charcoal not gas, 5th generation). Yabu history attributed to Chiyoda City tourism association (no history on its own site). Next Track A: Akihabara.
 - 12/18 (Fri, editorial run): c_20 Kanda carousel cut from guide/kanda-sudacho, queued 12/19 12:00. Page 3 = Botan's story in its own words (name/1929/1945/charcoal) — first post that leads with history. Compare saves/shares with c_19 (12/18, no story page).
 - 12/19 (Sat, needs research): strongest timely need = "what is open over New Year" (forum questions + several big-media articles every December). We already hold official New Year hours for Izuei, Umegawatei, Seiyoken Grill, Mihashi, Imahan, HOMMAGE, Kanda Yabu. Next Track A (Mon 12/21): "New Year in Ueno, Asakusa, Kanda: who's open" (re-check each site Mon). Then (Thu 12/24): "Booking in Tokyo when it's phone-only" (JNTO + shop examples). Akihabara area guide after that.
+
+## 週次レビュー 2026-12-21
+- 記事: 今週2本（ueno-old-houses 12/14, kanda-sudacho 12/17）/ 累計3本。読まれ方（events, 12/14–12/20）: g_ イベント 0件（Driveのeventsの最終行は12/05）。プロフィールのリンクタップも今週 0 なので、記事まで来た人がいない状態と一致。
+- Instagram（12/14–12/20 の投稿6本）: リール4本 リーチ 23 / 105 / 114 / 116、記事から作ったカルーセル2本 リーチ 5 / 6。保存 0・シェア 0（全6本）。プロフィール表示 計60（日次の最大値の合計、12/16–17 が13・17で山）。フォロワー 35→39（+4）。
+- 質問: DM 0件（返事 0）。Questions seen 3件（すべて公開フォーラム・検索で見つけた需要: 年末年始の営業 / 電話のみ予約 / 秋葉原の食事）。コメント返信 1件（12/15）。
+- 訪問: 12月 0/5（5店 planned、記事化 0）。事実の古さ: 30日超 0/13店。
+- 効いたこと: 有名店・入口ルールのリール（子ども・満席・待ち合わせ）は 105〜116 で安定し、プロフィール表示も増えた。記事を切ったカルーセルは 5〜6 で届いていない（カルーセルは過去30本の中央値も 1）。記事への導線はまだ 0。
+- 来週変える1つ: 記事から切り出す投稿の形を、カルーセルから H4 リール（大きな文字・読み上げ）に変える。題材は記事（年末年始の営業など）のまま。測るもの: 24時間リーチ、プロフィールのリンクタップ、g_*_ig の open。
