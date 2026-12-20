@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-19T21:28:40.905087+00:00",
+ "fetched_at": "2026-12-20T05:16:57.574379+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
   "media_count": 193,
   "id": "28241506535529259",
-  "followers_count": 38,
+  "followers_count": 39,
   "follows_count": 274
  },
  "media": [
@@ -98,15 +98,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo on a Monday? Check first. 📅 Save this.\n\n",
-   "reach": 22,
-   "views": 33,
+   "reach": 23,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8302,
-   "ig_reels_video_view_total_time": 190958
+   "ig_reels_avg_watch_time": 8022,
+   "ig_reels_video_view_total_time": 192550
   },
   {
    "id": "18110896330970187",
@@ -149,15 +149,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 85,
-   "views": 101,
+   "reach": 86,
+   "views": 102,
    "likes": 0,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 24426,
-   "ig_reels_video_view_total_time": 2173984
+   "ig_reels_avg_watch_time": 24177,
+   "ig_reels_video_view_total_time": 2175993
   },
   {
    "id": "17932690449430432",
@@ -166,15 +166,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 20,
-   "views": 26,
+   "reach": 21,
+   "views": 27,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1222,
-   "ig_reels_video_view_total_time": 30567
+   "ig_reels_avg_watch_time": 1240,
+   "ig_reels_video_view_total_time": 32240
   },
   {
    "id": "18290692612289231",
@@ -183,15 +183,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 39,
-   "views": 41,
+   "reach": 40,
+   "views": 42,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3534,
-   "ig_reels_video_view_total_time": 137843
+   "ig_reels_avg_watch_time": 3493,
+   "ig_reels_video_view_total_time": 139731
   },
   {
    "id": "18064227920551135",
@@ -200,15 +200,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 72,
-   "views": 76,
+   "reach": 73,
+   "views": 77,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3584,
-   "ig_reels_video_view_total_time": 250941
+   "ig_reels_avg_watch_time": 3581,
+   "ig_reels_video_view_total_time": 254298
   },
   {
    "id": "18225425854352090",
@@ -847,8 +847,8 @@
  ],
  "account_daily": {
   "reach": 6,
-  "views": 29,
-  "profile_views": 4,
+  "views": 34,
+  "profile_views": 6,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }

@@ -79,10 +79,10 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem opener | 2 | 57.5 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 113.0 | 24% | 0.0 | 0.0 | 2.0 |
-| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 72.0 | 13% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 20.0 | 4% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 39.0 | 13% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 85.0 | 90% | 1.2 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 73.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 21.0 | 5% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 40.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 86.0 | 89% | 1.2 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 113.7 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); rule topic (T4 visual arm) | 3 | 128.0 | 44% | 0.2 | 0.0 | 0.7 |
@@ -125,7 +125,7 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 22.0 | 50% | 0.0 | 0.0 | 0.0 |
+| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 23.0 | 48% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 105.0 | 41% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 24% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 116.0 | 31% | 0.0 | 0.0 | 0.0 |
