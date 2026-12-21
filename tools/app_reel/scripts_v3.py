@@ -314,3 +314,13 @@ V3['h4_16_arrive_together'] = {'speed': 1.25, 'beats': [
   {'say': "Kanda Yabu Soba: everyone must be there at the booked time, or the booking is cancelled.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': '2 · KANDA YABU SOBA', 'big': 'LATE?\nCANCELLED', 'hl': 1, 'size': 170, 'chips': ['Kanda', 'soba'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "Wait for your friends outside, then walk in together.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': 'TIP', 'big': 'MEET\nOUTSIDE', 'hl': 1, 'size': 165, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-22: New Year opening (facts: official sites — Imahan 12/21, Seiyoken 12/14, Komagata Dozeu 12/21, Izuei 12/14). Cut from guide/new-year.
+V3['h4_17_new_year'] = {'speed': 1.25, 'beats': [
+  {'say': "Eating out in Tokyo over New Year? January first is the hard day.", 'video': SV + '4437.mp4', 'vstart': 2, 'tag': 'NEW YEAR', 'big': 'JAN 1\nIS HARD', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Asakusa|ɑːsɑːkuːsɑː} {Imahan|imɑːhɑːn}, the sukiyaki house, is open January first to third. But no lunch menu from December twenty fourth.", 'video': SV + '4404.mp4', 'vstart': 2, 'tag': '1 · ASAKUSA IMAHAN', 'big': 'OPEN\nJAN 1', 'hl': 1, 'size': 190, 'chips': ['Asakusa', 'sukiyaki'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Ueno {Seiyoken|seɪjoːken} Grill: lunch only, January first to third. Book by December twenty seventh.", 'video': SV + '4454.mp4', 'vstart': 2, 'tag': '2 · SEIYOKEN GRILL', 'big': 'LUNCH\nONLY', 'hl': 1, 'size': 190, 'chips': ['Ueno', 'French'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Komagata|komɑːɡɑːtɑː} {Dozeu|doːzjoː}: closed the thirty first and the first, open the second and third.", 'video': SV + '35909.mp4', 'vstart': 2, 'tag': '3 · KOMAGATA DOZEU', 'big': 'OPEN\nJAN 2–3', 'hl': 1, 'size': 180, 'chips': ['Asakusa', 'since 1801'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Izuei|izuːeɪ} by the pond: last day the thirtieth, back on the second.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': '4 · IZUEI HONTEN', 'big': 'BACK\nJAN 2', 'hl': 1, 'size': 190, 'chips': ['Ueno', 'eel'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Eleven places, day by day, are in our New Year guide. Book this week.", 'video': SV + '17441.mp4', 'vstart': 2, 'tag': 'TIP', 'big': 'BOOK\nTHIS WEEK', 'hl': 1, 'size': 180, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
