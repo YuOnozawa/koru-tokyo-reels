@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T05:53:16.006644+00:00",
+ "fetched_at": "2026-12-21T15:04:07.878872+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 193,
   "id": "28241506535529259",
   "followers_count": 41,
-  "follows_count": 280
+  "follows_count": 283
  },
  "media": [
   {
@@ -47,15 +47,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Meeting friends for dinner in Tokyo? Arrive together. 👥 Save",
-   "reach": 116,
-   "views": 129,
+   "reach": 117,
+   "views": 131,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4979,
-   "ig_reels_video_view_total_time": 577593
+   "ig_reels_avg_watch_time": 4953,
+   "ig_reels_video_view_total_time": 579591
   },
   {
    "id": "18143566207554275",
@@ -81,15 +81,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
-   "reach": 105,
-   "views": 131,
+   "reach": 106,
+   "views": 132,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6583,
-   "ig_reels_video_view_total_time": 691296
+   "ig_reels_avg_watch_time": 6532,
+   "ig_reels_video_view_total_time": 692414
   },
   {
    "id": "18120990509011364",
@@ -708,7 +708,7 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "Extra from Okinawa: one night in Naha, three stops 🥩🍶🎹\n\n1 · ",
-   "reach": 3,
+   "reach": 4,
    "views": 3,
    "likes": 1,
    "comments": 0,
@@ -846,9 +846,9 @@
   }
  ],
  "account_daily": {
-  "reach": 4,
-  "views": 22,
-  "profile_views": 13,
+  "reach": 3,
+  "views": 4,
+  "profile_views": 10,
   "profile_links_taps": 0,
   "accounts_engaged": 0
  }

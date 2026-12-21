@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 6 | 3.3 | – | 0.0 | 0.0 | 0.3 |
+| carousel | 6 | 3.5 | – | 0.0 | 0.0 | 0.3 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 5 | 61.6 | 27% | 0.5 | 0.0 | 0.8 |
-| B | 7 | 15.0 | 15% | 0.0 | 0.0 | 0.7 |
+| B | 7 | 15.1 | 15% | 0.0 | 0.0 | 0.7 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -126,9 +126,9 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 23.0 | 48% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 105.0 | 41% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 106.0 | 40% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 24% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 116.0 | 31% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 117.0 | 31% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
