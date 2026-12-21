@@ -2232,6 +2232,27 @@
    "liked": false,
    "at": "2026-12-21T21:30:00+09:00",
    "source": "they followed us back after our 12/21 follow"
+  },
+  {
+   "user": "thetipsybong",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-22T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 21)"
+  },
+  {
+   "user": "jeremiah.emmanuel",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-22T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 21)"
+  },
+  {
+   "user": "ra_ayra",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-22T06:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 21)"
   }
  ],
  "candidates": [],
