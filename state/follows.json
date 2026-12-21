@@ -2197,6 +2197,41 @@
    "liked": true,
    "at": "2026-12-21T06:30:00+09:00",
    "source": "location recent page: Akihabara (last day before going home, Dec 20)"
+  },
+  {
+   "user": "ye.milton",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (family trip, Dec 20-21)"
+  },
+  {
+   "user": "maythongdeelerts",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 21)"
+  },
+  {
+   "user": "krishadilakshika",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-21T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 21)"
+  },
+  {
+   "user": "captain4x4volvo",
+   "state": "followed_back_by_them",
+   "liked": false,
+   "at": "2026-12-21T21:30:00+09:00",
+   "source": "they followed us back after our 12/21 follow"
+  },
+  {
+   "user": "eddieortizzzzz",
+   "state": "followed_back_by_them",
+   "liked": false,
+   "at": "2026-12-21T21:30:00+09:00",
+   "source": "they followed us back after our 12/21 follow"
   }
  ],
  "candidates": [],
