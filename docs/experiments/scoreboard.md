@@ -72,7 +72,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 103.0 | 16% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 90.0 | 16% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 91.0 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 69.0 | 16% | 0.0 | 0.0 | 0.3 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 111.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 117.0 | 23% | 0.0 | 0.0 | 1.0 |
