@@ -137,7 +137,7 @@ def page(title, desc, canonical, body, jsonld=None, og_type='website', prefix='.
             '<meta property="og:url" content="%s"><meta property="og:site_name" content="Tokyo Food Ticket Machine">'
             '<meta property="og:image" content="' + BASE + '/planner/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
             '<meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="' + prefix + 'manifest.webmanifest"><link rel="apple-touch-icon" href="' + prefix + 'apple-touch-icon.png">%s<style>%s</style>%s<link rel="stylesheet" href="' + prefix + 'koru.css"></head><body><div class="wrap">' + nav(prefix, 'shops') + '%s'
-            '<footer>Facts only, no paid placement. Yu &amp; Koru · <a href="https://www.instagram.com/koru.tokyo_guide/">@koru.tokyo_guide</a>'
+            '<footer>Facts only, no paid placement. with KORU · <a href="https://www.instagram.com/koru.tokyo_guide/">@koru.tokyo_guide</a>'
             ' · <a href="../privacy/">Privacy</a></footer></div></body></html>') % (
         e(title), e(desc), e(canonical), og_type, e(title), e(desc), e(canonical), FONTS, CSS + NAV_CSS, ld, body)
 
@@ -299,7 +299,7 @@ def index_page(by_area, slugs):
                     e(BUDGET.get(s.get('budget_band'), ('', ''))[1])) for s in shops)))
     body = ('<div class="machine"><div class="marquee">WITH KORU ▸ <b>FIELD NOTES</b> ▸ 食の手帖</div>'
             '<article class="ticket"><div class="kicker">食券 · SHOP LIST</div><h1>Where to eat around Akihabara, Ueno &amp; Asakusa</h1>'
-            '<p style="margin:8px 0 0">Facts only: what to order, hours, closed days and how to pay. <b>PICK</b> = Yu\'s own picks.</p>'
+            '<p style="margin:8px 0 0">Facts only: what to order, hours, closed days and how to pay. <b>PICK</b> = the editor\'s own picks.</p>'
             '<div class="areas">%s</div><p style="margin:10px 0 0"><a href="../find/">Open on Sunday, late night, breakfast, cards OK →</a></p></article>'
             '<div class="btns"><a class="btn primary" href="../planner/">Plan my Tokyo meals free 🎫</a></div></div>%s') % (chips, ''.join(secs))
     ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Tokyo food shops',
@@ -384,7 +384,7 @@ def intent_pages(shops, slugs, root):
                             for gg in GROUP_NAME if gg != g)
             body = ('<div class="machine"><div class="marquee">WITH KORU ▸ <b>FIELD NOTES</b> ▸ 食の手帖</div>'
                     '<article class="ticket"><div class="kicker">食券 · %s</div><h1>%s %s %s</h1>'
-                    '<p style="margin:8px 0 0">%d places in %s %s. %s Checked %s; hours change, so check Google Maps on the day. <b>PICK</b> = Yu\'s own picks.</p>'
+                    '<p style="margin:8px 0 0">%d places in %s %s. %s Checked %s; hours change, so check Google Maps on the day. <b>PICK</b> = the editor\'s own picks.</p>'
                     '<div class="areas">%s</div></article>'
                     '<div class="btns"><a class="btn primary" href="../../planner/">Plan my Tokyo meals free 🎫</a></div></div>'
                     '<ul class="list" style="list-style:none;padding:0">%s</ul>'

@@ -35,7 +35,7 @@ def page(items):
                    + ''.join(f'<img src="../{p}" alt="{e(i["jp"])} page {n + 1}" loading="lazy" width="1080" height="1350">' for n, p in enumerate(i['pages']))
                    + '</div></article>' for i in items)
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Issues — with KORU</title><meta name="description" content="Every issue of with KORU, field notes for hungry travelers in Japan: where to eat, what to order, prices, house rules and maps. By Yu, a local office worker in Tokyo, and his dog Koru.">
+<title>Issues — with KORU</title><meta name="description" content="Every issue of with KORU, field notes for hungry travelers in Japan: where to eat, what to order, prices, house rules and maps. By the editor, a local office worker in Tokyo, and his dog Koru.">
 <link rel="canonical" href="https://yuonozawa.github.io/koru-tokyo-reels/issues/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
@@ -47,7 +47,7 @@ main{{max-width:640px;margin:0 auto}}.iss{{margin:28px 0 40px;border-top:3px sol
 <link rel="stylesheet" href="../koru.css"></head><body>
 {nav('../', '')}
 <main><div class="top"><p class="kicker">FIELD NOTES FROM AKIHABARA, FOR HUNGRY TRAVELERS</p><h1>全号</h1><p>Every issue, page by page. The same issues come out on Instagram, <a href="https://www.instagram.com/koru.tokyo_guide/">@koru.tokyo_guide</a>.</p></div>
-{body}</main><footer style="max-width:640px;margin:0 auto;font-size:13px">Facts only, no paid placement. Photos by Yu. <a href="../privacy/">Privacy</a></footer></body></html>'''
+{body}</main><footer style="max-width:640px;margin:0 auto;font-size:13px">Facts only, no paid placement. Photos by the editor. <a href="../privacy/">Privacy</a></footer></body></html>'''
 
 def main():
     items = issues()

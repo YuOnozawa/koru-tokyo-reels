@@ -17,7 +17,7 @@
   {
    "page": "02.jpg",
    "type": "map",
-   "caption": "Yu's own picks around Akihabara",
+   "caption": "The editor's own picks around Akihabara",
    "boxes": [
     {
      "x": 67,
@@ -87,7 +87,7 @@
      "y": 738.953125,
      "w": 488,
      "h": 512,
-     "cap": "3. Only Yu's own photos"
+     "cap": "3. Only the editor's own photos"
     },
     {
      "x": 548,

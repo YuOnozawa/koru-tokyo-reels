@@ -1,5 +1,5 @@
 (function () {
-  // Apps Script web app URL that stores the request in Yu's sheet and emails the plan.
+  // Apps Script web app URL that stores the request in the editor's sheet and emails the plan.
   // Empty = the email box stays hidden.
   var CFG = window.KORU || {};
   var ENDPOINT = CFG.ENDPOINT || '';
@@ -12,7 +12,7 @@
   var AREAS = [['akiba', '秋葉原', 'Akihabara', 'cap-red', ['Akihabara', 'Suehirocho']], ['ueno', '上野・湯島', 'Ueno & Yushima', 'cap-green', ['Ueno', 'Okachimachi', 'Yushima']], ['asakusa', '浅草', 'Asakusa', 'cap-yellow', ['Asakusa', 'Kuramae']], ['kanda', '神田・神保町', 'Kanda & Jimbocho', 'cap-blue', ['Kanda', 'Jimbocho', 'Ochanomizu']]];
   var BUDGETS = [['under1500', '¥1,500', 'Cheap eats', 'cap-green'], ['1500-4000', '¥4,000', 'Everyday', 'cap-blue'], ['4000-10000', '¥10,000', 'Treat', 'cap-yellow'], ['10000plus', '上限なし', 'No limit', 'cap-red']];
   var AVOID = [['rawfish', '生魚', 'Raw fish'], ['seafood', '魚介', 'Seafood'], ['pork', '豚', 'Pork'], ['spicy', '辛い', 'Spicy'], ['meat', '肉', 'Meat']];
-  var TOGGLES = [['yu', '推し', "Yu's picks"], ['award', '受賞', 'Award winners'], ['cheap', '安い', 'Under ¥1,500'], ['sweet', '甘味', 'Sweets & cafes']];
+  var TOGGLES = [['yu', '推し', "The editor's picks"], ['award', '受賞', 'Award winners'], ['cheap', '安い', 'Under ¥1,500'], ['sweet', '甘味', 'Sweets & cafes']];
   var GROUP = {}, LABEL = {};
   AREAS.forEach(function (a) { LABEL[a[0]] = a[2]; a[4].forEach(function (x) { GROUP[x] = a[0]; }); });
   var BANDS = ['under1500', '1500-4000', '4000-10000', '10000plus'];
@@ -73,7 +73,7 @@
     if (opts.slot) t.dataset.slot = opts.slot.join('.');
     var top = el('div', 't-top'); top.append(el('span', 'slotname', slot), el('span', null, no)); t.appendChild(top);
     var h = el('h3', 't-name', s.name_en); h.appendChild(el('span', 't-ja', s.name_ja)); t.appendChild(h);
-    if (s.yu_pick) { var hk = el('div', 'hanko'); hk.setAttribute('aria-label', "Yu's pick"); hk.append(el('b', null, '推し'), document.createTextNode("Yu's pick")); t.appendChild(hk); }
+    if (s.yu_pick) { var hk = el('div', 'hanko'); hk.setAttribute('aria-label', "The editor's pick"); hk.append(el('b', null, '推し'), document.createTextNode("The editor's pick")); t.appendChild(hk); }
     if (s.what_to_order && s.what_to_order !== 'unknown') t.appendChild(el('p', 't-order', '▶ ' + s.what_to_order));
     var price = priceField === 'dinner' ? s.dinner_price_yen : s.lunch_price_yen;
     var chips = el('div', 't-chips');
@@ -538,7 +538,7 @@
       y += 16;
     });
     g.fillStyle = '#22303a'; g.font = 'bold 38px "Zen Kaku Gothic New", sans-serif'; g.fillText('Make yours free: link in @koru.tokyo_guide bio', 120, H - 190);
-    g.fillStyle = '#5d6b75'; g.font = '30px "Zen Kaku Gothic New", sans-serif'; g.fillText('By Yu, an office worker in Akihabara, and Koru 🐕', 120, H - 135);
+    g.fillStyle = '#5d6b75'; g.font = '30px "Zen Kaku Gothic New", sans-serif'; g.fillText('By the editor, an office worker in Akihabara, and Koru 🐕', 120, H - 135);
     return c;
   }
   function roundRect(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }

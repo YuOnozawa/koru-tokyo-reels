@@ -61,3 +61,7 @@ Decide one change for next week. First Monday of the month: also send the owner 
 - If the shop isn't busy, ask up to 3 things (optional): first-timer order? since when / name or building story? what should overseas guests know? — and whether it's OK to quote.
 - Keep Instagram on a browser logged in as koru.tokyo_guide (Mac Chrome, or switch Windows Chrome back) so the follow/reply runs work.
 - Gates only: payments, logins, big scope changes.
+
+## Name rule (12/13 agreement, applied 12/22)
+
+The publisher's name and face never appear in public: not in articles, shop pages, captions, DMs or comments. No "— Yu" sign-off. Write "the editor" or "with KORU". Older documents that say otherwise (EDITORIAL.md, old specs) are superseded by this.

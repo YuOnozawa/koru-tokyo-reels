@@ -1,7 +1,7 @@
 {
  "id": "f_01_app",
  "reel": {
-  "cover_cap": "Free with every issue: the with KORU app",
+  "cover_cap": "Free with every issue: the “with KORU” app",
   "end_cap": "Link in bio · free, no sign-up",
   "zoom_pages": [
    "screen"
@@ -12,7 +12,7 @@
   {
    "page": "01.jpg",
    "type": "cover",
-   "caption": "Free with every issue: the with KORU app",
+   "caption": "Free with every issue: the “with KORU” app",
    "boxes": []
   },
   {
@@ -67,7 +67,7 @@
      "y": 287.90625,
      "w": 486,
      "h": 134.5,
-     "cap": "What to order, from Yu's visits or the shop"
+     "cap": "What to order, from the editor's visits or the shop"
     },
     {
      "x": 550,

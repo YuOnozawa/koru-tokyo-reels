@@ -14,7 +14,7 @@
   {
    "page": "02.jpg",
    "type": "catalog",
-   "caption": "Street snacks Yu bought",
+   "caption": "Street snacks the editor bought",
    "boxes": [
     {
      "x": 44,
@@ -63,7 +63,7 @@
      "y": 981.78125,
      "w": 992,
      "h": 312.21875,
-     "cap": "Musashiya: Yu's pick was the ganmo"
+     "cap": "Musashiya: the editor's pick was the ganmo"
     }
    ]
   },
