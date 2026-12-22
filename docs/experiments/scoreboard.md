@@ -39,7 +39,7 @@ Metric: **ss** · A = open-at-this-hour reels · B = other reels · status: runn
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 2 | 8.5 | 13% | 0.0 | 0.0 | 0.0 |
+| A | 1 | 16.0 | 13% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -48,7 +48,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 6 | 3.5 | – | 0.0 | 0.0 | 0.3 |
+| carousel | 5 | 4.0 | – | 0.0 | 0.0 | 0.4 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +58,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 5 | 61.6 | 27% | 0.5 | 0.0 | 0.8 |
-| B | 7 | 15.1 | 15% | 0.0 | 0.0 | 0.7 |
+| B | 6 | 17.5 | 15% | 0.0 | 0.0 | 0.8 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -72,7 +72,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 104.0 | 16% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 92.0 | 16% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 93.0 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 69.0 | 16% | 0.0 | 0.0 | 0.3 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 111.0 | 17% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); problem framing like r_v_01 (136) | 1 | 117.0 | 23% | 0.0 | 0.0 | 1.0 |
@@ -181,7 +181,16 @@ Metric: **comp** · A =  · B =  · status: running
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | first post cut from a Track A article (guide/ueno-old-houses) | 1 | 5.0 | – | 0.0 | 0.0 | 0.0 |
-| post cut from a Track A article (guide/kanda-sudacho); story page (owner history) added | 1 | 6.0 | – | 0.0 | 0.0 | 0.0 |
+| post cut from a Track A article (guide/kanda-sudacho); story page (owner history) added | 1 | 7.0 | – | 0.0 | 0.0 | 0.0 |
+
+_Not enough reels yet (need n≥3 per arm)._
+
+## W1 — 
+Metric: **comp** · A =  · B =  · status: running
+
+| arm | n | reach | completion | saves+shares /100 | comments | likes |
+|---|---|---|---|---|---|---|
+| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 72.0 | 15% | 1.4 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
