@@ -21,7 +21,7 @@ Strategy doc: Claude Docs "with KORU 0ベース戦略見直し" (section "12/13 
 3. Otherwise follow the weekly rhythm:
    | Day (JST) | Work |
    | --- | --- |
-   | Mon, Thu | Publish one Track A article (site/guide/<id>/), add it to site/guide/ index, sitemap, tips link if relevant. |
+   | Mon, Thu | Publish one Track A article (site/guide/<id>/), add it to site/guide/ index, the `<!--guides-->` block on site/index.html (the Instagram profile link lands there; keep the 4 most useful now), sitemap, tips link if relevant. |
    | Tue, Fri | Cut one SNS post from the newest article (carousel; reel at most twice a week). |
    | Wed | Fact refresh: re-open the official sites of 3-5 shops cited in guides whose check is oldest (>30 days first); fix pages; update state/fact_checks.json. |
    | Sat | Needs research: read recent traveler questions (forums, comments seen in follow runs, DMs) about eating in Akihabara/Kanda/Ueno; add rows to docs/needs_backlog.md; pick the next 2 article topics. |
