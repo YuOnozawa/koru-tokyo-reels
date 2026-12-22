@@ -921,7 +921,7 @@
   "house_rules": [
    "Ground-floor bookings: no seat choice; whole party must arrive on time or the booking is cancelled (official site)",
    "Room fee ¥5,500 per room for room-only bookings upstairs (official site)",
-   "New Year's Eve: takeaway toshikoshi soba ¥2,600, pre-order by Dec 30 20:00 (official site)"
+   "New Year's Eve 2026: open 9:30-22:30; takeaway toshikoshi soba ¥2,600, pre-order by Dec 30 20:00; seat booking by phone, 4+ people, ¥2,200 per person (official site, 2026-12-23)"
   ],
   "rules_checked": "2026-12-17 (official site top page); rules 2026-12-09"
  },
@@ -933,7 +933,7 @@
   "station": "Awajicho (Exit A3)",
   "walk_min": 3,
   "hours": "Weekdays 11:30-14:00 (LO 13:30), 17:00-22:00 (LO 21:00); Sat, Sun, holidays 11:30-15:00 and 16:00-22:00; Sunday closes 21:00 (LO 20:00) (official site)",
-  "closed_days": "Monday (April-October: also Sundays and holidays); summer and year-end breaks (official site)",
+  "closed_days": "Monday (April-October: also Sundays and holidays); summer and year-end breaks; 2026-27: Dec 31-Jan 6 (official booking calendar)",
   "lunch_price_yen": "up to 3000",
   "dinner_price_yen": "10000-20000",
   "budget_band": "10000plus",

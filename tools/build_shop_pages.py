@@ -450,7 +450,9 @@ def main():
 
     find_urls = intent_pages(shops, slugs, ROOT)
     lastmod = max(s.get('checked', '') for s in shops) or None
-    urls = ['', 'planner/', 'phrases/', 'tips/', 'privacy/', 'shops/'] + ['shops/%s/' % slugs[id(s)] for v in by_area.values() for s in v] + find_urls
+    gd = os.path.join(ROOT, 'site', 'guide')  # hand-written guides stay in the sitemap
+    guide_urls = ['guide/'] + ['guide/%s/' % g for g in sorted(os.listdir(gd)) if os.path.isfile(os.path.join(gd, g, 'index.html'))]
+    urls = ['', 'planner/', 'phrases/', 'tips/', 'privacy/', 'shops/'] + ['shops/%s/' % slugs[id(s)] for v in by_area.values() for s in v] + find_urls + guide_urls
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         sm.append('  <url><loc>%s/%s</loc>%s</url>' % (BASE, u, '<lastmod>%s</lastmod>' % lastmod if lastmod and u.startswith(('shops', 'find')) else ''))
