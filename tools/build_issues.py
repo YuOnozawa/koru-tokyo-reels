@@ -18,7 +18,7 @@ def issues():
         if not pages or cid not in when or when[cid] > today:  # only issues already out (JST)
             continue
         cov = s['slides'][0]
-        title = re.sub(r'[\[\]]', '', cov.get('jp', '')).replace('\n', '')
+        title = re.sub(r'[\[\]]', '', cov.get('jp', '')).replace('\n', '').replace('Yu', '編集部')
         out.append(dict(id=cid, issue=s['issue'], place=s.get('place', ''), date=when[cid], jp=title, en=cov.get('en', ''),
                         pages=[os.path.relpath(p, os.path.join(ROOT, 'site')) for p in pages]))
     return sorted(out, key=lambda x: x['date'], reverse=True)
