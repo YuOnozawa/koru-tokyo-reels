@@ -190,7 +190,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 72.0 | 15% | 1.4 | 0.0 | 0.0 |
+| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 85.0 | 14% | 1.2 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 

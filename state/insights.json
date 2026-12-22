@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T14:19:54.886807+00:00",
+ "fetched_at": "2026-12-22T15:04:05.656392+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "New Year in Tokyo: January 1st is the hard day 🎍 Save this.\n",
-   "reach": 72,
-   "views": 93,
+   "reach": 85,
+   "views": 103,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4297,
-   "ig_reels_video_view_total_time": 356669
+   "ig_reels_avg_watch_time": 4143,
+   "ig_reels_video_view_total_time": 406094
   },
   {
    "id": "17966879594997735",
@@ -848,8 +848,8 @@
   }
  ],
  "account_daily": {
-  "reach": 76,
-  "views": 101,
+  "reach": 89,
+  "views": 114,
   "profile_views": 4,
   "profile_links_taps": 0,
   "accounts_engaged": 1
