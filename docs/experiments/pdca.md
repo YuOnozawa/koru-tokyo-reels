@@ -377,3 +377,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/23 (Wed, fact refresh): new-year grid updated from official pages. Kanda Yabu Soba is open Dec 31 9:30–22:30 (we had only "Takeaway": the seat notice was an unread PDF); Isegen closed Dec 31–Jan 6; Innsyoutei has no online tables Dec 31–Jan 3. Still "?": Yabu Soba Jan 1–3 (not stated). Lesson: open every linked notice/PDF and the booking calendar, not just the top page.
 - 12/23: build_shop_pages.py was dropping the guides from the sitemap on each rebuild; fixed.
 - 12/23 evening follow run: still on the login screen. Nothing done.
+- 12/24 morning follow run: still on the login screen. Nothing done.
