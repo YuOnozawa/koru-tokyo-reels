@@ -7,7 +7,8 @@
    "pages": [
     "guide/house-rules",
     "guide/kanda-sudacho",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
    "last_official_check": "2026-12-23"
   },
@@ -17,7 +18,8 @@
    "pages": [
     "guide/house-rules",
     "guide/kanda-sudacho",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
    "last_official_check": "2026-12-23"
   },
@@ -27,9 +29,10 @@
    "pages": [
     "guide/house-rules",
     "guide/ueno-old-houses",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
-   "last_official_check": "2026-12-14"
+   "last_official_check": "2026-12-24"
   },
   {
    "slug": "izuei-umegawatei",
@@ -37,18 +40,20 @@
    "pages": [
     "guide/house-rules",
     "guide/ueno-old-houses",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
-   "last_official_check": "2026-12-14"
+   "last_official_check": "2026-12-24"
   },
   {
    "slug": "asakusa-imahan-kokusai-dori-honten",
    "name_en": "Asakusa Imahan Kokusai-dori Honten",
    "pages": [
     "guide/house-rules",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
-   "last_official_check": "2026-12-21"
+   "last_official_check": "2026-12-24"
   },
   {
    "slug": "yakiton-genki",
@@ -63,9 +68,10 @@
    "name_en": "Komagata Dozeu Honten",
    "pages": [
     "guide/house-rules",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
-   "last_official_check": "2026-12-21"
+   "last_official_check": "2026-12-24"
   },
   {
    "slug": "unagi-komagata-maekawa",
@@ -90,7 +96,8 @@
    "pages": [
     "guide/house-rules",
     "guide/ueno-old-houses",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/phone-booking"
    ],
    "last_official_check": "2026-12-23"
   },
