@@ -380,3 +380,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/24 morning follow run: still on the login screen. Nothing done.
 - 12/24 (Thu, editorial run): Track A #5 published: site/guide/phone-booking/ (skip the call / hotel calls for you / ask at the door, a fill-in Japanese card, how 7 shops book). New event: g_phonebooking_card = someone used the card. Home and guide index updated; new-year page now notes Umegawatei's Monday closure on Jan 4. Fri 12/25: cut an H4 reel from this article.
 - 12/24 evening follow run: still on the login screen. Nothing done.
+- 12/25 morning follow run: Chrome did not respond (page load timed out twice); login state not seen. Nothing done.
