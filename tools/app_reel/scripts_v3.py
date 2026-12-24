@@ -324,3 +324,12 @@ V3['h4_17_new_year'] = {'speed': 1.25, 'beats': [
   {'say': "{Izuei|izuːeɪ} by the pond: last day the thirtieth, back on the second.", 'video': SV + '46122.mp4', 'vstart': 2, 'tag': '4 · IZUEI HONTEN', 'big': 'BACK\nJAN 2', 'hl': 1, 'size': 190, 'chips': ['Ueno', 'eel'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "Eleven places, day by day, are in our New Year guide. Book this week.", 'video': SV + '17441.mp4', 'vstart': 2, 'tag': 'TIP', 'big': 'BOOK\nTHIS WEEK', 'hl': 1, 'size': 180, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-25: phone-only booking (facts: Izuei official site 12/24 and 12/4; Innsyoutei 12/23 and 12/6; JNTO "making reservations"). Cut from guide/phone-booking.
+V3['h4_18_phone_only'] = {'speed': 1.25, 'beats': [
+  {'say': "The restaurant you want only takes phone calls. In Japanese. Now what?", 'video': SV + '17441.mp4', 'vstart': 4, 'tag': 'PHONE ONLY', 'big': 'PHONE\nONLY?', 'hl': 1, 'size': 200, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "First, check if you need to call at all. {Izuei|izuːeɪ}, the eel house in Ueno, books private rooms only. For a table, you just walk in.", 'video': SV + '46122.mp4', 'vstart': 5, 'tag': '1 · DO YOU NEED TO?', 'big': 'JUST\nWALK IN', 'hl': 1, 'size': 190, 'chips': ['Izuei Honten', 'Ueno', 'eel'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Second, ask your hotel's front desk to call for you. Bring the date, the time, a second choice, and your name.", 'video': SV + '4454.mp4', 'vstart': 5, 'tag': '2 · ASK YOUR HOTEL', 'big': 'HOTEL\nCALLS', 'hl': 1, 'size': 190, 'chips': ['date', 'time', '2nd choice', 'name'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Third, have them ask the cancel fee. One famous place in Ueno Park takes eighty percent the day before.", 'video': SV + '35909.mp4', 'vstart': 5, 'tag': '3 · ASK THE CANCEL FEE', 'big': '80%\nDAY BEFORE', 'hl': 0, 'size': 180, 'chips': ['Innsyoutei', 'course price'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Our guide has a card in Japanese. Fill it in, and show it at the desk.", 'video': SV + '4404.mp4', 'vstart': 5, 'tag': 'SAVE THIS', 'big': 'SHOW\nTHE CARD', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
