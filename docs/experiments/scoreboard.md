@@ -57,7 +57,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 5 | 61.6 | 27% | 0.5 | 0.0 | 0.8 |
+| A | 4 | 64.0 | 24% | 0.6 | 0.0 | 1.0 |
 | B | 6 | 17.5 | 15% | 0.0 | 0.0 | 0.8 |
 
 **Suggested verdict:** A wins (+inf%)
@@ -68,10 +68,10 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 2 | 37.5 | 16% | 0.0 | 0.0 | 1.5 |
-| hook reel | 2 | 34.0 | 24% | 0.0 | 0.0 | 0.0 |
+| hook reel | 1 | 16.0 | 13% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 104.0 | 16% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 105.0 | 16% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 93.0 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 69.0 | 16% | 0.0 | 0.0 | 0.3 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 111.0 | 17% | 0.0 | 0.0 | 1.0 |
@@ -190,6 +190,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
+| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 53.0 | 17% | 0.0 | 0.0 | 0.0 |
 | weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 96.0 | 15% | 1.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
