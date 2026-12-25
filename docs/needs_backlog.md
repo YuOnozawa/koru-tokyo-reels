@@ -27,6 +27,16 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 
 ## Questions seen (from 2026-12-14: one line each — date | area | question | source type; no handles)
 
+- 2026-12-26 | Japan (all) | Talking with staff: 15.4% of 4,110 departing visitors had trouble, and restaurants were the most common place (38% of those) | Japan Tourism Agency survey FY2025 (Nov 2025-Jan 2026, 5 airports), mlit.go.jp/kankocho/news08_00039.html
+- 2026-12-26 | Japan (all) | My card wasn't accepted: 10.7% had card trouble, restaurants the most common place (32% of those) | same survey
+- 2026-12-26 | Tokyo | "Did I get scammed?" - food on the bill I never ordered (otoshi), and how to tell it from a real overcharge | blog aimed at visitors + Unseen Japan warning-signs article (Sep 2026)
+- 2026-12-26 | Ueno/Ameyoko | Which izakaya, and what is the seat charge | search results: many listicles, few with a checked charge per shop
+
+### Next two Track A topics (picked 2026-12-26)
+1. **Mon 12/28: Akihabara, where to eat without regret** - 6-8 shops with an official page, each with payment, booking, closing days and the catch. Why: area listicles exist, but not with checked rules, and card trouble at restaurants is a top complaint. Needs Chrome for the official sites. If no Chrome is connected, publish topic 2 on Monday instead.
+2. **Thu 12/31: What the staff will ask you** - the 8-10 questions you hear from the door to the till (how many, smoking, counter or table, drinks first, separate bills, cards), what they mean, what to answer or point at. Why: staff communication is the #2 trouble overall and happens most at restaurants.
+Later: reading the bill (otoshi, service charge, late-night charge vs a real overcharge).
+
 - 2026-12-22 | Akihabara | Ordering at a chain (menu "the hardest part" — order-by-number sheet) | traveler caption, location page
 - 2026-12-19 | Tokyo (all) | Will anything be open on Jan 1? What closes, what stays open over New Year | travel forum thread (FlyerTalk) + several 2026 "where to eat on New Year's Day" articles (Time Out, Tokyo Weekender) = recurring December need
 - 2026-12-19 | Tokyo (all) | How do I book when the shop only takes phone calls / Japanese-only site? Deposits, no-show fees, 2-hour limits | JNTO "making reservations" page + Tokyo Cheapo reservation guide (search results)
