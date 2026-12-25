@@ -382,3 +382,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/24 evening follow run: still on the login screen. Nothing done.
 - 12/25 morning follow run: Chrome did not respond (page load timed out twice); login state not seen. Nothing done.
 - 12/25 (Fri, editorial run): cut r_h4_18_phone_only from guide/phone-booking, queued for 20:00. Fixed the article first: Asakusa Imahan has no lunch menu Dec 24–Jan 5, so "walk in for lunch" does not work now.
+- 12/25 evening follow run: no Chrome connected. Nothing done.
