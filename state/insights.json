@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T15:04:05.224857+00:00",
+ "fetched_at": "2026-12-26T22:01:35.929786+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 102,
-   "views": 116,
+   "reach": 103,
+   "views": 117,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4473,
-   "ig_reels_video_view_total_time": 456254
+   "ig_reels_avg_watch_time": 4431,
+   "ig_reels_video_view_total_time": 456484
   },
   {
    "id": "18148143241611112",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "New Year in Tokyo: January 1st is the hard day 🎍 Save this.\n",
-   "reach": 97,
-   "views": 119,
+   "reach": 98,
+   "views": 120,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4482,
-   "ig_reels_video_view_total_time": 506503
+   "ig_reels_avg_watch_time": 4630,
+   "ig_reels_video_view_total_time": 527826
   },
   {
    "id": "17966879594997735",
@@ -848,8 +848,8 @@
   }
  ],
  "account_daily": {
-  "reach": 104,
-  "views": 118,
+  "reach": 106,
+  "views": 120,
   "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 0

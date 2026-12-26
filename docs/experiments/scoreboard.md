@@ -190,8 +190,8 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 102.0 | 17% | 0.0 | 0.0 | 0.0 |
-| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 97.0 | 15% | 1.0 | 0.0 | 0.0 |
+| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 103.0 | 16% | 0.0 | 0.0 | 0.0 |
+| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 98.0 | 16% | 1.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
