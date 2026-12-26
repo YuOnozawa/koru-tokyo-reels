@@ -385,3 +385,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/25 evening follow run: no Chrome connected. Nothing done.
 - 12/26 morning follow run: no Chrome connected. Nothing done.
 - 12/26 (Sat, needs research): Japan Tourism Agency survey: talking with staff (15.4%) and cards (10.7%) are top troubles, both most common at restaurants. Next: Mon Akihabara area guide, Thu "What the staff will ask you". Reels r_h4_17 reach 97 / 1 share, r_h4_18 reach 101 / 0 (first hours). Followers 42.
+- 12/26 evening follow run: no Chrome connected. Nothing done.
