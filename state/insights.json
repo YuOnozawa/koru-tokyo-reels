@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T13:25:37.112563+00:00",
+ "fetched_at": "2026-12-26T15:04:05.224857+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 101,
-   "views": 115,
+   "reach": 102,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4507,
-   "ig_reels_video_view_total_time": 455271
+   "ig_reels_avg_watch_time": 4473,
+   "ig_reels_video_view_total_time": 456254
   },
   {
    "id": "18148143241611112",
@@ -849,7 +849,7 @@
  ],
  "account_daily": {
   "reach": 104,
-  "views": 117,
+  "views": 118,
   "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 0
