@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T06:11:46.934300+00:00",
+ "fetched_at": "2026-12-26T13:25:37.112563+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -99,14 +99,14 @@
    "media_type": "VIDEO",
    "caption_head": "Fully booked online in Tokyo? Don't give up yet. 🚶 Save this",
    "reach": 114,
-   "views": 122,
+   "views": 123,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3419,
-   "ig_reels_video_view_total_time": 389852
+   "ig_reels_avg_watch_time": 3401,
+   "ig_reels_video_view_total_time": 391186
   },
   {
    "id": "18112088204254137",
@@ -849,7 +849,7 @@
  ],
  "account_daily": {
   "reach": 104,
-  "views": 119,
+  "views": 117,
   "profile_views": 1,
   "profile_links_taps": 0,
   "accounts_engaged": 0
