@@ -155,7 +155,7 @@ Both only fix stage 1 (getting the batch back). Stage 2 (1,000 → 10,000) needs
 - H4a v1 replica: keep (n=18, median 112, 16/18 batch). H9 parked (no clips). H5/H6 closed.
 
 ### Winning pattern (as of 12/27)
-1. Format: v1 replica reel (stock video + AI voice + big text + chips, no music, 6–11 s) — clears the ~100 batch 16/18, and now also for article-cut posts (2/2). Carousels never do (0/32).
+1. Format: v1 replica reel (stock video + AI voice + big text + chips, no music, 6–11 s) — clears the ~100 batch 16/18, and now also for article-cut posts (2/2). Carousels never do (0/30 in summary.md).
 2. Topic: one door rule a traveler meets at the entrance, best with a named famous shop; general guides also clear the batch when cut as a reel.
 3. Stage 2 still untouched (best 325, shares ≈ 0–1). Lists/dates in the caption are the only thing that has produced a share lately.
 
