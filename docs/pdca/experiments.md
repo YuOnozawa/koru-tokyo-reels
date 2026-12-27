@@ -140,6 +140,31 @@ Both only fix stage 1 (getting the batch back). Stage 2 (1,000 → 10,000) needs
 - **T5 = caption only (carried, H8):** inside T7 reels, alternate "Save this." vs the full list/hours in the caption + "Send this to who you're going to Tokyo with". Count shares (control 0). Needs n ≥ 3 per arm, so it may run into the next week.
 - Frozen: H5, H6 (closed), H9 (no clips), H7. No new carousels until T7 reads.
 
+## Weekly retro (12/27, week 12/21–12/27)
+- Context: posting is now article-led (guide Mon/Thu → reel cut Tue/Fri), so only 2 posts this week. Both were T7 reels (article cut as v1 replica). Carousels: 0.
+- Reels **2**, reach24 median **98** (95 / 101), batch (≥80) **2/2**, hits (≥1,000) **0**. Saves 0, shares **1** (r_h4_17). Watch 4.6 s / 4.4 s. Followers 39 → **42** (+3; flat at 42 since 12/25).
+- Top/bottom (only 2): r_h4_18 phone-only booking 101 (4.4 s), r_h4_17 New Year 95 (4.6 s, 1 share — first share since 12/6).
+- Why (guess): the same article facts that got 2–6 as carousels get ~100 as a v1 replica reel → the block was the carousel format, not the article topic.
+  Both are useful-but-general ("Jan 1 is the hard day", "phone-only") rather than one door rule at one named shop; they sit at the batch and stop, like every reel so far (best ever 325).
+  The one share came from the reel with dates in the caption (matches the benchmark pattern: dates/lists → sends), but n=1.
+- Benchmarks: not refreshed (Claude in Chrome not connected on this cloud run; the follow runs had no Chrome all week either).
+
+### Hypothesis reads (12/27)
+- **T7 / S1 article post as reel vs carousel: leaning win (n=2), confirm at n=3.** 95 / 101 (median 98, 2/2 batch) vs carousels 2 / 6 (median 4) = ~24×. Meets "median ≥ 80 and ≥ 2×"; only n is short. S1 (article carousels) → effectively closed; no more article carousels.
+- **H8 / T5 send CTA: not run cleanly.** Both reels used the same caption (full list + "Save this." + DM offer); no "Send this to …" arm. List-in-caption shares 1 / 0 vs old control ≈ 0. Carried.
+- H4a v1 replica: keep (n=18, median 112, 16/18 batch). H9 parked (no clips). H5/H6 closed.
+
+### Winning pattern (as of 12/27)
+1. Format: v1 replica reel (stock video + AI voice + big text + chips, no music, 6–11 s) — clears the ~100 batch 16/18, and now also for article-cut posts (2/2). Carousels never do (0/32).
+2. Topic: one door rule a traveler meets at the entrance, best with a named famous shop; general guides also clear the batch when cut as a reel.
+3. Stage 2 still untouched (best 325, shares ≈ 0–1). Lists/dates in the caption are the only thing that has produced a share lately.
+
+### Next week (decide by 1/3) — only these two
+- **T7 confirm (no change):** the Tue 12/29 reel (cut from the Mon Akihabara guide) in the same v1 replica format + same caption style. If ≥ 80 → T7 win at n=3 and article-reel becomes the standard post.
+- **T5 = caption CTA only (H8):** Fri 1/1 reel (cut from Thu "What the staff will ask you") keeps the same list caption but swaps the last line "DM me the place…" for "Send this to who you're going to Tokyo with 📩". Everything else identical to 12/29.
+  Read shares and reach24 vs 12/22, 12/25, 12/29 (shares 1/0/?). n is small at 2 posts a week, so T5 needs 3 per arm (alternate through mid-January).
+- Frozen: H5, H6 (closed), H9 (no clips), H7, S1 (no more carousels).
+
 ## Hypotheses (ranked)
 | # | Hypothesis | Test | Status |
 |---|---|---|---|
@@ -149,8 +174,8 @@ Both only fix stage 1 (getting the batch back). Stage 2 (1,000 → 10,000) needs
 | H5 | Real moving video beats still photos (all benchmarks are video) | Free stock video clips (Mixkit/Pexels, no credit needed — Yu OK 11/20) + Yu's clips when he has them, same voice; vs H1 stills+voice | **win 11/29 (n=5)** vs stills+voice (6×). **Lost T4 to v1 replica**; 12/7–12/13 median 82 (n=7) → **closed 12/20: second format only (n=21, median 82)** |
 | H6 | Timely, actionable topics get sends: illuminations near our areas, year-end/New Year hours of our shops (Dec 29–Jan 3) | r_h6_01 Ueno Christmas market (11/27) = 99, 0 shares. **T3 next week:** year-end closures + one illumination in H5 format | **rejected 12/20:** r_v_14 christmas 43, New Year 67, monkfish 36, Ueno market 99; 0 shares. Control ~105 |
 | H4a | Exact v1 format (compose_v3: stock video + AI voice + big text + chips, 6–11 s) still works today | r_h4_01 seat charge, r_h4_03 Kuramae, r_h4_02 closed Mondays, r_h4_04 Kamiya | **win 11/29 (n=4): 112 / 9 / 123 / 103, median 108, 3/4 batch.** 12/6: n=10, median 112, 9/10, best 173 → **single format from 12/7.** The format still works → the 11/12 drop was our format change, not the account (H4 closed). Only loser = shop list |
-| H8 | Sends drive stage 2: list/how-to in the caption + "send this to …" CTA (benchmarks: 3.5k–5.8k sends) | T5 vs "Save this." — not run 12/7–12/20 (strategy reset); carried inside T7 reels from 12/21 | testing (carried) |
+| H8 | Sends drive stage 2: list/how-to in the caption + "send this to …" CTA (benchmarks: 3.5k–5.8k sends) | T5 vs "Save this." — not run 12/7–12/20 (strategy reset); carried inside T7 reels from 12/21 | testing (carried). 12/27: not run cleanly (both reels same caption; shares 1/0). Fri 1/1 reel = first "Send this to…" arm |
 | H9 | Real footage of the actual place (Yu's clips) beats stock for stage 2 | T6 if Yu sends clips | parked 12/20 (no clips) |
-| S1 | Posts cut from Track A articles (carousels) get more saves/shares than stock reels | c_19 Ueno (12/18), c_20 Kanda (12/19) vs reel median ~110 | **leaning no 12/20 (n=2): 2 / 6, 0 saves, 0 shares.** → T7: same article as a v1 replica reel |
+| S1 | Posts cut from Track A articles (carousels) get more saves/shares than stock reels | c_19 Ueno (12/18), c_20 Kanda (12/19) vs reel median ~110 | **leaning no 12/20 (n=2): 2 / 6, 0 saves, 0 shares.** → T7: same article as a v1 replica reel: **95 / 101 (12/27, leaning win, n=2; confirm with 12/29 reel)**. No more article carousels |
 | H7 | Volume/duplication: 4 posts a day, each issue posted twice (reel + carousel of the same pages), drags the account | If H4a/H5 hit while hook reels keep failing, cut to 1–2 reels a day and drop the paired carousel | idea |
 | H4 | Time (new-account boost ended) — not format | – | **rejected 11/29:** v1 format gets ~110 again in week 7 |
