@@ -31,7 +31,7 @@ Strategy doc: Claude Docs "with KORU 0ベース戦略見直し" (section "12/13 
 6. Re-schedule tomorrow's 08:00 run with send_later (same text).
 
 ## Follow / reply runs (21:20 and 06:20 JST, send_later chain) — unchanged, plus one step
-- If Instagram is logged in as another account, switch to koru.tokyo_guide with the account switcher (Yu 12/15 OK). Never type a password; if the switcher asks for one, stop and tell Yu.
+- If Instagram is logged in as another account, switch to koru.tokyo_guide with the account switcher (Yu 12/15 OK). Never type a password; if the switcher asks for one, stop and tell Yu. On the logged-out screen, clicking the saved koru.tokyo_guide profile is OK too (Yu 12/28); if that leads to a password or a code, stop there.
 - Same rules as before (account must be koru.tokyo_guide; stop on warnings; follows 75/day 30/3h; comments 5/day; DM replies within a day for food questions; no cold DMs).
 - **New:** every traveler question seen (DMs, comments on our posts, comments read while looking for candidates) is added as one line to docs/needs_backlog.md under "Questions seen" (date, area, question in short, source type; no handles).
 - DM answers may link to the matching guide with `?via=dm`.
@@ -65,3 +65,7 @@ Decide one change for next week. First Monday of the month: also send the owner 
 ## Name rule (12/13 agreement, applied 12/22)
 
 The publisher's name and face never appear in public: not in articles, shop pages, captions, DMs or comments. No "— Yu" sign-off. Write "the editor" or "with KORU". Older documents that say otherwise (EDITORIAL.md, old specs) are superseded by this.
+
+## Moving the site address (approved by Yu 12/28)
+
+Create the free GitHub organization `withkoru` (fallback `withkoru-tokyo`) in Yu's Chrome, accepting GitHub's terms on his OK; passwords, codes and CAPTCHAs are his. Then move the public site there, run `tools/set_base.py <new address> --write`, rebuild, check videos still publish, and make the old address forward to the new one. Last step: send Yu the new link for the Instagram profile.
