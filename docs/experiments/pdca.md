@@ -389,3 +389,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/27 morning follow run: no Chrome connected. Nothing done.
 - 12/27 (Sun, editorial run): queue check only. Next: Mon 12/28 guide.
 - 12/27 evening follow run: no Chrome connected. Nothing done.
+- 12/28 morning follow run: no Chrome connected. Nothing done.
