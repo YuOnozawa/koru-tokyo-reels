@@ -59,7 +59,8 @@
    "slug": "yakiton-genki",
    "name_en": "Yakiton Genki",
    "pages": [
-    "guide/house-rules"
+    "guide/house-rules",
+    "guide/staff-questions"
    ],
    "last_official_check": "2026-12-16"
   },
@@ -125,7 +126,8 @@
    "name_en": "Tori Sukiyaki Botan",
    "pages": [
     "guide/kanda-sudacho",
-    "guide/new-year"
+    "guide/new-year",
+    "guide/staff-questions"
    ],
    "last_official_check": "2026-12-21"
   }

@@ -398,3 +398,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 訪問: 12月 0/5（5店 planned、記事化 0）。事実の古さ: 30日超 0/13店（最古 12/14）。
 - 効いたこと: 記事の題材をカルーセルからH4リールに変えたら、リーチが 5〜6 → 100〜103 に戻った（変更は効いた）。でも記事への導線は 0 のまま。投稿が週6本→2本に減り、プロフィール表示も 60→18 に落ちた。
 - 来週変える1つ: 記事から作るH4リールの「最後の1コマ」を、記事への案内にする（画面に「全リストはプロフィールのリンク → Guides › 記事名」と大きく出し、キャプション2行目にも同じ一文）。題材・形（H4）・本数はそのまま。測るもの: プロフィールのリンクタップ、g_*_ig の open。
+- 12/28 (Mon, editorial run): Track A #6 published: site/guide/staff-questions/ (12 things staff ask, one word to catch, an answer to point at). Swapped with the Akihabara guide because no Chrome is connected for official shop pages. Event prefix: g_staffasks. Update the takeaway tax line (8% -> 1%) on April 1, 2027. Tue 12/29: cut an H4 reel from this article.
