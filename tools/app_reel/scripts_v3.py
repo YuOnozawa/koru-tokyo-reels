@@ -333,3 +333,12 @@ V3['h4_18_phone_only'] = {'speed': 1.25, 'beats': [
   {'say': "Third, have them ask the cancel fee. One famous place in Ueno Park takes eighty percent the day before.", 'video': SV + '35909.mp4', 'vstart': 5, 'tag': '3 · ASK THE CANCEL FEE', 'big': '80%\nDAY BEFORE', 'hl': 0, 'size': 180, 'chips': ['Innsyoutei', 'course price'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "Our guide has a card in Japanese. Fill it in, and show it at the desk.", 'video': SV + '4404.mp4', 'vstart': 5, 'tag': 'SAVE THIS', 'big': 'SHOW\nTHE CARD', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2026-12-29: what the staff ask. Cut from guide/staff-questions. Last beat = route to the article (weekly review 12/28).
+V3['h4_19_staff_asks'] = {'speed': 1.25, 'beats': [
+  {'say': "You walk into a restaurant in Tokyo, and the staff ask you something. Catch just one word.", 'video': SV + '4437.mp4', 'vstart': 3, 'tag': 'WHAT DID THEY SAY?', 'big': 'CATCH\nONE WORD', 'hl': 1, 'size': 190, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Nan-mei|nɑːnmeɪ}. How many people? Hold up your fingers.", 'video': SV + '17441.mp4', 'vstart': 7, 'tag': '1 · AT THE DOOR', 'big': 'NAN-MEI\nHOW MANY?', 'hl': 0, 'size': 180, 'chips': ['hold up fingers'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Nomimono|noʊmimoʊnoʊ}. Drinks. In a Japanese pub, you order these first.", 'video': SV + '46122.mp4', 'vstart': 8, 'tag': '2 · AT THE TABLE', 'big': 'NOMIMONO\nDRINKS', 'hl': 0, 'size': 170, 'chips': ['order these first'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "{Genkin|ɡɛnkin}. Cash. Ask at the door if you can use a card.", 'video': SV + '4454.mp4', 'vstart': 8, 'tag': '3 · AT THE TILL', 'big': 'GENKIN\nCASH', 'hl': 0, 'size': 190, 'chips': ['ask at the door'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "All twelve words, with answers you can point at. Tap the link in our profile, then Guides.", 'video': SV + '4404.mp4', 'vstart': 5, 'tag': 'LINK IN PROFILE · GUIDES', 'big': 'ALL 12\nIN PROFILE', 'hl': 1, 'size': 150, 'min': 3.2, 'chips': ['Guides', 'What the staff will ask you'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
