@@ -39,7 +39,6 @@ Metric: **ss** · A = open-at-this-hour reels · B = other reels · status: runn
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 1 | 16.0 | 13% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -58,7 +57,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | A | 4 | 64.0 | 24% | 0.6 | 0.0 | 1.0 |
-| B | 6 | 17.5 | 15% | 0.0 | 0.0 | 0.8 |
+| B | 5 | 17.8 | 16% | 0.0 | 0.0 | 1.0 |
 
 **Suggested verdict:** A wins (+inf%)
 
@@ -68,7 +67,6 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
 | clean + AI voice, no music (H1) | 2 | 37.5 | 16% | 0.0 | 0.0 | 1.5 |
-| hook reel | 1 | 16.0 | 13% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 105.0 | 16% | 0.0 | 0.0 | 1.0 |
@@ -79,10 +77,10 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | stock video + AI voice (H5); problem framing; first reel for the ¥4,000+ diner segment | 1 | 18.0 | 21% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem opener | 2 | 57.5 | 16% | 0.0 | 0.0 | 0.5 |
 | stock video + AI voice (H5); problem/rule opener (buyer topic: ¥4,000+ eel house) | 1 | 113.0 | 24% | 0.0 | 0.0 | 2.0 |
-| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 73.0 | 13% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 21.0 | 5% | 0.0 | 0.0 | 1.0 |
-| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 40.0 | 13% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 86.0 | 89% | 1.2 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener (daily single reel from 12/8, Yu 12/3) | 1 | 74.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (kaiseki ¥7,800+), cancellation | 1 | 22.0 | 5% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); shop-rule opener, buyer topic (¥9,000+ course), winter season | 1 | 41.0 | 13% | 0.0 | 0.0 | 0.0 |
+| stock video + AI voice (H5); shop-rule opener, famous sukiyaki house (no lunch booking, 20 a day, +10% from ¥5,500) | 1 | 87.0 | 89% | 1.1 | 0.0 | 0.0 |
 | v1 replica (H4) | 1 | 104.0 | 27% | 0.0 | 0.0 | 1.0 |
 | v1 replica (H4); rule topic | 3 | 113.7 | 46% | 0.6 | 0.0 | 0.3 |
 | v1 replica (H4); rule topic (T4 visual arm) | 3 | 128.0 | 44% | 0.2 | 0.0 | 0.7 |
@@ -180,7 +178,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| first post cut from a Track A article (guide/ueno-old-houses) | 1 | 6.0 | – | 0.0 | 0.0 | 0.0 |
+| first post cut from a Track A article (guide/ueno-old-houses) | 1 | 7.0 | – | 0.0 | 0.0 | 0.0 |
 | post cut from a Track A article (guide/kanda-sudacho); story page (owner history) added | 1 | 8.0 | – | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
@@ -190,8 +188,17 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 104.0 | 17% | 0.0 | 0.0 | 0.0 |
-| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 100.0 | 17% | 1.0 | 0.0 | 0.0 |
+| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 105.0 | 16% | 0.0 | 0.0 | 0.0 |
+| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 101.0 | 18% | 1.0 | 0.0 | 0.0 |
+
+_Not enough reels yet (need n≥3 per arm)._
+
+## W2 — 
+Metric: **comp** · A =  · B =  · status: running
+
+| arm | n | reach | completion | saves+shares /100 | comments | likes |
+|---|---|---|---|---|---|---|
+| last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 105.0 | 31% | 0.0 | 0.0 | 1.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 

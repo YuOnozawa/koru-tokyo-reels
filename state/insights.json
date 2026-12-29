@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-29T07:23:16.311084+00:00",
+ "fetched_at": "2026-12-29T15:04:14.222427+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 195,
+  "media_count": 196,
   "id": "28241506535529259",
   "followers_count": 42,
-  "follows_count": 289
+  "follows_count": 291
  },
  "media": [
+  {
+   "id": "17928410055220349",
+   "permalink": "https://www.instagram.com/reel/DhiCTfASGSn/",
+   "timestamp": "2026-12-29T12:05:43+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "What the staff will ask you in a Tokyo restaurant: catch one",
+   "reach": 105,
+   "views": 122,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5874,
+   "ig_reels_video_view_total_time": 628539
+  },
   {
    "id": "17907638751374567",
    "permalink": "https://www.instagram.com/reel/DhXvD3fu-kB/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 104,
-   "views": 118,
+   "reach": 105,
+   "views": 119,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4483,
-   "ig_reels_video_view_total_time": 466245
+   "ig_reels_avg_watch_time": 4449,
+   "ig_reels_video_view_total_time": 467181
   },
   {
    "id": "18148143241611112",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "New Year in Tokyo: January 1st is the hard day 🎍 Save this.\n",
-   "reach": 100,
-   "views": 123,
+   "reach": 101,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4865,
-   "ig_reels_video_view_total_time": 564389
+   "ig_reels_avg_watch_time": 5097,
+   "ig_reels_video_view_total_time": 596389
   },
   {
    "id": "17966879594997735",
@@ -66,8 +83,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "No.19 · Ueno's old houses: read this before you go 🏮 Save th",
-   "reach": 6,
-   "views": 14,
+   "reach": 7,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -183,7 +200,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Lunch at a famous sukiyaki house in Asakusa? You can't book ",
-   "reach": 86,
+   "reach": 87,
    "views": 102,
    "likes": 0,
    "comments": 0,
@@ -200,15 +217,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Booked kaiseki in Tokyo? Read the cancellation rule first. 📋",
-   "reach": 21,
-   "views": 27,
+   "reach": 22,
+   "views": 28,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1240,
-   "ig_reels_video_view_total_time": 32240
+   "ig_reels_avg_watch_time": 1241,
+   "ig_reels_video_view_total_time": 33509
   },
   {
    "id": "18290692612289231",
@@ -217,7 +234,7 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Monkfish hot pot season in Tokyo? Know this before you go. 🍲",
-   "reach": 40,
+   "reach": 41,
    "views": 42,
    "likes": 0,
    "comments": 0,
@@ -234,15 +251,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Late lunch in Ueno? Watch out for 3 p.m. 🕒 Save this.\n\n· Izu",
-   "reach": 73,
-   "views": 77,
+   "reach": 74,
+   "views": 78,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3581,
-   "ig_reels_video_view_total_time": 254298
+   "ig_reels_avg_watch_time": 3544,
+   "ig_reels_video_view_total_time": 255204
   },
   {
    "id": "18225425854352090",
@@ -828,30 +845,13 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "18235318387325026",
-   "permalink": "https://www.instagram.com/reel/DgCaHGABh-n/",
-   "timestamp": "2026-11-22T08:46:47+0000",
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "caption_head": "Still hungry after 10pm in Tokyo? 5 places 👇\n\nDinner after 1",
-   "reach": 16,
-   "views": 16,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2224,
-   "ig_reels_video_view_total_time": 33366
   }
  ],
  "account_daily": {
-  "reach": 2,
-  "views": 3,
-  "profile_views": 1,
+  "reach": 108,
+  "views": 129,
+  "profile_views": 5,
   "profile_links_taps": 0,
-  "accounts_engaged": 0
+  "accounts_engaged": 1
  }
 }
