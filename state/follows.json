@@ -2288,6 +2288,20 @@
    "liked": true,
    "at": "2026-12-29T21:30:00+09:00",
    "source": "location recent page: Akihabara (Dec 29)"
+  },
+  {
+   "user": "evanmasingill",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-30T06:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 30)"
+  },
+  {
+   "user": "ourmalaysianadventure",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-30T06:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 30)"
   }
  ],
  "candidates": [],
@@ -3053,6 +3067,13 @@
    "text": "Congrats on the honeymoon! For a special meal by the park, Ueno Seiyoken Grill has served French cooking since 1872. Dinner is reservation only: book by 16:00 the day before, and it's closed Mondays.",
    "at": "2026-12-15T21:35:00+09:00",
    "basis": "shops.json Ueno Seiyoken Grill (official site, checked 2026-12-14: founded 1872, dinner reservation only by 16:00 day before, closed Mondays)"
+  },
+  {
+   "user": "ourmalaysianadventure",
+   "post": "DhiEShZze6I",
+   "text": "What a way to start Day 1! One tip for the week: many places near Ueno close around New Year. Izuei Honten, the eel house by the park, is open Dec 30 until 20:00, closed Dec 31 and Jan 1, and back Jan 2.",
+   "at": "2026-12-30T06:32:00+09:00",
+   "basis": "guide/new-year: Izuei Honten New Year hours (official site, checked 2026-12-14)"
   }
  ]
 }
