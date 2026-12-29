@@ -402,3 +402,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/28 evening follow run: account switch from codenest_it_skill worked and stayed logged in (waited 20 s before the next page). 1 follow, 0 comments (few English-speaking travelers in the recent pages; no shop comments while New Year hours are unconfirmed), 0 questions. GitHub still signed out in that Chrome.
 - 12/29 morning follow run: 2 follows, 0 comments, 0 questions. GitHub still signed out.
 - 12/29 (Tue, editorial run): cut r_h4_19_staff_asks (19 s) from guide/staff-questions, queued for 20:00. First reel with the weekly-review change: last beat and caption line 2 point to the article. Watch: profile link taps, g_staffasks_open_ig.
+- 12/29 evening follow run: 2 follows, 0 comments, 0 questions. r_h4_19 posted 21:05. GitHub still signed out.

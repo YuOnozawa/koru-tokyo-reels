@@ -2274,6 +2274,20 @@
    "liked": true,
    "at": "2026-12-29T06:30:00+09:00",
    "source": "location recent page: Ueno Park (Dec 29)"
+  },
+  {
+   "user": "__kimheng___",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-29T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 29)"
+  },
+  {
+   "user": "c_and_mb",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-29T21:30:00+09:00",
+   "source": "location recent page: Akihabara (Dec 29)"
   }
  ],
  "candidates": [],
