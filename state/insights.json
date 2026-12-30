@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T20:08:32.728980+00:00",
+ "fetched_at": "2026-12-30T06:48:08.686903+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 196,
   "id": "28241506535529259",
   "followers_count": 42,
-  "follows_count": 291
+  "follows_count": 293
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "What the staff will ask you in a Tokyo restaurant: catch one",
-   "reach": 107,
-   "views": 124,
+   "reach": 120,
+   "views": 138,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5945,
-   "ig_reels_video_view_total_time": 648062
+   "ig_reels_avg_watch_time": 6005,
+   "ig_reels_video_view_total_time": 732616
   },
   {
    "id": "17907638751374567",
@@ -848,9 +848,9 @@
   }
  ],
  "account_daily": {
-  "reach": 110,
-  "views": 131,
-  "profile_views": 7,
+  "reach": 122,
+  "views": 145,
+  "profile_views": 8,
   "profile_links_taps": 0,
   "accounts_engaged": 1
  }
