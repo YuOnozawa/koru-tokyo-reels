@@ -33,6 +33,7 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 - 2026-12-26 | Ueno/Ameyoko | Which izakaya, and what is the seat charge | search results: many listicles, few with a checked charge per shop
 
 ### Next two Track A topics (picked 2026-12-26)
+Update 12/31: topic 1 (Akihabara) is published (guide/akihabara). Next: Mon 1/4 "reading the bill". After Jan 3, take the New Year table out of guide/akihabara.
 Update 12/28: topic 2 is published (guide/staff-questions). Topic 1 (Akihabara) moves to Thu 12/31 and still needs Chrome; without it, publish "reading the bill".
 1. **Mon 12/28: Akihabara, where to eat without regret** - 6-8 shops with an official page, each with payment, booking, closing days and the catch. Why: area listicles exist, but not with checked rules, and card trouble at restaurants is a top complaint. Needs Chrome for the official sites. If no Chrome is connected, publish topic 2 on Monday instead.
 2. **Thu 12/31: What the staff will ask you** - the 8-10 questions you hear from the door to the till (how many, smoking, counter or table, drinks first, separate bills, cards), what they mean, what to answer or point at. Why: staff communication is the #2 trouble overall and happens most at restaurants.

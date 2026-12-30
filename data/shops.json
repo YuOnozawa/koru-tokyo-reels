@@ -3481,32 +3481,6 @@
   "dinner_ok": true
  },
  {
-  "name_en": "Sanuki Udon Ibukiya Seimen Akihabara UDX",
-  "name_ja": "讃岐うどん 伊吹や製麺 秋葉原UDX店",
-  "area": "Akihabara",
-  "genre": "Udon (Sanuki-style)",
-  "station": "Akihabara (also Suehirocho 4 min)",
-  "walk_min": 4,
-  "hours": "Mon-Sat 11:00-23:00; Sun 11:00-22:00 (LO 22:00)",
-  "closed_days": "None (follows the UDX building schedule)",
-  "lunch_price_yen": "under 1000",
-  "dinner_price_yen": "under 1000",
-  "budget_band": "under1500",
-  "awards": [],
-  "english_menu": "unknown",
-  "reservation": "not_needed",
-  "what_to_order": "Toriten (chicken tempura) udon or udon with a soft-cooked egg; whitebait rice bowl sets",
-  "tourist_tip": "Chain shop inside the Akihabara UDX building, 57 seats, so easy for groups. Payment info conflicts on Retty (cards maybe not accepted, PayPay listed); bring cash.",
-  "yu_pick": false,
-  "sources": [
-   "https://retty.me/area/PRE13/ARE11/SUB1102/100000755985/"
-  ],
-  "checked": "2026-10-31",
-  "kind": "meal",
-  "lunch_ok": true,
-  "dinner_ok": true
- },
- {
   "name_en": "Curry no Shimin Alba Akihabara (main store)",
   "name_ja": "カレーの市民 アルバ 秋葉原本店",
   "area": "Suehirocho",

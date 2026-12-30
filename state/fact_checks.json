@@ -60,7 +60,8 @@
    "name_en": "Yakiton Genki",
    "pages": [
     "guide/house-rules",
-    "guide/staff-questions"
+    "guide/staff-questions",
+    "guide/akihabara"
    ],
    "last_official_check": "2026-12-30"
   },
@@ -130,6 +131,22 @@
     "guide/staff-questions"
    ],
    "last_official_check": "2026-12-21"
+  },
+  {
+   "slug": "akihabara-udx-dining",
+   "name_en": "Akihabara UDX DINING & SHOP (building list + New Year notice)",
+   "pages": [
+    "guide/akihabara"
+   ],
+   "last_official_check": "2026-12-31"
+  },
+  {
+   "slug": "yodobashi-akiba-8f",
+   "name_en": "Yodobashi Akiba 8F restaurants (building list + New Year notice)",
+   "pages": [
+    "guide/akihabara"
+   ],
+   "last_official_check": "2026-12-31"
   }
  ]
 }
