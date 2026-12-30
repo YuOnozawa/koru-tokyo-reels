@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T06:48:08.686903+00:00",
+ "fetched_at": "2026-12-30T15:04:12.637846+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 196,
   "id": "28241506535529259",
   "followers_count": 42,
-  "follows_count": 293
+  "follows_count": 295
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "What the staff will ask you in a Tokyo restaurant: catch one",
-   "reach": 120,
-   "views": 138,
+   "reach": 126,
+   "views": 144,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6005,
-   "ig_reels_video_view_total_time": 732616
+   "ig_reels_avg_watch_time": 6252,
+   "ig_reels_video_view_total_time": 812814
   },
   {
    "id": "17907638751374567",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 105,
-   "views": 119,
+   "reach": 106,
+   "views": 120,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4449,
-   "ig_reels_video_view_total_time": 467181
+   "ig_reels_avg_watch_time": 4681,
+   "ig_reels_video_view_total_time": 500867
   },
   {
    "id": "18148143241611112",
@@ -848,10 +848,10 @@
   }
  ],
  "account_daily": {
-  "reach": 122,
-  "views": 145,
+  "reach": 128,
+  "views": 152,
   "profile_views": 8,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 2
  }
 }
