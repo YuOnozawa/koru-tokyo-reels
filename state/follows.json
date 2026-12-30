@@ -2302,6 +2302,20 @@
    "liked": true,
    "at": "2026-12-30T06:30:00+09:00",
    "source": "location recent page: Ueno Park (Dec 30)"
+  },
+  {
+   "user": "offdutyroll",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-30T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 30)"
+  },
+  {
+   "user": "lexie_travel",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-30T21:30:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 30)"
   }
  ],
  "candidates": [],
@@ -3074,6 +3088,13 @@
    "text": "What a way to start Day 1! One tip for the week: many places near Ueno close around New Year. Izuei Honten, the eel house by the park, is open Dec 30 until 20:00, closed Dec 31 and Jan 1, and back Jan 2.",
    "at": "2026-12-30T06:32:00+09:00",
    "basis": "guide/new-year: Izuei Honten New Year hours (official site, checked 2026-12-14)"
+  },
+  {
+   "user": "lexie_travel",
+   "post": "Dhj06u4nX4Y",
+   "text": "Lovely day for the park! If you're around on Jan 1, when most places close: Ueno Seiyoken's casual restaurant in the park is open 11:00-16:00 (last order 15:00). No bookings, you just walk in.",
+   "at": "2026-12-30T21:32:00+09:00",
+   "basis": "guide/new-year: Seiyoken casual restaurant (official site, checked 2026-12-30)"
   }
  ]
 }

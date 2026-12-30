@@ -1,0 +1,30 @@
+[
+ {
+  "name_en": "Milk Stand Akihabara",
+  "name_ja": "ミルクスタンド 秋葉原店",
+  "area": "Akihabara",
+  "genre": "Milk and bread stand on the station platform",
+  "station": "Akihabara (JR Sobu Line platform 5, inside ticket gates)",
+  "walk_min": 0,
+  "hours": "Sat 8:30-19:30 per hamoni; other days unknown",
+  "closed_days": "unknown",
+  "lunch_price_yen": "under 1000",
+  "dinner_price_yen": "under 1000",
+  "budget_band": "under1500",
+  "awards": [],
+  "english_menu": "unknown",
+  "reservation": "not_needed",
+  "what_to_order": "Bottled milk from about 15 dairies around Japan (one listing shows Minna no Gyunyu at 180 yen), with bread",
+  "tourist_tip": "Inside the JR ticket gates, mid-platform on the Sobu Line (toward Shinjuku), so you need a JR ticket or IC card. Standing stand run by Osawa Gyunyu.",
+  "yu_pick": false,
+  "sources": [
+   "https://hamoni.jp/en/shop/yyooFRrKeL4Qf9tmKpiQ",
+   "https://trafficnews.jp/post/124698/2"
+  ],
+  "checked": "2026-10-31",
+  "kind": "snack",
+  "lunch_ok": true,
+  "dinner_ok": true,
+  "closed_note": "Last day Dec 30, 2026; closed until further notice (press reports of Dec 30, 2026)"
+ }
+]

@@ -405,3 +405,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 12/29 evening follow run: 2 follows, 0 comments, 0 questions. r_h4_19 posted 21:05. GitHub still signed out.
 - 12/30 morning follow run: 2 follows, 1 comment (New Year hours, Ueno), 0 questions. GitHub still signed out.
 - 12/30 (Wed, fact refresh): re-opened Seiyoken, Mihashi, Izuei, HOMMAGE, Yakiton Genki, Maekawa. New-year page: added Ueno Seiyoken's casual restaurant (open Jan 1, no bookings taken = walk in), marked the Grill's bookings as closed (Dec 27), filled Mihashi's hours. "Book this week" advice replaced with what still works on Jan 1. Other shops' facts unchanged.
+- 12/30 evening follow run: 2 follows, 1 comment (Seiyoken casual restaurant on Jan 1), 0 questions. Candidate captions showed the Akihabara station milk stand ended on Dec 30 (press: closed until further notice): removed from shop data and lists, kept in data/closed_shops.json. GitHub still signed out.
