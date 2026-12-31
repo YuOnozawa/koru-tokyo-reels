@@ -2323,6 +2323,20 @@
    "liked": true,
    "at": "2026-12-31T06:35:00+09:00",
    "source": "location recent page: Akihabara (Dec 31)"
+  },
+  {
+   "user": "2hedgies1way",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-31T21:40:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 31)"
+  },
+  {
+   "user": "dignaaaa",
+   "state": "following",
+   "liked": true,
+   "at": "2026-12-31T21:40:00+09:00",
+   "source": "location recent page: Ueno Park (Dec 31)"
   }
  ],
  "candidates": [],
@@ -3117,6 +3131,28 @@
    "text": "Safe flight! If Tokyo is on the route, lots of small restaurants close around Jan 1. Two that stay open that day: Asakusa Imahan (sukiyaki, last entry 18:30) and Ueno Seiyoken's casual restaurant (11:00-16:00, no bookings, just walk in).",
    "at": "2026-12-31T06:34:00+09:00",
    "basis": "guide/new-year (official sites, checked 2026-12-21 and 2026-12-30)"
+  },
+  {
+   "user": "deltajaxn",
+   "post": "DhlVfbNqRUO",
+   "reply": true,
+   "text": "Yes! Uobei Shibuya Dogenzaka (sushi) is close to you and open Jan 1-2, 10:30-23:00. Ichiran's Shibuya ramen shop lists 24 hours with no New Year change. The catch: Shibuya Mark City's restaurants and MIYASHITA PARK's shops are closed on Jan 1, back Jan 2. Checked on their official sites Dec 31.",
+   "at": "2026-12-31T21:36:00+09:00",
+   "basis": "official sites opened 2026-12-31: uobei.info topics 5435, ichiran.com hourstable, s-markcity.co.jp New Year PDF, MIYASHITA PARK information page"
+  },
+  {
+   "user": "2hedgies1way",
+   "post": "DhmvI4qI510",
+   "text": "What a lovely first Christmas in Tokyo! For Jan 1, when most small places close: the 8th-floor restaurants at Yodobashi Akiba in Akihabara, not far from Ueno, are open 11:00-21:00, and 11:00-22:00 on Jan 2-3. Happy New Year!",
+   "at": "2026-12-31T21:41:00+09:00",
+   "basis": "guide/akihabara (official notice, checked 2026-12-31)"
+  },
+  {
+   "user": "dignaaaa",
+   "post": "Dhm6aKTj_Iz",
+   "text": "Clear winter sky, nice shot! If you want a sit-down sweet break near the park, Anmitsu Mihashi's Ueno main store is closed on Jan 1, then open Jan 2-3 from 10:30 to 20:00 (last order 19:30).",
+   "at": "2026-12-31T21:42:00+09:00",
+   "basis": "guide/new-year (official site, checked 2026-12-30)"
   }
  ]
 }

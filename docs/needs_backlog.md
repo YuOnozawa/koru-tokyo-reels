@@ -27,6 +27,7 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 
 ## Questions seen (from 2026-12-14: one line each — date | area | question | source type; no handles)
 
+- 2026-12-31 | Shibuya (Dogenzaka) | Any places open around my hotel on Jan 1? | reply to our comment
 - 2026-12-26 | Japan (all) | Talking with staff: 15.4% of 4,110 departing visitors had trouble, and restaurants were the most common place (38% of those) | Japan Tourism Agency survey FY2025 (Nov 2025-Jan 2026, 5 airports), mlit.go.jp/kankocho/news08_00039.html
 - 2026-12-26 | Japan (all) | My card wasn't accepted: 10.7% had card trouble, restaurants the most common place (32% of those) | same survey
 - 2026-12-26 | Tokyo | "Did I get scammed?" - food on the bill I never ordered (otoshi), and how to tell it from a real overcharge | blog aimed at visitors + Unseen Japan warning-signs article (Sep 2026)
