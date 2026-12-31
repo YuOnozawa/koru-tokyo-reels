@@ -342,3 +342,12 @@ V3['h4_19_staff_asks'] = {'speed': 1.25, 'beats': [
   {'say': "{Genkin|ɡɛnkin}. Cash. Ask at the door if you can use a card.", 'video': SV + '4454.mp4', 'vstart': 8, 'tag': '3 · AT THE TILL', 'big': 'GENKIN\nCASH', 'hl': 0, 'size': 190, 'chips': ['ask at the door'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
   {'say': "All twelve words, with answers you can point at. Tap the link in our profile, then Guides.", 'video': SV + '4404.mp4', 'vstart': 5, 'tag': 'LINK IN PROFILE · GUIDES', 'big': 'ALL 12\nIN PROFILE', 'hl': 1, 'size': 150, 'min': 3.2, 'chips': ['Guides', 'What the staff will ask you'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
 ]}
+
+# 2027-01-01: Akihabara over New Year. Cut from guide/akihabara (facts: UDX notice of 12/25 and Yodobashi Akiba notice, both opened 12/31).
+V3['h4_20_akiba_jan1'] = {'speed': 1.25, 'beats': [
+  {'say': "Hungry in Akihabara on January first? Go to one of these two buildings.", 'video': SV + '46122.mp4', 'vstart': 1, 'tag': 'AKIHABARA · JAN 1', 'big': 'OPEN\nJAN 1', 'hl': 1, 'size': 200, 'min': 2.4, 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "One. {Yodobashi|joʊdoʊbɑːʃi} {Akiba|ɑːkiːbɑː}, eighth floor. The restaurant floor is open eleven to nine.", 'video': SV + '4454.mp4', 'vstart': 1, 'tag': '1 · YODOBASHI AKIBA 8F', 'big': '11:00\nTO 21:00', 'hl': 0, 'size': 180, 'chips': ['Jan 1', 'to 22:00 on Jan 2-3'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Two. The U D X building. Six restaurants are open, with sushi, {monja|mɑːndʒə}, and pork cutlet.", 'video': SV + '46122.mp4', 'vstart': 5, 'tag': '2 · UDX, 2F AND 3F', 'big': '6 PLACES\nOPEN', 'hl': 0, 'size': 170, 'chips': ['sushi', 'monja', 'tonkatsu'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "The catch? Most other restaurants in U D X are closed that day.", 'video': SV + '4454.mp4', 'vstart': 6, 'tag': 'THE CATCH', 'big': 'THE REST\nCLOSED', 'hl': 1, 'size': 170, 'chips': ['UDX', 'Jan 1'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+  {'say': "Names and hours, day by day. Tap the link in our profile, then Guides.", 'video': SV + '46122.mp4', 'vstart': 10, 'tag': 'LINK IN PROFILE · GUIDES', 'big': 'FULL LIST\nIN PROFILE', 'hl': 1, 'size': 150, 'min': 3.2, 'chips': ['Guides', 'Akihabara'], 'note': 'Footage: Mixkit, similar scenes, not these restaurants'},
+]}
