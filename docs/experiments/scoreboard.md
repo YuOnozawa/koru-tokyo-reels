@@ -126,7 +126,7 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 | v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 23.0 | 48% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 106.0 | 40% | 0.0 | 0.0 | 0.0 |
 | v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 23% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 117.0 | 31% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 118.0 | 31% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -188,7 +188,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 106.0 | 17% | 0.0 | 0.0 | 0.0 |
+| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 107.0 | 17% | 0.0 | 0.0 | 0.0 |
 | weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 101.0 | 18% | 1.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
@@ -198,7 +198,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 126.0 | 33% | 0.0 | 0.0 | 1.0 |
+| last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 128.0 | 33% | 0.0 | 0.0 | 1.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 

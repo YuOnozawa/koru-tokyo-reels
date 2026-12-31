@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T19:42:57.351500+00:00",
+ "fetched_at": "2026-12-31T06:48:12.163528+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -7,7 +7,7 @@
   "media_count": 196,
   "id": "28241506535529259",
   "followers_count": 42,
-  "follows_count": 295
+  "follows_count": 296
  },
  "media": [
   {
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "What the staff will ask you in a Tokyo restaurant: catch one",
-   "reach": 126,
-   "views": 144,
+   "reach": 128,
+   "views": 145,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6252,
-   "ig_reels_video_view_total_time": 812814
+   "ig_reels_avg_watch_time": 6269,
+   "ig_reels_video_view_total_time": 821363
   },
   {
    "id": "17907638751374567",
@@ -34,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 106,
-   "views": 121,
+   "reach": 107,
+   "views": 122,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4690,
-   "ig_reels_video_view_total_time": 501920
+   "ig_reels_avg_watch_time": 4652,
+   "ig_reels_video_view_total_time": 502480
   },
   {
    "id": "18148143241611112",
@@ -98,15 +98,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Meeting friends for dinner in Tokyo? Arrive together. 👥 Save",
-   "reach": 117,
-   "views": 131,
+   "reach": 118,
+   "views": 132,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4953,
-   "ig_reels_video_view_total_time": 579591
+   "ig_reels_avg_watch_time": 4921,
+   "ig_reels_video_view_total_time": 580759
   },
   {
    "id": "18143566207554275",
@@ -848,9 +848,9 @@
   }
  ],
  "account_daily": {
-  "reach": 128,
-  "views": 153,
-  "profile_views": 9,
+  "reach": 131,
+  "views": 156,
+  "profile_views": 12,
   "profile_links_taps": 0,
   "accounts_engaged": 2
  }
