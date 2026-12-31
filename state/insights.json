@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T15:04:01.249212+00:00",
+ "fetched_at": "2026-12-31T19:58:41.330960+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -83,8 +83,8 @@
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "caption_head": "No.19 · Ueno's old houses: read this before you go 🏮 Save th",
-   "reach": 7,
-   "views": 17,
+   "reach": 8,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -848,9 +848,9 @@
   }
  ],
  "account_daily": {
-  "reach": 10,
-  "views": 11,
-  "profile_views": 7,
+  "reach": 11,
+  "views": 13,
+  "profile_views": 11,
   "profile_links_taps": 0,
   "accounts_engaged": 1
  }
