@@ -2337,6 +2337,20 @@
    "liked": true,
    "at": "2026-12-31T21:40:00+09:00",
    "source": "location recent page: Ueno Park (Dec 31)"
+  },
+  {
+   "user": "crlyy.co",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-01T06:27:00+09:00",
+   "source": "location recent page: Akihabara (Jan 1)"
+  },
+  {
+   "user": "erod.director",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-01T06:27:00+09:00",
+   "source": "location recent page: Ueno Park (Jan 1)"
   }
  ],
  "candidates": [],
@@ -3152,6 +3166,13 @@
    "post": "Dhm6aKTj_Iz",
    "text": "Clear winter sky, nice shot! If you want a sit-down sweet break near the park, Anmitsu Mihashi's Ueno main store is closed on Jan 1, then open Jan 2-3 from 10:30 to 20:00 (last order 19:30).",
    "at": "2026-12-31T21:42:00+09:00",
+   "basis": "guide/new-year (official site, checked 2026-12-30)"
+  },
+  {
+   "user": "erod.director",
+   "post": "DhnWHXwE3e8",
+   "text": "Great museum pick! If you're back in Ueno Park over the holidays, Ueno Seiyoken's casual restaurant is open Jan 1 from 11:00 to 16:00 and Jan 2-3 from 10:30 to 17:00. No bookings, you just walk in. Happy New Year!",
+   "at": "2027-01-01T06:28:00+09:00",
    "basis": "guide/new-year (official site, checked 2026-12-30)"
   }
  ]
