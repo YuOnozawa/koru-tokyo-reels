@@ -2365,6 +2365,27 @@
    "liked": true,
    "at": "2027-01-01T21:27:00+09:00",
    "source": "location recent page: Akihabara (Jan 1)"
+  },
+  {
+   "user": "edgardetrent",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T06:27:00+09:00",
+   "source": "location recent page: Ueno Park (Jan 1)"
+  },
+  {
+   "user": "nthach0825",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T06:27:00+09:00",
+   "source": "location recent page: Akihabara (Jan 1)"
+  },
+  {
+   "user": "im.osi",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T06:27:00+09:00",
+   "source": "location recent page: Ueno Park (Jan 1)"
   }
  ],
  "candidates": [],
@@ -3194,6 +3215,20 @@
    "post": "DhpiJFrGWbg",
    "text": "What a calm way to start the year, and 211 days still to go! For a hot meal on a hostel budget: the 8th floor of Yodobashi Akiba in Akihabara is open 11:00-22:00 on Jan 2-3, and Echigoya Heiji there lists charcoal-grilled fish sets from 979 yen.",
    "at": "2027-01-01T21:26:00+09:00",
+   "basis": "guide/akihabara (official pages, checked 2026-12-31)"
+  },
+  {
+   "user": "edgardetrent",
+   "post": "DhqI-9aAnIi",
+   "text": "Beautiful light on the pagoda! If you're still around Ueno: Izuei Honten, the old eel restaurant by the pond, is open again Jan 2-3 from 11:00 to 20:00 (last order 19:15). For a table you just walk in.",
+   "at": "2027-01-02T06:26:00+09:00",
+   "basis": "guide/new-year, guide/phone-booking (official site, checked 2026-12-30 / 12-24)"
+  },
+  {
+   "user": "nthach0825",
+   "post": "DhqKmb9nU7v",
+   "text": "20 packs and only one dupe, that's a win! Handy to know for a hungry day there: the 8th floor of that same Yodobashi is all restaurants, usually 11:00-23:00 (to 22:00 on Jan 2-3). Magurobito's sushi plates start at 165 yen, and there's an English menu.",
+   "at": "2027-01-02T06:27:00+09:00",
    "basis": "guide/akihabara (official pages, checked 2026-12-31)"
   }
  ]

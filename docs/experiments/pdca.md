@@ -412,3 +412,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 1/1 morning follow run: 2 follows, 1 comment (Ueno Park, New Year hours), 0 questions. Both people commented on last night (incl. the Shibuya question) liked the comment. GitHub still signed out.
 - 1/1 (Fri, editorial run): cut r_h4_20_akiba_jan1 (22 s) from guide/akihabara, set for 10:00 instead of 20:00 because it is only useful during the day on Jan 1-3. Dropped the autumn-leaves and Sensoji clips (wrong season / wrong area); only Yamanote and station clips used. Need new winter clips before the next reel. Watch: profile link taps, g_akihabara_open_ig.
 - 1/1 evening follow run: 2 follows, 1 comment (long-stay traveler in Ueno, budget meal), 0 questions. r_h4_20 went out at 10:04. GitHub still signed out.
+- 1/2 morning follow run: 3 follows, 2 comments, 0 questions. GitHub still signed out.
