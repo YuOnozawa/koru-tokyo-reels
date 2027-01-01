@@ -198,7 +198,7 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| last beat and caption line 2 send people to the article (guide/akihabara) | 1 | 118.0 | 22% | 0.0 | 0.0 | 0.0 |
+| last beat and caption line 2 send people to the article (guide/akihabara) | 1 | 130.0 | 21% | 0.0 | 0.0 | 0.0 |
 | last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 129.0 | 33% | 0.0 | 0.0 | 1.0 |
 
 _Not enough reels yet (need n≥3 per arm)._

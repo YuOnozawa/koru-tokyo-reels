@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T15:04:10.605020+00:00",
+ "fetched_at": "2027-01-01T20:01:36.038464+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
@@ -17,15 +17,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Akihabara on January 1: two buildings where you can eat 🍣 Sa",
-   "reach": 118,
-   "views": 136,
+   "reach": 130,
+   "views": 151,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4843,
-   "ig_reels_video_view_total_time": 590920
+   "ig_reels_avg_watch_time": 4773,
+   "ig_reels_video_view_total_time": 639586
   },
   {
    "id": "17928410055220349",
@@ -850,8 +850,8 @@
   }
  ],
  "account_daily": {
-  "reach": 121,
-  "views": 142,
+  "reach": 132,
+  "views": 158,
   "profile_views": 16,
   "profile_links_taps": 0,
   "accounts_engaged": 1
