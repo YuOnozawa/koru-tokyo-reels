@@ -47,7 +47,7 @@ Metric: **reach** · A = carousel · B = reel (old template) · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| carousel | 5 | 4.0 | – | 0.0 | 0.0 | 0.4 |
+| carousel | 4 | 4.2 | – | 0.0 | 0.0 | 0.5 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -56,7 +56,7 @@ Metric: **ss** · A = no-fail / worth-it (awards, ¥4,000+, booking) · B = chea
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| A | 4 | 64.0 | 24% | 0.6 | 0.0 | 1.0 |
+| A | 3 | 84.3 | 24% | 0.8 | 0.0 | 1.3 |
 | B | 5 | 17.8 | 16% | 0.0 | 0.0 | 1.0 |
 
 **Suggested verdict:** A wins (+inf%)
@@ -69,7 +69,7 @@ Metric: **reach** · A = magazine reel · B = old reel template · status: runni
 | clean + AI voice, no music (H1) | 2 | 37.5 | 16% | 0.0 | 0.0 | 1.5 |
 | stock video + AI voice (H5) | 5 | 99.0 | 20% | 0.5 | 0.0 | 1.0 |
 | stock video + AI voice (H5); charges topic; ¥4,000+ diner segment | 1 | 104.0 | 28% | 0.0 | 0.0 | 0.0 |
-| stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 105.0 | 16% | 0.0 | 0.0 | 1.0 |
+| stock video + AI voice (H5); door-rule topic (booking / seats at a famous soba house) | 1 | 106.0 | 16% | 0.0 | 0.0 | 1.0 |
 | stock video + AI voice (H5); door-rule topic (shoes off / floor seating) | 1 | 93.0 | 16% | 0.0 | 0.0 | 0.0 |
 | stock video + AI voice (H5); problem framing | 3 | 69.0 | 16% | 0.0 | 0.0 | 0.3 |
 | stock video + AI voice (H5); problem framing (mirror of cash only = 115) | 1 | 111.0 | 17% | 0.0 | 0.0 | 1.0 |
@@ -123,10 +123,10 @@ Metric: **reach** · A = question first line · B = statement first line · stat
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 23.0 | 48% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 106.0 | 40% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 114.0 | 23% | 0.0 | 0.0 | 0.0 |
-| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 118.0 | 31% | 0.0 | 0.0 | 0.0 |
+| v1 replica format back in the single daily slot (H5 stock reels at 12:00 fell to 69 / 28); topic held: door rule (closed Mondays) | 1 | 24.0 | 47% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (2nd in a row); topic: door rule (kids / age rules) at pricier places | 1 | 107.0 | 40% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (3rd); topic: booking rule, gain-framed (walk-in seats when online is full) | 1 | 115.0 | 23% | 0.0 | 0.0 | 0.0 |
+| v1 replica format in the single daily slot (4th); topic: door rule (arrive together / late = cancelled) | 1 | 119.0 | 31% | 0.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -188,8 +188,8 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 107.0 | 17% | 0.0 | 0.0 | 0.0 |
-| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 101.0 | 18% | 1.0 | 0.0 | 0.0 |
+| article-derived post as H4 reel instead of carousel (topic: guide/phone-booking) | 1 | 108.0 | 17% | 0.0 | 0.0 | 0.0 |
+| weekly review 12/21: article-derived post as H4 reel instead of carousel (topic: guide/new-year) | 1 | 102.0 | 18% | 1.0 | 0.0 | 0.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 
@@ -198,7 +198,8 @@ Metric: **comp** · A =  · B =  · status: running
 
 | arm | n | reach | completion | saves+shares /100 | comments | likes |
 |---|---|---|---|---|---|---|
-| last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 128.0 | 33% | 0.0 | 0.0 | 1.0 |
+| last beat and caption line 2 send people to the article (guide/akihabara) | 1 | 110.0 | 20% | 0.9 | 0.0 | 0.0 |
+| last beat and caption line 2 send people to the article (guide/staff-questions) | 1 | 129.0 | 33% | 0.0 | 0.0 | 1.0 |
 
 _Not enough reels yet (need n≥3 per arm)._
 

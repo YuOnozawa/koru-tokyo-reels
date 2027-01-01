@@ -1,15 +1,32 @@
 {
- "fetched_at": "2026-12-31T19:58:41.330960+00:00",
+ "fetched_at": "2027-01-01T07:13:36.856512+00:00",
  "account": {
   "user_id": "17841423398900553",
   "username": "koru.tokyo_guide",
   "account_type": "MEDIA_CREATOR",
-  "media_count": 196,
+  "media_count": 197,
   "id": "28241506535529259",
   "followers_count": 42,
-  "follows_count": 298
+  "follows_count": 300
  },
  "media": [
+  {
+   "id": "18152784565570998",
+   "permalink": "https://www.instagram.com/reel/DholDt1o0ie/",
+   "timestamp": "2027-01-01T01:04:36+0000",
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "caption_head": "Akihabara on January 1: two buildings where you can eat 🍣 Sa",
+   "reach": 110,
+   "views": 125,
+   "likes": 0,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4578,
+   "ig_reels_video_view_total_time": 512761
+  },
   {
    "id": "17928410055220349",
    "permalink": "https://www.instagram.com/reel/DhiCTfASGSn/",
@@ -17,15 +34,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "What the staff will ask you in a Tokyo restaurant: catch one",
-   "reach": 128,
-   "views": 145,
+   "reach": 129,
+   "views": 146,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6269,
-   "ig_reels_video_view_total_time": 821363
+   "ig_reels_avg_watch_time": 6257,
+   "ig_reels_video_view_total_time": 825980
   },
   {
    "id": "17907638751374567",
@@ -34,15 +51,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "The restaurant only takes phone calls, in Japanese. Here's h",
-   "reach": 107,
-   "views": 122,
+   "reach": 108,
+   "views": 123,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4652,
-   "ig_reels_video_view_total_time": 502480
+   "ig_reels_avg_watch_time": 4626,
+   "ig_reels_video_view_total_time": 504299
   },
   {
    "id": "18148143241611112",
@@ -51,15 +68,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "New Year in Tokyo: January 1st is the hard day 🎍 Save this.\n",
-   "reach": 101,
-   "views": 125,
+   "reach": 102,
+   "views": 126,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5076,
-   "ig_reels_video_view_total_time": 599011
+   "ig_reels_avg_watch_time": 5130,
+   "ig_reels_video_view_total_time": 610480
   },
   {
    "id": "17966879594997735",
@@ -98,15 +115,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Meeting friends for dinner in Tokyo? Arrive together. 👥 Save",
-   "reach": 118,
-   "views": 132,
+   "reach": 119,
+   "views": 133,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4921,
-   "ig_reels_video_view_total_time": 580759
+   "ig_reels_avg_watch_time": 4895,
+   "ig_reels_video_view_total_time": 582509
   },
   {
    "id": "18143566207554275",
@@ -115,15 +132,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Fully booked online in Tokyo? Don't give up yet. 🚶 Save this",
-   "reach": 114,
-   "views": 123,
+   "reach": 115,
+   "views": 124,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3401,
-   "ig_reels_video_view_total_time": 391186
+   "ig_reels_avg_watch_time": 3380,
+   "ig_reels_video_view_total_time": 392141
   },
   {
    "id": "18112088204254137",
@@ -132,15 +149,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo with kids? Some rooms say no. 👧 Save thi",
-   "reach": 106,
-   "views": 132,
+   "reach": 107,
+   "views": 133,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6532,
-   "ig_reels_video_view_total_time": 692414
+   "ig_reels_avg_watch_time": 6479,
+   "ig_reels_video_view_total_time": 693328
   },
   {
    "id": "18120990509011364",
@@ -149,15 +166,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Eating out in Tokyo on a Monday? Check first. 📅 Save this.\n\n",
-   "reach": 23,
-   "views": 34,
+   "reach": 24,
+   "views": 35,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8022,
-   "ig_reels_video_view_total_time": 192550
+   "ig_reels_avg_watch_time": 7735,
+   "ig_reels_video_view_total_time": 193386
   },
   {
    "id": "18110896330970187",
@@ -166,15 +183,15 @@
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "caption_head": "Going to the famous soba house in Kanda? Most seats are firs",
-   "reach": 105,
-   "views": 125,
+   "reach": 106,
+   "views": 126,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4217,
-   "ig_reels_video_view_total_time": 480751
+   "ig_reels_avg_watch_time": 4188,
+   "ig_reels_video_view_total_time": 481676
   },
   {
    "id": "18029737361946475",
@@ -830,28 +847,13 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
-  },
-  {
-   "id": "17919722589264988",
-   "permalink": "https://www.instagram.com/p/DgCw60QIPWd/",
-   "timestamp": "2026-11-22T12:05:28+0000",
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "caption_head": "No.17 · Asakusa tempura: two old houses 🍤\n\n1 · Tempura Nakas",
-   "reach": 3,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  ],
  "account_daily": {
-  "reach": 11,
-  "views": 13,
-  "profile_views": 11,
+  "reach": 120,
+  "views": 144,
+  "profile_views": 17,
   "profile_links_taps": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 2
  }
 }
