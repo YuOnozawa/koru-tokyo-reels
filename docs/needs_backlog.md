@@ -27,13 +27,22 @@ Check each production run (~15 min): (1) questions in comments on top Tokyo food
 
 ## Questions seen (from 2026-12-14: one line each — date | area | question | source type; no handles)
 
+- 2027-01-02 | Tokyo (all) | "We didn't order this and were charged for it" (otoshi), and can I refuse it | 6+ visitor guides from 2026 all answer it (hinomaru.one, hontojapan.com, tokyotravelguide.com and others); they give a yen range but no shop-by-shop charge
+- 2027-01-02 | Tokyo (all) | Extra lines on the bill beyond otoshi: seat charge, service charge, weekend or New Year surcharge | bengo4.com articles; one family travel blog lists a 10% surcharge Jan 1-3 at a Ueno beer hall (not checked with the shop)
+- 2027-01-02 | Ueno | Staying in Ueno, most recommended restaurants are elsewhere: where to have dinner here (ramen, izakaya, tonkatsu, eel, wagyu) | Tripadvisor Tokyo forum thread (early 2025)
+- 2027-01-02 | Japan (all) | Why is takeaway cheaper than eating in? The gap grows on April 1, 2027 (food 8% to 1%, eating in stays 10%; law passed Dec 14, 2026) | several Dec 2026 articles
 - 2026-12-31 | Shibuya (Dogenzaka) | Any places open around my hotel on Jan 1? | reply to our comment
 - 2026-12-26 | Japan (all) | Talking with staff: 15.4% of 4,110 departing visitors had trouble, and restaurants were the most common place (38% of those) | Japan Tourism Agency survey FY2025 (Nov 2025-Jan 2026, 5 airports), mlit.go.jp/kankocho/news08_00039.html
 - 2026-12-26 | Japan (all) | My card wasn't accepted: 10.7% had card trouble, restaurants the most common place (32% of those) | same survey
 - 2026-12-26 | Tokyo | "Did I get scammed?" - food on the bill I never ordered (otoshi), and how to tell it from a real overcharge | blog aimed at visitors + Unseen Japan warning-signs article (Sep 2026)
 - 2026-12-26 | Ueno/Ameyoko | Which izakaya, and what is the seat charge | search results: many listicles, few with a checked charge per shop
 
-### Next two Track A topics (picked 2026-12-26)
+### Next two Track A topics (picked 2027-01-02)
+1. **Mon 1/4: Reading the bill** - what each line means (otoshi, seat, service, late-night, holiday surcharge, tax), which are normal, how to ask before you sit, and the signs of a real overcharge (street touts). Why: the most repeated worry this week. Our edge: the charge as stated on the official pages of shops we list, instead of a yen range. Sources to open: Metropolitan Police page on touts and overcharging (keishicho.metro.tokyo.lg.jp, Shinjuku station page), National Consumer Affairs Center hotline for tourists, National Tax Agency. Do not give legal advice on refusing to pay.
+2. **Thu 1/7: Ueno, dinner without a plan** - same shape as guide/akihabara (which building or street for what, hours, payment, booking, the catch). Needs Chrome for the official sites. Fallback: none written yet, use the tax topic below.
+Later: eat in or take away (publish mid-March, before the April 1 tax change; also fix the tax line in guide/staff-questions on April 1).
+
+### Earlier picks (2026-12-26)
 Update 12/31: topic 1 (Akihabara) is published (guide/akihabara). Next: Mon 1/4 "reading the bill". After Jan 3, take the New Year table out of guide/akihabara.
 Update 12/28: topic 2 is published (guide/staff-questions). Topic 1 (Akihabara) moves to Thu 12/31 and still needs Chrome; without it, publish "reading the bill".
 1. **Mon 12/28: Akihabara, where to eat without regret** - 6-8 shops with an official page, each with payment, booking, closing days and the catch. Why: area listicles exist, but not with checked rules, and card trouble at restaurants is a top complaint. Needs Chrome for the official sites. If no Chrome is connected, publish topic 2 on Monday instead.
