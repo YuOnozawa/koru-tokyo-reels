@@ -2351,6 +2351,20 @@
    "liked": true,
    "at": "2027-01-01T06:27:00+09:00",
    "source": "location recent page: Ueno Park (Jan 1)"
+  },
+  {
+   "user": "filippos.explores",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-01T21:27:00+09:00",
+   "source": "location recent page: Ueno Park (Jan 1)"
+  },
+  {
+   "user": "alessandropolettini",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-01T21:27:00+09:00",
+   "source": "location recent page: Akihabara (Jan 1)"
   }
  ],
  "candidates": [],
@@ -3174,6 +3188,13 @@
    "text": "Great museum pick! If you're back in Ueno Park over the holidays, Ueno Seiyoken's casual restaurant is open Jan 1 from 11:00 to 16:00 and Jan 2-3 from 10:30 to 17:00. No bookings, you just walk in. Happy New Year!",
    "at": "2027-01-01T06:28:00+09:00",
    "basis": "guide/new-year (official site, checked 2026-12-30)"
+  },
+  {
+   "user": "filippos.explores",
+   "post": "DhpiJFrGWbg",
+   "text": "What a calm way to start the year, and 211 days still to go! For a hot meal on a hostel budget: the 8th floor of Yodobashi Akiba in Akihabara is open 11:00-22:00 on Jan 2-3, and Echigoya Heiji there lists charcoal-grilled fish sets from 979 yen.",
+   "at": "2027-01-01T21:26:00+09:00",
+   "basis": "guide/akihabara (official pages, checked 2026-12-31)"
   }
  ]
 }
