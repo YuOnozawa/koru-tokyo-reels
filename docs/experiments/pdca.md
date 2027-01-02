@@ -414,3 +414,4 @@ Decision rule (until we have more volume): a variant "wins" if completion is ≥
 - 1/1 evening follow run: 2 follows, 1 comment (long-stay traveler in Ueno, budget meal), 0 questions. r_h4_20 went out at 10:04. GitHub still signed out.
 - 1/2 morning follow run: 3 follows, 2 comments, 0 questions. GitHub still signed out.
 - 1/2 (Sat, editorial run): needs research. Most repeated worry is still the surprise line on an izakaya bill; picked "Reading the bill" for Mon 1/4 and "Ueno, dinner without a plan" for Thu 1/7. r_h4_20 reached 118 in its first 19 h; profile views 16, link taps 0. Sun 1/3 is queue check only; take the New Year tables out on Mon 1/4.
+- 1/2 evening follow run: 3 follows, 2 comments, 1 reply to this morning's Akihabara comment (will keep the tip for the next trip), 0 questions. GitHub still signed out.

@@ -2386,6 +2386,27 @@
    "liked": true,
    "at": "2027-01-02T06:27:00+09:00",
    "source": "location recent page: Ueno Park (Jan 1)"
+  },
+  {
+   "user": "david.antognoli72",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T21:28:00+09:00",
+   "source": "location recent page: Akihabara (Jan 2)"
+  },
+  {
+   "user": "edotherocket",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T21:28:00+09:00",
+   "source": "location recent page: Ueno Park (Jan 2)"
+  },
+  {
+   "user": "hollows.jpg",
+   "state": "following",
+   "liked": true,
+   "at": "2027-01-02T21:28:00+09:00",
+   "source": "location recent page: Akihabara (Jan 2)"
   }
  ],
  "candidates": [],
@@ -3230,6 +3251,20 @@
    "text": "20 packs and only one dupe, that's a win! Handy to know for a hungry day there: the 8th floor of that same Yodobashi is all restaurants, usually 11:00-23:00 (to 22:00 on Jan 2-3). Magurobito's sushi plates start at 165 yen, and there's an English menu.",
    "at": "2027-01-02T06:27:00+09:00",
    "basis": "guide/akihabara (official pages, checked 2026-12-31)"
+  },
+  {
+   "user": "david.antognoli72",
+   "post": "DhsWkanT3sQ",
+   "text": "Akihabara in full swing! If you get hungry around there on Jan 3: Tsukishima Monja Kuuya, 3rd floor of the UDX building, is open 11:00-23:00. The staff cook the monja on the hot plate at your table, so it's easy the first time.",
+   "at": "2027-01-02T21:27:00+09:00",
+   "basis": "guide/akihabara (official notice, checked 2026-12-31)"
+  },
+  {
+   "user": "edotherocket",
+   "post": "Dhr0JIqsAsm",
+   "text": "Happy New Year to the whole family! For a sweet stop near the park on Jan 3: Anmitsu Mihashi's Ueno main store is open 10:30-20:00 (last order 19:30), and the strawberry anmitsu is on the menu.",
+   "at": "2027-01-02T21:28:00+09:00",
+   "basis": "guide/new-year (official site, checked 2026-12-30)"
   }
  ]
 }
